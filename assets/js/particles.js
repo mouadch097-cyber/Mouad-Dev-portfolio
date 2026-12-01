@@ -16,7 +16,7 @@ if (typeof tsParticles !== "undefined") {
           }
         },
         color: {
-          value: ["#64FFD8", "#19D6B0", "#FFFFFF"]
+          value: ["#A855F7", "#FACC15", "#22C55E", "#FFFFFF"]
         },
         shape: {
           type: "circle"

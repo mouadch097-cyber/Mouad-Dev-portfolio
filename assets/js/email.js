@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         if (status) {
-            status.style.color = "#00D4FF";
+            status.style.color = "#FACC15";
             status.textContent = "Sending your message...";
         }
 
@@ -48,7 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (response.ok && result.success) {
                 // Success: "✅ Message sent successfully!" (green), reset form.
                 if (status) {
-                    status.style.color = "#00FF88";
+                    status.style.color = "#22C55E";
                     status.textContent = "✅ Message sent successfully!";
                     setTimeout(() => {
                         status.textContent = "";
@@ -79,7 +79,7 @@ document.addEventListener("DOMContentLoaded", () => {
             console.error("Failed to send contact message:", error);
 
             if (status) {
-                status.style.color = "#ff4d4d";
+                status.style.color = "#EF4444";
                 status.textContent = "❌ Failed to send message.";
             }
         } finally {
