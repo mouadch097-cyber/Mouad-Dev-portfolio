@@ -111,8 +111,27 @@
         grid-template-columns: 1fr;
     }
 
+    .toolbox-3d-stage {
+        width: 100%;
+        margin-left: 0;
+        transform: none;
+        padding: 16px 4px 36px;
+    }
+    [dir="rtl"] .toolbox-3d-stage {
+        margin-right: 0;
+        transform: none;
+    }
+
     .toolbox-3d-stage.is-open {
-        padding-top: 315px;
+        padding-top: 300px;
+    }
+
+    .toolbox-front-wall {
+        padding: 0 20px;
+    }
+
+    .toolbox-handle {
+        width: 106px;
     }
 
     .toolbox-tray-grid {
