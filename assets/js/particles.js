@@ -1,86 +1,55 @@
-tsParticles.load({
-  id: "particles-js",
-  options: {
-    background: {
-      color: {
-        value: "transparent"
-      }
-    },
-
-    fpsLimit: 60,
-
-    particles: {
-      number: {
-        value: 70
-      },
-
-      color: {
-        value: ["#00D4FF", "#00FF88", "#7C3AED"]
-      },
-
-      shape: {
-        type: "circle"
-      },
-
-      opacity: {
-        value: 0.5
-      },
-
-      size: {
-        value: {
-          min: 2,
-          max: 5
+if (typeof tsParticles !== "undefined") {
+  tsParticles.load({
+    id: "particles-js",
+    options: {
+      background: {
+        color: {
+          value: "transparent"
         }
       },
-
-      links: {
-        enable: true,
-        distance: 150,
-        color: "#00D4FF",
-        opacity: 0.2,
-        width: 1
-      },
-
-      move: {
-        enable: true,
-        speed: 1.2,
-        direction: "none",
-        random: true,
-        straight: false,
-        outModes: {
-          default: "bounce"
-        }
-      }
-    },
-
-    interactivity: {
-
-      events: {
-
-        onHover: {
-
-          enable: true,
-
-          mode: "repulse"
-
+      fpsLimit: 60,
+      particles: {
+        number: {
+          value: 45,
+          density: {
+            enable: true
+          }
         },
-
-        resize: true
-
-      },
-
-      modes: {
-
-        repulse: {
-
-          distance: 120
-
+        color: {
+          value: ["#64FFD8", "#19D6B0", "#FFFFFF"]
+        },
+        shape: {
+          type: "circle"
+        },
+        opacity: {
+          value: { min: 0.12, max: 0.45 }
+        },
+        size: {
+          value: { min: 1, max: 2.6 }
+        },
+        links: {
+          enable: false
+        },
+        move: {
+          enable: true,
+          speed: 0.55,
+          direction: "top",
+          random: true,
+          straight: false,
+          outModes: {
+            default: "out"
+          }
         }
-
-      }
-
-    },
-
-    detectRetina: true
-  }
-});
+      },
+      interactivity: {
+        events: {
+          onHover: {
+            enable: false
+          },
+          resize: true
+        }
+      },
+      detectRetina: true
+    }
+  });
+}

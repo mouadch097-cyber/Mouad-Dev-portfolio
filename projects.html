@@ -2,13 +2,10 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Projects | Mouad.Dev</title>
-
     <meta name="description" content="Explore all projects by Mouad.Dev">
 
     <!-- Favicon -->
@@ -16,13 +13,14 @@
     <link rel="manifest" href="manifest.json">
 
     <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/projects.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
 
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <!-- Theme & Language Early Init -->
     <script>
@@ -37,935 +35,581 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <!-- AOS -->
     <link rel="stylesheet"
-    href="https://unpkg.com/aos@2.3.4/dist/aos.css">
-
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
 <body>
 
-   <div id="loader">
-      <div class="loader-logo">Mouad<span>.Dev</span></div>
-      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div id="loader">
+        <div class="loader-logo">Mouad<span>.Dev</span></div>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
     </div>
 
     <!-- Top Promo Banner -->
     <div class="promo-banner">
-      <div class="promo-text" data-i18n="promo.banner">
-        🔥 LIMITED TIME OFFER: Get 50% OFF on all Web & Mobile App services! 🔥 Use code MOUAD50 🔥
-      </div>
-    </div>
-
-<!-- ==========================
-        NAVBAR
-========================== -->
-
-<header>
-<nav class="navbar">
-
-    <a href="index.html" class="logo">
-        <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
-    </a>
-
-    <ul class="nav-links">
-        <li><a href="index.html" data-i18n="nav.home">Home</a></li>
-        <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
-        <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
-        <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
-        <li><a class="active" href="projects.html" data-i18n="nav.projects">Projects</a></li>
-        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
-    </ul>
-
-    <div class="nav-actions">
-        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-            <i class="fas fa-moon"></i>
-        </button>
-        <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
-            <span id="lang-label">AR</span>
-        </button>
-        <a href="index.html#contact" class="hire-btn" data-i18n="nav.hire">
-            Hire Me
-        </a>
-        <div class="menu-btn">
-            <i class="fa-solid fa-bars"></i>
+        <div class="promo-text" data-i18n="promo.banner">
+            🔥 LIMITED TIME OFFER: Get 50% OFF on all Web & Mobile App services! 🔥 Use code MOUAD50 🔥
         </div>
     </div>
 
-</nav>
-</header>
+    <div id="particles-js"></div>
 
-<!-- ==========================
-        HERO
-========================== -->
-
-<section class="hero">
-
-    <div class="hero-content" data-aos="fade-right">
-
-        <span class="hero-tag" data-i18n="projects.portfolio">
-            MY PORTFOLIO
-        </span>
-
-        <h1 data-i18n="projects.title">
-            Explore My Projects
-        </h1>
-
-        <p>
-
-            A collection of websites, UI designs and web applications
-            created by Mouad.Dev.
-
-        </p>
-
-        <div class="hero-buttons">
-
-            <a href="#projects" class="btn-primary">
-
-                View Projects
-
+    <!-- Compact Floating Navbar -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
             </a>
 
-            <a href="index.html#contact" class="btn-outline">
-
-                Contact Me
-
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="hero-image" data-aos="fade-left">
-
-        <img src="./assets/images/photo_2026-07-19_17-45-34-removebg-preview.png" alt="">
-
-    </div>
-
-</section>
-<!-- =====================================
-            STATS
-===================================== -->
-
-<section class="stats">
-
-    <div class="stat-card">
-
-        <h2>7+</h2>
-
-        <p>Projects</p>
-
-    </div>
-
-    <div class="stat-card">
-
-        <h2>10+</h2>
-
-        <p>Technologies</p>
-
-    </div>
-
-    <div class="stat-card">
-
-        <h2>2+</h2>
-
-        <p>Years Coding</p>
-
-    </div>
-
-</section>
-
-<!-- =====================================
-        SEARCH
-===================================== -->
-
-<section class="search-section">
-
-    <div class="search-box">
-
-        <i class="fas fa-search"></i>
-
-        <input
-            id="searchProject"
-            type="text"
-            placeholder="Search projects...">
-
-    </div>
-
-</section>
-
-<!-- =====================================
-        FILTERS
-===================================== -->
-
-<section class="filter-section">
-
-    <button class="filter-btn active" data-filter="all">
-
-        All
-
-    </button>
-
-    <button class="filter-btn" data-filter="app">
-
-        Mobile Apps
-
-    </button>
-
-    <button class="filter-btn" data-filter="web">
-
-        Web
-
-    </button>
-
-    <button class="filter-btn" data-filter="ui">
-
-        UI / UX
-
-    </button>
-
-    <button class="filter-btn" data-filter="education">
-
-        Education
-
-    </button>
-
-    <button class="filter-btn" data-filter="fitness">
-
-        Fitness
-
-    </button>
-
-    <button class="filter-btn" data-filter="ecommerce">
-
-        E-Commerce
-
-    </button>
-
-</section>
-
-<!-- =====================================
-        PROJECTS
-===================================== -->
-
-<section id="projects" class="projects">
-
-    <div class="projects-grid">
-
-    <!-- =====================================================
-                    IDARA PRO
-    ====================================================== -->
-
-    <div class="project-card app" data-aos="fade-up">
-
-        <div class="project-image app-image">
-
-            <img src="assets/images/projects/idara-pro.jpg" alt="Idara Pro" class="app-icon">
-
-            <div class="project-overlay">
-
-                <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro"
-                   target="_blank" rel="noopener noreferrer" title="View on Google Play">
-
-                    <i class="fab fa-google-play"></i>
-
-                </a>
-
+            <ul class="nav-links">
+                <li><a href="index.html" data-i18n="nav.home">Home</a></li>
+                <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+                <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
+                <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a class="active" href="projects.html" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+                    <span id="lang-label">AR</span>
+                </button>
+                <a href="index.html#contact" class="hire-btn" data-i18n="nav.hire">Hire Me</a>
+                <div class="menu-btn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
             </div>
+        </nav>
+    </header>
 
-        </div>
+    <main class="hub-shell">
 
-        <div class="project-content">
-
-            <span class="project-tag">
-
-                Android App / Management
-
-            </span>
-
-            <h3>
-
-                Idara Pro
-
-            </h3>
-
-            <p>
-
-                A comprehensive management application designed to streamline daily administrative tasks with a clean and intuitive interface.
-
+        <!-- Hero -->
+        <section class="projects-hub-hero" data-aos="fade-up">
+            <span class="projects-hero-badge" data-i18n="projects.portfolio">MY PORTFOLIO</span>
+            <h1 data-i18n="projects.title">Explore My Projects</h1>
+            <p data-i18n="projects.subtitle">
+                A collection of websites, Android apps, AI platforms, and UI designs created by Mouad.Dev. Hover or tap any card to view its preview, bilingual description, and links.
             </p>
 
-            <div class="project-tech">
+            <div class="projects-stats-row">
+                <div class="stat-card">
+                    <h2>8+</h2>
+                    <p data-i18n="stats.projects">Projects</p>
+                </div>
+                <div class="stat-card">
+                    <h2>10+</h2>
+                    <p data-i18n="stats.tech">Technologies</p>
+                </div>
+                <div class="stat-card">
+                    <h2>3+</h2>
+                    <p data-i18n="stats.exp">Years Exp</p>
+                </div>
+            </div>
+        </section>
 
-                <span>Android</span>
+        <!-- Search & Filters -->
+        <section class="search-section" data-aos="fade-up">
+            <div class="hub-search-box">
+                <input id="searchProject" type="text" data-i18n-placeholder="search.placeholder" placeholder="Search projects, apps, or tech...">
+                <i class="fas fa-search"></i>
+            </div>
 
-                <span>Mobile</span>
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="app">Mobile Apps</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="ui">UI / UX</button>
+                <button class="filter-btn" data-filter="education">Education</button>
+                <button class="filter-btn" data-filter="fitness">Fitness</button>
+                <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+            </div>
+        </section>
 
-                <span>Google Play</span>
+        <!-- Projects Stack with Bilingual Hover & Tap Reveal -->
+        <section id="projects" class="projects" data-aos="fade-up">
+            <div class="hub-section-head">
+                <span class="hub-section-label">
+                    <span class="dot"></span>
+                    <span data-i18n="projects.section_heading">My Projects</span>
+                </span>
+                <span class="hub-section-sub" data-i18n="projects.hover_hint">Hover or tap a card to reveal preview</span>
+            </div>
+
+            <div class="projects-stack">
+
+                <!-- 1. Idara Pro -->
+                <article class="project-card app" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/idara-pro.jpg" alt="Idara Pro">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Idara Pro</h3>
+                                    <span class="hub-tag">Android App / Management</span>
+                                </div>
+                                <p class="project-short-tagline">Comprehensive administrative management Android application</p>
+                                <div class="project-tech">
+                                    <span>Android</span>
+                                    <span>Mobile</span>
+                                    <span>Google Play</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/idara-pro.jpg" alt="Idara Pro" class="app-icon">
+                            </div>
+                            <h4 class="project-reveal-title">Idara Pro</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>A comprehensive management application designed to streamline daily administrative tasks with a clean and intuitive interface.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>تطبيق إداري متكامل مصمم لتبسيط وتنظيم المهام الإدارية اليومية بواجهة نظيفة وسهلة الاستخدام.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="playstore-btn">
+                                    <i class="fab fa-google-play"></i> View on Google Play
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 2. Muslim Note -->
+                <article class="project-card app" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/muslim-note.png" alt="Muslim Note">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Muslim Note</h3>
+                                    <span class="hub-tag">Android App / Lifestyle</span>
+                                </div>
+                                <p class="project-short-tagline">Prayer times, Qibla direction, Quran Surahs & smart Tasbih</p>
+                                <div class="project-tech">
+                                    <span>Android</span>
+                                    <span>Mobile</span>
+                                    <span>Google Play</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/muslim-note.png" alt="Muslim Note" class="app-icon">
+                            </div>
+                            <h4 class="project-reveal-title">Muslim Note</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>A spiritual companion app offering prayer times, Qibla direction, Quranic Surahs, and a smart Tasbih to support your daily worship.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>تطبيق رفيق المسلم اليومي يقدم مواقيت الصلاة، اتجاه القبلة، سور القرآن الكريم، ومسبحة ذكية لدعم عباداتك اليومية.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app" target="_blank" rel="noopener noreferrer" class="playstore-btn">
+                                    <i class="fab fa-google-play"></i> View on Google Play
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 3. Coach DZK -->
+                <article class="project-card web fitness" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/coach-dzk.png" alt="Coach DZK">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Coach DZK</h3>
+                                    <span class="hub-tag">Web Design / Fitness</span>
+                                </div>
+                                <p class="project-short-tagline">Professional fitness & boxing coaching platform</p>
+                                <div class="project-tech">
+                                    <span>React</span>
+                                    <span>Vite</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>Node.js</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/coach-dzk.png" alt="Coach DZK">
+                            </div>
+                            <h4 class="project-reveal-title">Coach DZK</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>Professional fitness & boxing platform featuring customized workout programs, coach bio, and high-conversion client onboarding.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>منصة احترافية للتدريب الرياضي والملاكمة تضم برامج تدريبية مخصصة، ملف المدرب، ونظام استقطاب وتحويل العملاء بسلاسة.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" rel="noopener noreferrer" class="btn-github">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 4. KAHDEMTI FIND -->
+                <article class="project-card web" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/kahdemti-find.png" alt="KAHDEMTI FIND">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>KAHDEMTI FIND</h3>
+                                    <span class="hub-tag">Recruitment / Web Platform</span>
+                                </div>
+                                <p class="project-short-tagline">National AI-powered recruitment platform in Algeria</p>
+                                <div class="project-tech">
+                                    <span>Next.js</span>
+                                    <span>React</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>AI Platform</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/kahdemti-find.png" alt="KAHDEMTI FIND">
+                            </div>
+                            <h4 class="project-reveal-title">KAHDEMTI FIND</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>National AI-powered recruitment platform in Algeria connecting job seekers with verified employers and companies across all 69 wilayas.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>منصة توظيف جزائرية مدعومة بالذكاء الاصطناعي تربط الباحثين عن عمل بالشركات وأصحاب العمل المعتمدين عبر جميع الولايات.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 5. Macaron El Ikhoua -->
+                <article class="project-card web ecommerce" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/macaron-el-ikhoua.png" alt="Macaron El Ikhoua">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Macaron El Ikhoua</h3>
+                                    <span class="hub-tag">E-Commerce / Food</span>
+                                </div>
+                                <p class="project-short-tagline">E-commerce platform for traditional Algerian pastries</p>
+                                <div class="project-tech">
+                                    <span>Next.js</span>
+                                    <span>React</span>
+                                    <span>Tailwind CSS</span>
+                                    <span>E-Commerce</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/macaron-el-ikhoua.png" alt="Macaron El Ikhoua">
+                            </div>
+                            <h4 class="project-reveal-title">Macaron El Ikhoua</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>Modern e-commerce platform for traditional Algerian pastries, featuring automated online ordering, product catalog, cart system, customer reviews, and nationwide delivery.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>متجر إلكتروني حديث للحلويات الجزائرية التقليدية يضم نظام طلب آلي، كتالوج منتجات، سلة مشتريات، تقييمات العملاء، وتوصيل لجميع الولايات.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 6. Hotel Find -->
+                <article class="project-card web" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/hotel-find.jpg" alt="Hotel Find">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Hotel Find</h3>
+                                    <span class="hub-tag">Web Development</span>
+                                </div>
+                                <p class="project-short-tagline">Modern hotel booking website with responsive design</p>
+                                <div class="project-tech">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/hotel-find.jpg" alt="Hotel Find">
+                            </div>
+                            <h4 class="project-reveal-title">Hotel Find</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>A modern hotel booking website with responsive design, premium interface and elegant animations.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>موقع حديث لحجز الفنادق يتميز بواجهة مستخدم راقية وتصميم متجاوب مع جميع الشاشات.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://mouadch097-cyber.github.io/hotel-find/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/mouadch097-cyber/hotel-find" target="_blank" rel="noopener noreferrer" class="btn-github">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 7. Login & Sign Up -->
+                <article class="project-card ui" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/login.jpg" alt="Login & Sign Up">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Login & Sign Up</h3>
+                                    <span class="hub-tag">UI / UX</span>
+                                </div>
+                                <p class="project-short-tagline">Modern authentication interface with responsive layout</p>
+                                <div class="project-tech">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/login.jpg" alt="Login & Sign Up">
+                            </div>
+                            <h4 class="project-reveal-title">Login & Sign Up</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>Modern authentication interface with responsive layout, clean design and smooth user experience.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>واجهة تسجيل دخول وإنشاء حساب متجاوبة بتصميم عصري وانتقالات سلسة.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://mouadch097-cyber.github.io/login-singup-page_test/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/mouadch097-cyber/login-singup-page_test" target="_blank" rel="noopener noreferrer" class="btn-github">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 8. Future Chance Formation -->
+                <article class="project-card education" tabindex="0">
+                    <div class="project-card-head">
+                        <div class="project-head-main">
+                            <div class="project-thumb-badge">
+                                <img src="assets/images/projects/future.jpg" alt="Future Chance Formation">
+                            </div>
+                            <div class="project-head-meta">
+                                <div class="project-title-row">
+                                    <h3>Future Chance Formation</h3>
+                                    <span class="hub-tag">Education</span>
+                                </div>
+                                <p class="project-short-tagline">Professional training center website</p>
+                                <div class="project-tech">
+                                    <span>HTML5</span>
+                                    <span>CSS3</span>
+                                    <span>JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                        <span class="project-toggle-indicator" aria-hidden="true">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </div>
+
+                    <div class="project-reveal">
+                        <div class="project-reveal-inner">
+                            <div class="project-reveal-image">
+                                <img src="assets/images/projects/future.jpg" alt="Future Chance Formation">
+                            </div>
+                            <h4 class="project-reveal-title">Future Chance Formation</h4>
+                            <div class="project-bilingual-desc">
+                                <div class="desc-box en">
+                                    <span class="desc-lang-label">English</span>
+                                    <p>Professional training center website with responsive pages, modern UI and educational presentation.</p>
+                                </div>
+                                <div class="desc-box ar">
+                                    <span class="desc-lang-label">العربية</span>
+                                    <p>موقع احترافي لمركز تكوين مهني بتصميم أنيق ومتجاوب لعرض الدورات والخدمات التعليمية.</p>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web" target="_blank" rel="noopener noreferrer" class="btn-github">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
 
             </div>
 
-            <div class="project-links">
-
-                <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="live-btn playstore-btn">
-
-                    <i class="fab fa-google-play"></i> View on Google Play
-
-                </a>
-
+            <div class="hub-empty-state" id="projectsEmptyState" data-i18n="search.empty">
+                No matching projects found. Try another keyword.
             </div>
+        </section>
 
-        </div>
-
-    </div>
-
-    <!-- =====================================================
-                    MUSLIM NOTE
-    ====================================================== -->
-
-    <div class="project-card app" data-aos="fade-up" data-aos-delay="150">
-
-        <div class="project-image app-image">
-
-            <img src="assets/images/projects/muslim-note.png" alt="Muslim Note" class="app-icon">
-
-            <div class="project-overlay">
-
-                <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app"
-                   target="_blank" rel="noopener noreferrer" title="View on Google Play">
-
-                    <i class="fab fa-google-play"></i>
-
-                </a>
-
+        <!-- Call To Action Spotlight -->
+        <section data-aos="fade-up">
+            <div class="spotlight-card" style="text-align:center;">
+                <h3 style="font-size:22px; font-weight:800; color:var(--text-primary);">Have a Project in Mind?</h3>
+                <p style="font-size:13.5px; color:var(--text-secondary); margin-top:6px;">
+                    I'm always excited to work on new ideas, websites, mobile applications and creative digital products.
+                </p>
+                <div class="spotlight-actions">
+                    <a href="index.html#contact" class="spotlight-btn primary">
+                        <i class="fas fa-paper-plane"></i>
+                        <span>Contact Me</span>
+                    </a>
+                    <a href="mailto:mouadch097@gmail.com" class="spotlight-btn">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email Me</span>
+                    </a>
+                </div>
             </div>
+        </section>
 
+    </main>
+
+    <!-- Minimal Centered Footer -->
+    <footer class="hub-footer">
+        <img src="assets/images/logo.png" alt="Mouad.Dev" class="footer-monogram">
+        <p class="footer-copy">© 2026 Mouad.Dev — All Rights Reserved.</p>
+        <div class="footer-dev-pill">
+            <span data-i18n="footer.credit_label">Developed by</span>
+            <strong>Mouad.Dev</strong>
         </div>
+    </footer>
 
-        <div class="project-content">
+    <button id="backTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-            <span class="project-tag">
-
-                Android App / Lifestyle
-
-            </span>
-
-            <h3>
-
-                Muslim Note
-
-            </h3>
-
-            <p>
-
-                A spiritual companion app offering prayer times, Qibla direction, Quranic Surahs, and a smart Tasbih to support your daily worship.
-
-            </p>
-
-            <div class="project-tech">
-
-                <span>Android</span>
-
-                <span>Mobile</span>
-
-                <span>Google Play</span>
-
-            </div>
-
-            <div class="project-links">
-
-                <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app" target="_blank" rel="noopener noreferrer" class="live-btn playstore-btn">
-
-                    <i class="fab fa-google-play"></i> View on Google Play
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- =====================================================
-                    COACH DZK
-    ====================================================== -->
-
-    <div class="project-card web" data-aos="fade-up">
-
-        <div class="project-image">
-
-            <img src="assets/images/projects/coach-dzk.png" alt="Coach DZK">
-
-            <div class="project-overlay">
-
-                <a href="https://coach-dzk-website-09.vercel.app/"
-                   target="_blank" title="Live Demo">
-
-                    <i class="fas fa-globe"></i>
-
-                </a>
-
-                <a href="https://github.com/mouadch097-cyber/coach_dzk-website"
-                   target="_blank" title="GitHub">
-
-                    <i class="fab fa-github"></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="project-content">
-
-            <span class="project-tag">
-
-                Web Design / Fitness
-
-            </span>
-
-            <h3>
-
-                Coach DZK
-
-            </h3>
-
-            <p>
-
-                Professional fitness & boxing platform featuring customized workout programs, coach bio, and high-conversion client onboarding.
-
-            </p>
-
-            <div class="project-tech">
-
-                <span>React</span>
-
-                <span>Vite</span>
-
-                <span>Tailwind CSS</span>
-
-                <span>Node.js</span>
-
-            </div>
-
-            <div class="project-links">
-
-                <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" class="live-btn">
-
-                    <i class="fas fa-globe"></i> Live Demo
-
-                </a>
-
-                <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" class="github-btn">
-
-                    <i class="fab fa-github"></i> GitHub
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- =====================================================
-                KAHDEMTI FIND
-    ====================================================== -->
-
-    <div class="project-card web" data-aos="fade-up" data-aos-delay="150">
-
-        <div class="project-image">
-
-            <img src="assets/images/projects/kahdemti-find.png" alt="KAHDEMTI FIND">
-
-            <div class="project-overlay">
-
-                <a href="https://kahdemti-find.vercel.app/"
-                   target="_blank" title="Live Demo">
-
-                    <i class="fas fa-globe"></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="project-content">
-
-            <span class="project-tag">
-
-                Recruitment / Web Platform
-
-            </span>
-
-            <h3>
-
-                KAHDEMTI FIND
-
-            </h3>
-
-            <p>
-
-                National AI-powered recruitment platform in Algeria connecting job seekers with verified employers and companies across all 69 wilayas.
-
-            </p>
-
-            <div class="project-tech">
-
-                <span>Next.js</span>
-
-                <span>React</span>
-
-                <span>Tailwind CSS</span>
-
-                <span>AI Platform</span>
-
-            </div>
-
-            <div class="project-links">
-
-                <a href="https://kahdemti-find.vercel.app/" target="_blank" class="live-btn">
-
-                    <i class="fas fa-globe"></i> Live Demo
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- =====================================================
-                MACARON EL IKHOUA
-    ====================================================== -->
-
-    <div class="project-card web ecommerce" data-aos="fade-up" data-aos-delay="200">
-
-        <div class="project-image">
-
-            <img src="assets/images/projects/macaron-el-ikhoua.png" alt="Macaron El Ikhoua">
-
-            <div class="project-overlay">
-
-                <a href="https://macaron-el-ikhoua.vercel.app/"
-                   target="_blank" title="Live Demo">
-
-                    <i class="fas fa-globe"></i>
-
-                </a>
-
-            </div>
-
-        </div>
-
-        <div class="project-content">
-
-            <span class="project-tag">
-
-                E-Commerce / Food
-
-            </span>
-
-            <h3>
-
-                Macaron El Ikhoua
-
-            </h3>
-
-            <p>
-
-                Modern e-commerce platform for traditional Algerian pastries, featuring automated online ordering, product catalog, cart system, customer reviews, and nationwide delivery.
-
-            </p>
-
-            <div class="project-tech">
-
-                <span>Next.js</span>
-
-                <span>React</span>
-
-                <span>Tailwind CSS</span>
-
-                <span>E-Commerce</span>
-
-            </div>
-
-            <div class="project-links">
-
-                <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" class="live-btn">
-
-                    <i class="fas fa-globe"></i> Live Demo
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </div>
-
-    <!-- =====================================================
-                    HOTEL FIND
-====================================================== -->
-
-<div class="project-card web" data-aos="fade-up">
-
-    <div class="project-image">
-
-        <img src="assets/images/projects/hotel-find.jpg" alt="Hotel Find">
-
-        <div class="project-overlay">
-
-            <a href="https://mouadch097-cyber.github.io/hotel-find/"
-               target="_blank">
-
-                <i class="fas fa-globe"></i>
-
-            </a>
-
-            <a href="https://github.com/mouadch097-cyber/hotel-find"
-               target="_blank">
-
-                <i class="fab fa-github"></i>
-
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="project-content">
-
-        <span class="project-tag">
-
-            Web Development
-
-        </span>
-
-        <h3>
-
-            Hotel Find
-
-        </h3>
-
-        <p>
-
-            A modern hotel booking website with responsive design,
-            premium interface and elegant animations.
-
-        </p>
-
-        <div class="project-tech">
-
-            <span>HTML5</span>
-
-            <span>CSS3</span>
-
-            <span>JavaScript</span>
-
-        </div>
-
-    </div>
-
-</div>
-
-<!-- =====================================================
-                LOGIN & SIGN UP
-====================================================== -->
-
-<div class="project-card ui" data-aos="fade-up" data-aos-delay="150">
-
-    <div class="project-image">
-
-        <img src="assets/images/projects/login.jpg" alt="Login">
-
-        <div class="project-overlay">
-
-            <a href="https://mouadch097-cyber.github.io/login-singup-page_test/"
-               target="_blank">
-
-                <i class="fas fa-globe"></i>
-
-            </a>
-
-            <a href="https://github.com/mouadch097-cyber/login-singup-page_test"
-               target="_blank">
-
-                <i class="fab fa-github"></i>
-
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="project-content">
-
-        <span class="project-tag">
-
-            UI / UX
-
-        </span>
-
-        <h3>
-
-            Login & Sign Up
-
-        </h3>
-
-        <p>
-
-            Modern authentication interface with responsive layout,
-            clean design and smooth user experience.
-
-        </p>
-
-        <div class="project-tech">
-
-            <span>HTML5</span>
-
-            <span>CSS3</span>
-
-            <span>JavaScript</span>
-
-        </div>
-
-    </div>
-
-</div>
-
-<!-- =====================================================
-            FUTURE CHANCE FORMATION
-====================================================== -->
-
-<div class="project-card education"
-
-     data-aos="fade-up"
-
-     data-aos-delay="300">
-
-    <div class="project-image">
-
-        <img src="assets/images/projects/future.jpg"
-
-             alt="Future Chance">
-
-        <div class="project-overlay">
-
-            <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/"
-               target="_blank">
-
-                <i class="fas fa-globe"></i>
-
-            </a>
-
-            <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web"
-               target="_blank">
-
-                <i class="fab fa-github"></i>
-
-            </a>
-
-        </div>
-
-    </div>
-
-    <div class="project-content">
-
-        <span class="project-tag">
-
-            Education
-
-        </span>
-
-        <h3>
-
-            Future Chance Formation
-
-        </h3>
-
-        <p>
-
-            Professional training center website with responsive pages,
-            modern UI and educational presentation.
-
-        </p>
-
-        <div class="project-tech">
-
-            <span>HTML5</span>
-
-            <span>CSS3</span>
-
-            <span>JavaScript</span>
-
-        </div>
-
-    </div>
-
-</div>
-
-    </div>
-
-</section>
-<!-- =========================================
-        CALL TO ACTION
-========================================= -->
-
-<section class="cta">
-
-    <div class="cta-content" data-aos="zoom-in">
-
-        <span>LET'S BUILD SOMETHING AMAZING</span>
-
-        <h2>
-
-            Have a Project in Mind?
-
-        </h2>
-
-        <p>
-
-            I'm always excited to work on new ideas, websites,
-            mobile applications and creative digital products.
-
-        </p>
-
-        <div class="cta-buttons">
-
-            <a href="index.html#contact" class="btn-primary">
-
-                <i class="fas fa-paper-plane"></i>
-
-                Contact Me
-
-            </a>
-
-            <a href="mailto:mouadch097@gmail.com" class="btn-outline">
-
-                <i class="fas fa-envelope"></i>
-
-                Email Me
-
-            </a>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- =========================================
-                FOOTER
-========================================= -->
-
-<footer class="footer">
-
-    <div class="footer-top">
-
-        <h2>
-
-            Mouad<span>.Dev</span>
-
-        </h2>
-
-        <p>
-
-            Web Developer • Mobile Developer • Graphic Designer • Content Creator
-
-        </p>
-
-    </div>
-
-    <div class="footer-social">
-
-        <a href="https://github.com/mouadch097-cyber" target="_blank">
-
-            <i class="fab fa-github"></i>
-
-        </a>
-
-        <a href="https://www.instagram.com/mouad_cherrati" target="_blank">
-
-            <i class="fab fa-instagram"></i>
-
-        </a>
-
-        <a href="www.youtube.com/@Mouad.dev07" target="_blank">
-
-            <i class="fab fa-youtube"></i>
-
-        </a>
-
-        <a href="https://www.tiktok.com/@novix_tech9" target="_blank">
-
-            <i class="fab fa-tiktok"></i>
-
-        </a>
-
-        <a href="https://t.me/mouadch" target="_blank">
-
-            <i class="fab fa-telegram"></i>
-
-        </a>
-
-        <a href="https://wa.me/213540796620" target="_blank">
-
-            <i class="fab fa-whatsapp"></i>
-
-        </a>
-
-    </div>
-
-    <div class="footer-bottom">
-
-        <p>
-
-            © 2026 Mouad.Dev — All Rights Reserved.
-
-        </p>
-
-    </div>
-
-</footer>
-
-<!-- =========================================
-            BACK TO TOP
-========================================= -->
-
-<button id="backTop">
-
-    <i class="fas fa-arrow-up"></i>
-
-</button>
-
-<!-- =========================================
-            JAVASCRIPT
-========================================= -->
-
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-
-<script src="assets/js/app.js"></script>
-<script src="assets/js/projects.js"></script>
-
-<script>
-
-AOS.init({
-
-    duration:900,
-
-    once:true
-
-});
-
-</script>
-
-    <!-- Floating Promo Button -->
     <a href="index.html#contact" class="floating-promo-btn" data-i18n="promo.floating">🔥 Get 50% OFF</a>
 
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
+    <script src="assets/js/app.js"></script>
+    <script src="assets/js/particles.js"></script>
+    <script src="assets/js/projects.js"></script>
 </body>
+
 </html>

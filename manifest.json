@@ -4,8 +4,8 @@
   "description": "Mouad.Dev - Full Stack Developer, Mobile App Developer, AI Developer, Creative Designer",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0B1120",
-  "theme_color": "#00D4FF",
+  "background_color": "#07152B",
+  "theme_color": "#64FFD8",
   "icons": [
     {
       "src": "assets/images/logo.png",

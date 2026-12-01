@@ -10,9 +10,9 @@ window.addEventListener('load', () => {
         const loader = document.getElementById('loader');
         if (loader) {
             loader.classList.add('hidden');
-            setTimeout(() => loader.remove(), 600);
+            setTimeout(() => loader.remove(), 500);
         }
-    }, 1200);
+    }, 900);
 });
 
 // ------------------------------------------
@@ -67,6 +67,12 @@ async function applyLanguage(lang) {
                 }
             }
         });
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+            const key = el.getAttribute('data-i18n-placeholder');
+            if (t[key]) {
+                el.setAttribute('placeholder', t[key]);
+            }
+        });
     } catch (e) {
         console.error('Error loading language file:', e);
     }
@@ -86,7 +92,6 @@ function initLanguage() {
 // DOM Content Loaded Handler
 // ------------------------------------------
 document.addEventListener("DOMContentLoaded", () => {
-    // Initialize Theme & Language
     initTheme();
     initLanguage();
 
@@ -102,17 +107,11 @@ document.addEventListener("DOMContentLoaded", () => {
             e.stopPropagation();
             const isOpen = navLinks.classList.toggle("active");
             if (menuIcon) {
-                if (isOpen) {
-                    menuIcon.classList.remove("fa-bars");
-                    menuIcon.classList.add("fa-xmark");
-                } else {
-                    menuIcon.classList.remove("fa-xmark");
-                    menuIcon.classList.add("fa-bars");
-                }
+                menuIcon.classList.toggle("fa-bars", !isOpen);
+                menuIcon.classList.toggle("fa-xmark", isOpen);
             }
         });
 
-        // Close menu when clicking on any link
         navLinks.querySelectorAll("a").forEach(link => {
             link.addEventListener("click", () => {
                 navLinks.classList.remove("active");
@@ -123,7 +122,6 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         });
 
-        // Close menu when clicking anywhere outside
         document.addEventListener("click", (e) => {
             if (!navLinks.contains(e.target) && !menuBtn.contains(e.target)) {
                 if (navLinks.classList.contains("active")) {
@@ -133,6 +131,73 @@ document.addEventListener("DOMContentLoaded", () => {
                         menuIcon.classList.add("fa-bars");
                     }
                 }
+            }
+        });
+    }
+
+    // ----------------------------------------
+    // Expandable Business Contact Pill (ilyes.mp4 interaction)
+    // ----------------------------------------
+    const contactExpandWrap = document.getElementById("heroContactExpand");
+    const contactTrigger = document.getElementById("heroContactTrigger");
+    const contactClose = document.getElementById("heroContactClose");
+
+    if (contactExpandWrap && contactTrigger) {
+        contactTrigger.addEventListener("click", () => {
+            contactExpandWrap.classList.add("is-open");
+        });
+        contactClose?.addEventListener("click", () => {
+            contactExpandWrap.classList.remove("is-open");
+        });
+    }
+
+    // ----------------------------------------
+    // Project Card Tap / Keyboard Toggle (Mobile + Accessibility)
+    // ----------------------------------------
+    const projectCards = document.querySelectorAll(".project-card");
+    projectCards.forEach(card => {
+        card.addEventListener("click", (e) => {
+            // Allow clicking Live Demo / GitHub / Play Store links directly
+            if (e.target.closest("a")) return;
+
+            const wasExpanded = card.classList.contains("is-expanded");
+            projectCards.forEach(c => c.classList.remove("is-expanded"));
+            if (!wasExpanded) {
+                card.classList.add("is-expanded");
+            }
+        });
+
+        card.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                if (e.target.closest("a")) return;
+                e.preventDefault();
+                card.click();
+            }
+        });
+    });
+
+    // ----------------------------------------
+    // Homepage Live Project Search
+    // ----------------------------------------
+    const homeSearch = document.getElementById("homeProjectSearch");
+    const homeGrid = document.getElementById("homeProjectsGrid");
+    const homeEmpty = document.getElementById("homeEmptyState");
+
+    if (homeSearch && homeGrid) {
+        const homeCards = homeGrid.querySelectorAll(".project-card");
+        homeSearch.addEventListener("input", () => {
+            const query = homeSearch.value.trim().toLowerCase();
+            let visibleCount = 0;
+
+            homeCards.forEach(card => {
+                const text = card.textContent.toLowerCase();
+                const matches = !query || text.includes(query);
+                card.style.display = matches ? "block" : "none";
+                if (matches) visibleCount++;
+            });
+
+            if (homeEmpty) {
+                homeEmpty.style.display = visibleCount === 0 ? "block" : "none";
             }
         });
     }
@@ -161,9 +226,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // ----------------------------------------
     if (typeof AOS !== "undefined") {
         AOS.init({
-            duration: 800,
+            duration: 700,
             once: true,
-            offset: 50
+            offset: 40
         });
     }
 });
