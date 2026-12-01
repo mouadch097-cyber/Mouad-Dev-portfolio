@@ -73,6 +73,9 @@ async function applyLanguage(lang) {
                 el.setAttribute('placeholder', t[key]);
             }
         });
+        if (typeof window.syncToolboxLanguage === 'function') {
+            window.syncToolboxLanguage(lang);
+        }
     } catch (e) {
         console.error('Error loading language file:', e);
     }
@@ -200,6 +203,278 @@ document.addEventListener("DOMContentLoaded", () => {
                 homeEmpty.style.display = visibleCount === 0 ? "block" : "none";
             }
         });
+    }
+
+    // ----------------------------------------
+    // Interactive 3D Developer Toolbox (#skills)
+    // ----------------------------------------
+    const TECH_DATA = {
+        flutter: {
+            name: "Flutter",
+            color: "#FACC15",
+            en: { cat: "Mobile Framework", desc: "Cross-platform UI toolkit for building natively compiled Android, iOS, and web apps from a single codebase." },
+            ar: { cat: "تطوير الموبايل", desc: "إطار عمل متكامل لبناء تطبيقات أندرويد و iOS والويب بأداء أصلي من كود برمجي موحد." }
+        },
+        dart: {
+            name: "Dart",
+            color: "#22C55E",
+            en: { cat: "Language", desc: "Client-optimized language powering fast, type-safe Flutter mobile applications and smooth 60fps interfaces." },
+            ar: { cat: "لغة برمجة", desc: "لغة برمجة سريعة وآمنة للأنواع تُستخدم لتشغيل تطبيقات Flutter بسلاسة وأداء عالٍ." }
+        },
+        javascript: {
+            name: "JavaScript",
+            color: "#FACC15",
+            en: { cat: "Web Core", desc: "Dynamic scripting language driving rich browser interactivity, DOM animations, and modern full-stack apps." },
+            ar: { cat: "تطوير الويب", desc: "اللغة الأساسية لإضافة التفاعل والحركة والمنطق البرمجي المتقدم في صفحات وتطبيقات الويب." }
+        },
+        typescript: {
+            name: "TypeScript",
+            color: "#A855F7",
+            en: { cat: "Typed JS", desc: "Strongly typed superset of JavaScript ensuring scalable, bug-resistant web and backend architectures." },
+            ar: { cat: "تطوير الويب", desc: "امتداد قوي للـ JavaScript يوفر فحص الأنواع لبناء مشاريع ضخمة وموثوقة خالية من الأخطاء." }
+        },
+        html5: {
+            name: "HTML5",
+            color: "#EF4444",
+            en: { cat: "Web Markup", desc: "Semantic, SEO-friendly document structure forming the accessible backbone of every web interface." },
+            ar: { cat: "بنية الويب", desc: "البنية الدلالية القياسية لبناء صفحات ويب منظمة ومتوافقة مع محركات البحث ومعايير الوصول." }
+        },
+        css3: {
+            name: "CSS3",
+            color: "#A855F7",
+            en: { cat: "Styling & 3D", desc: "Responsive layouts, Flexbox, CSS Grid, glassmorphism, and hardware-accelerated 3D transitions." },
+            ar: { cat: "التصميم والتنسيق", desc: "تصميم واجهات متجاوبة وعصرية باستخدام Grid و Flexbox مع حركات ثلاثية الأبعاد سلسة." }
+        },
+        react: {
+            name: "React",
+            color: "#22C55E",
+            en: { cat: "Frontend UI", desc: "Component-based library for building reactive dashboards, landing pages, and modular user interfaces." },
+            ar: { cat: "واجهات أمامية", desc: "مكتبة لبناء واجهات مستخدم تفاعلية وسريعة عبر مكونات برمجية قابلة لإعادة الاستخدام." }
+        },
+        nextjs: {
+            name: "Next.js",
+            color: "#FFFFFF",
+            en: { cat: "Full-Stack React", desc: "Production React framework delivering server rendering, SEO optimization, API routes, and edge speed." },
+            ar: { cat: "إطار عمل متكامل", desc: "إطار عمل React احترافي يدعم الأداء الفائق وتحسين محركات البحث وبناء منصات كاملة." }
+        },
+        nodejs: {
+            name: "Node.js",
+            color: "#22C55E",
+            en: { cat: "Backend Runtime", desc: "Event-driven JavaScript runtime powering REST APIs, serverless functions, and real-time services." },
+            ar: { cat: "بيئة الخادم", desc: "بيئة تشغيل سريعة لبناء واجهات برمجة التطبيقات (APIs) ودوال الخادم السحابية." }
+        },
+        express: {
+            name: "Express.js",
+            color: "#FACC15",
+            en: { cat: "Backend API", desc: "Minimalist Node.js web framework for clean routing, middleware validation, and secure backend endpoints." },
+            ar: { cat: "إطار خادم", desc: "إطار عمل خفيف لـ Node.js لتنظيم المسارات وحماية الطلبات وبناء خدمات خلفية منظمة." }
+        },
+        mysql: {
+            name: "MySQL",
+            color: "#A855F7",
+            en: { cat: "Relational DB", desc: "Reliable structured relational database for organized business data, queries, and transactional integrity." },
+            ar: { cat: "قاعدة بيانات", desc: "نظام إدارة قواعد بيانات علائقية موثوق لتخزين بيانات المشاريع والأعمال وتنظيم الاستعلامات." }
+        },
+        firebase: {
+            name: "Firebase",
+            color: "#FACC15",
+            en: { cat: "Cloud & Auth", desc: "Google cloud suite for mobile authentication, push notifications, real-time sync, and app analytics." },
+            ar: { cat: "سحابة جوجل", desc: "منصة متكاملة من جوجل لمصادقة المستخدمين والإشعارات الفورية ومزامنة بيانات التطبيقات." }
+        },
+        supabase: {
+            name: "Supabase",
+            color: "#22C55E",
+            en: { cat: "Postgres & RLS", desc: "Open-source backend platform offering Postgres databases, authentication, storage, and Row-Level Security." },
+            ar: { cat: "خادم وقواعد بيانات", desc: "منصة خلفية مبنية على Postgres مع مصادقة وتخزين ملفات وقواعد أمان صارمة للبيانات." }
+        },
+        git: {
+            name: "Git",
+            color: "#EF4444",
+            en: { cat: "Version Control", desc: "Distributed version control system tracking clean commit history, branching, and safe code rollbacks." },
+            ar: { cat: "إدارة النسخ", desc: "نظام للتحكم في نسخ الكود البرمجي وتتبع التعديلات والعمل بأمان عبر الفروع البرمجية." }
+        },
+        github: {
+            name: "GitHub",
+            color: "#FFFFFF",
+            en: { cat: "Code & CI/CD", desc: "Cloud repository hosting for project collaboration, automated deployments, and portfolio version management." },
+            ar: { cat: "استضافة الأكواد", desc: "منصة لاستضافة المستودعات البرمجية وإدارة المشاريع والربط التلقائي مع النشر السحابي." }
+        },
+        python: {
+            name: "Python",
+            color: "#FACC15",
+            en: { cat: "Automation & AI", desc: "Versatile language used for backend scripting, data processing, automation workflows, and AI integration." },
+            ar: { cat: "الأتمتة والذكاء", desc: "لغة متعددة الاستخدامات لكتابة السكربتات، أتمتة المهام، معالجة البيانات وتطبيقات الذكاء." }
+        },
+        unity: {
+            name: "Unity",
+            color: "#A855F7",
+            en: { cat: "3D & Game Engine", desc: "Real-time 3D and interactive simulation engine for cross-platform mobile and desktop experiences." },
+            ar: { cat: "محرك ألعاب و 3D", desc: "محرك قوي لتطوير الألعاب والتجارب التفاعلية ثلاثية الأبعاد على الهواتف والحاسوب." }
+        },
+        ai: {
+            name: "AI Tools",
+            color: "#A855F7",
+            en: { cat: "AI Engineering", desc: "Modern LLM APIs, Google AI Studio, prompt workflows, and intelligent automation integrated into apps." },
+            ar: { cat: "أدوات الذكاء الاصطناعي", desc: "دمج نماذج الذكاء الاصطناعي و Google AI Studio وأدوات الأتمتة الذكية داخل المواقع والتطبيقات." }
+        }
+    };
+
+    const toolboxStage = document.getElementById("toolboxStage");
+    const toolboxCase = document.getElementById("toolboxCase");
+    const toolboxLid = document.getElementById("toolboxLid");
+    const toolboxToggleBtn = document.getElementById("toolboxToggleBtn");
+    const toolboxToggleLabel = document.getElementById("toolboxToggleLabel");
+    const toolboxReadinessPct = document.getElementById("toolboxReadinessPct");
+    const toolboxProgressFill = document.getElementById("toolboxProgressFill");
+    const toolboxKeys = document.querySelectorAll(".tech-key");
+    const toolboxCatPills = document.querySelectorAll(".toolbox-cat-pill");
+    const inspectorIcon = document.getElementById("inspectorIcon");
+    const inspectorName = document.getElementById("inspectorName");
+    const inspectorCategory = document.getElementById("inspectorCategory");
+    const inspectorDesc = document.getElementById("inspectorDesc");
+
+    let activeTechKey = "flutter";
+
+    function selectTechKey(techId) {
+        const meta = TECH_DATA[techId];
+        if (!meta) return;
+        activeTechKey = techId;
+
+        toolboxKeys.forEach((btn) => {
+            const match = btn.dataset.tech === techId;
+            btn.classList.toggle("is-selected", match);
+            if (match && inspectorIcon) {
+                const srcIcon = btn.querySelector(".key-icon");
+                if (srcIcon) {
+                    inspectorIcon.innerHTML = srcIcon.innerHTML;
+                    inspectorIcon.style.color = meta.color;
+                    inspectorIcon.style.borderColor = meta.color;
+                }
+            }
+        });
+
+        const lang = currentLang === "ar" ? "ar" : "en";
+        if (inspectorName) inspectorName.textContent = meta.name;
+        if (inspectorCategory) inspectorCategory.textContent = meta[lang].cat;
+        if (inspectorDesc) inspectorDesc.textContent = meta[lang].desc;
+    }
+
+    function setToolboxOpen(isOpen) {
+        if (!toolboxCase || !toolboxStage) return;
+        toolboxCase.classList.toggle("is-open", isOpen);
+        toolboxStage.classList.toggle("is-open", isOpen);
+
+        if (toolboxToggleBtn) {
+            toolboxToggleBtn.setAttribute("aria-expanded", String(isOpen));
+            toolboxToggleBtn.classList.toggle("is-closed", !isOpen);
+        }
+        if (toolboxToggleLabel) {
+            const lang = currentLang === "ar" ? "ar" : "en";
+            const textMap = {
+                en: isOpen ? "Close Toolbox" : "Open Toolbox",
+                ar: isOpen ? "أغلق الحقيبة" : "افتح الحقيبة"
+            };
+            toolboxToggleLabel.textContent = textMap[lang];
+        }
+        if (toolboxReadinessPct && toolboxProgressFill) {
+            toolboxReadinessPct.textContent = isOpen ? "100%" : "0%";
+            toolboxProgressFill.style.width = isOpen ? "100%" : "0%";
+        }
+    }
+
+    window.syncToolboxLanguage = function (lang) {
+        selectTechKey(activeTechKey);
+        if (toolboxCase) {
+            const isOpen = toolboxCase.classList.contains("is-open");
+            if (toolboxToggleLabel) {
+                toolboxToggleLabel.textContent =
+                    lang === "ar"
+                        ? isOpen ? "أغلق الحقيبة" : "افتح الحقيبة"
+                        : isOpen ? "Close Toolbox" : "Open Toolbox";
+            }
+        }
+    };
+
+    if (toolboxCase && toolboxStage) {
+        toolboxToggleBtn?.addEventListener("click", () => {
+            const isOpen = toolboxCase.classList.contains("is-open");
+            setToolboxOpen(!isOpen);
+        });
+
+        toolboxLid?.addEventListener("click", () => {
+            const isOpen = toolboxCase.classList.contains("is-open");
+            setToolboxOpen(!isOpen);
+        });
+
+        toolboxLid?.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                toolboxLid.click();
+            }
+        });
+
+        toolboxKeys.forEach((btn) => {
+            btn.addEventListener("click", () => {
+                if (!toolboxCase.classList.contains("is-open")) {
+                    setToolboxOpen(true);
+                }
+                selectTechKey(btn.dataset.tech);
+            });
+        });
+
+        toolboxCatPills.forEach((pill) => {
+            pill.addEventListener("click", () => {
+                if (!toolboxCase.classList.contains("is-open")) {
+                    setToolboxOpen(true);
+                }
+                toolboxCatPills.forEach((p) => p.classList.remove("active"));
+                pill.classList.add("active");
+
+                const cat = pill.dataset.cat || "all";
+                let firstMatch = null;
+                let matchCount = 0;
+
+                toolboxKeys.forEach((btn) => {
+                    const matches = cat === "all" || btn.dataset.cat === cat;
+                    btn.classList.toggle("is-dimmed", !matches);
+                    if (matches) {
+                        matchCount++;
+                        if (!firstMatch) firstMatch = btn.dataset.tech;
+                    }
+                });
+
+                if (toolboxReadinessPct && toolboxProgressFill) {
+                    const pct = cat === "all" ? 100 : Math.round((matchCount / toolboxKeys.length) * 100);
+                    toolboxReadinessPct.textContent = `${pct}%`;
+                    toolboxProgressFill.style.width = `${pct}%`;
+                }
+
+                if (firstMatch) selectTechKey(firstMatch);
+            });
+        });
+
+        // Subtle 3D tilt on desktop hover
+        if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+            let rafId = null;
+            toolboxStage.addEventListener("mousemove", (e) => {
+                if (rafId) cancelAnimationFrame(rafId);
+                rafId = requestAnimationFrame(() => {
+                    const rect = toolboxStage.getBoundingClientRect();
+                    const xRel = (e.clientX - rect.left) / rect.width - 0.5;
+                    const yRel = (e.clientY - rect.top) / rect.height - 0.5;
+                    toolboxCase.style.setProperty("--tilt-y", `${(xRel * 8).toFixed(2)}deg`);
+                    toolboxCase.style.setProperty("--tilt-x", `${(-yRel * 6).toFixed(2)}deg`);
+                });
+            });
+
+            toolboxStage.addEventListener("mouseleave", () => {
+                toolboxCase.style.setProperty("--tilt-y", "0deg");
+                toolboxCase.style.setProperty("--tilt-x", "0deg");
+            });
+        }
+
+        // Initialize active inspector language on load
+        selectTechKey("flutter");
     }
 
     // ----------------------------------------

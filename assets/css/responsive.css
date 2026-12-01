@@ -111,8 +111,46 @@
         grid-template-columns: 1fr;
     }
 
-    .skills-bento-grid {
-        grid-template-columns: repeat(2, 1fr);
+    .toolbox-3d-stage.is-open {
+        padding-top: 315px;
+    }
+
+    .toolbox-tray-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+    }
+
+    .toolbox-recessed-slot {
+        display: none;
+    }
+
+    .tech-key {
+        min-height: 54px;
+        padding: 6px 3px;
+    }
+
+    .key-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 17px;
+    }
+    .key-icon svg {
+        width: 17px;
+        height: 17px;
+    }
+    .key-name {
+        font-size: 9.5px;
+    }
+
+    .lid-stamp {
+        width: 44px;
+        height: 44px;
+        font-size: 7.5px;
+    }
+
+    .toolbox-inspector {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .testimonials-bento {
@@ -152,5 +190,18 @@
     .project-thumb-badge {
         width: 48px;
         height: 48px;
+    }
+
+    .toolbox-3d-stage.is-open {
+        padding-top: 300px;
+    }
+
+    .toolbox-tray-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+    }
+
+    .tech-key {
+        min-height: 50px;
     }
 }
