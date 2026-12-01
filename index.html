@@ -19,7 +19,6 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/animations.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
 
     <!-- Google Fonts -->
@@ -1060,18 +1059,32 @@
                 </div>
 
                 <form id="contact-form">
+                    <div class="hp-field" aria-hidden="true">
+                        <label for="hp_website">Website</label>
+                        <input
+                            type="text"
+                            id="hp_website"
+                            name="website"
+                            tabindex="-1"
+                            autocomplete="off">
+                    </div>
+
                     <div class="form-row-2">
                         <input
                             type="text"
                             id="name"
                             name="name"
                             placeholder="Your Name"
+                            minlength="2"
+                            maxlength="80"
                             required>
                         <input
                             type="email"
                             id="email"
                             name="email"
                             placeholder="Your Email"
+                            minlength="5"
+                            maxlength="120"
                             required>
                     </div>
 
@@ -1080,6 +1093,8 @@
                         id="subject"
                         name="subject"
                         placeholder="Subject"
+                        minlength="2"
+                        maxlength="120"
                         required>
 
                     <textarea
@@ -1087,6 +1102,8 @@
                         name="message"
                         rows="5"
                         placeholder="Write your message..."
+                        minlength="5"
+                        maxlength="2000"
                         required></textarea>
 
                     <button type="submit">
@@ -1114,22 +1131,13 @@
     <a href="#contact" class="floating-promo-btn" data-i18n="promo.floating">🔥 Get 50% OFF</a>
 
     <!-- JS Libraries & App Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
 
     <script src="assets/js/app.js"></script>
     <script src="assets/js/email.js"></script>
-    <!-- Firebase -->
-    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore-compat.js"></script>
-    <script src="assets/js/firebase.js"></script>
     <script src="assets/js/particles.js"></script>
-    <script src="assets/js/cursor.js"></script>
-    <script src="assets/js/animations.js"></script>
-    <script src="assets/js/counters.js"></script>
 
 </body>
 </html>

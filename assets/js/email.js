@@ -26,11 +26,13 @@ document.addEventListener("DOMContentLoaded", () => {
             status.textContent = "Sending your message...";
         }
 
+        const hpInput = form.querySelector('input[name="website"]');
         const formData = {
             name: form.name.value.trim(),
             email: form.email.value.trim(),
             subject: form.subject.value.trim(),
-            message: form.message.value.trim()
+            message: form.message.value.trim(),
+            website: hpInput ? hpInput.value.trim() : ""
         };
 
         try {
@@ -46,7 +48,6 @@ document.addEventListener("DOMContentLoaded", () => {
             const result = await response.json().catch(() => ({}));
 
             if (response.ok && result.success) {
-                // Success: "✅ Message sent successfully!" (green), reset form.
                 if (status) {
                     status.style.color = "#22C55E";
                     status.textContent = "✅ Message sent successfully!";
@@ -56,34 +57,21 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
 
                 form.reset();
-
-                // Optional Firestore backup if available
-                if (typeof db !== "undefined") {
-                    try {
-                        await db.collection("messages").add({
-                            name: formData.name,
-                            email: formData.email,
-                            subject: formData.subject,
-                            message: formData.message,
-                            createdAt: firebase.firestore.FieldValue.serverTimestamp()
-                        });
-                    } catch (dbErr) {
-                        console.warn("Firestore backup notice:", dbErr);
-                    }
-                }
             } else {
-                throw new Error(result.error || `HTTP ${response.status}: Failed to send message`);
+                const safeMsg =
+                    response.status === 429
+                        ? "⏳ Too many requests. Please wait a few minutes and try again."
+                        : result.error || "Failed to send message.";
+                throw new Error(safeMsg);
             }
         } catch (error) {
-            // Error: "❌ Failed to send message." (red), log real error to console.
-            console.error("Failed to send contact message:", error);
+            console.error("Contact submission notice:", error.message);
 
             if (status) {
                 status.style.color = "#EF4444";
-                status.textContent = "❌ Failed to send message.";
+                status.textContent = `❌ ${error.message || "Failed to send message."}`;
             }
         } finally {
-            // Re-enable submit button
             if (button) {
                 button.disabled = false;
                 button.innerHTML = originalButtonText;

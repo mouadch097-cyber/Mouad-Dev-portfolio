@@ -1802,6 +1802,17 @@ section {
     gap: 11px;
 }
 
+/* Bot Honeypot field (hidden from real users and screen readers) */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
 .form-row-2 {
     display: grid;
     grid-template-columns: 1fr 1fr;

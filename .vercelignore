@@ -1,0 +1,15 @@
+# Never deploy internal docs, scripts, git hooks, env files, or backups to production
+.git
+.gitignore
+.githooks
+.env
+.env.*
+scripts
+SECURITY-REPORT.md
+DEPLOY.md
+README.md
+*.sql
+*.zip
+*.tar.gz
+*.bak
+*.log
