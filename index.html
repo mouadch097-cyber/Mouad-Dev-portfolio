@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mouad.Dev | Full Stack & Mobile Developer</title>
+    <title>Mouad.Dev | Full Stack Web & Mobile Developer</title>
 
     <meta name="description"
-        content="Mouad.Dev - Full Stack Developer, Mobile App Developer, AI Developer, Creative Designer">
+        content="Mouad.Dev - Full Stack Web Developer specializing in modern technologies, creating fast, beautiful and scalable web applications.">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/images/logo.png">
@@ -24,7 +24,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap"
         rel="stylesheet">
 
     <!-- Theme & Language Early Init -->
@@ -41,13 +41,9 @@
     <!-- Font Awesome -->
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
-    <!-- AOS -->
-    <link rel="stylesheet"
-        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
 </head>
 
-<body>
+<body class="futuristic-theme">
 
     <!-- Loading Screen -->
     <div id="loader">
@@ -65,11 +61,11 @@
     <!-- Particles Background -->
     <div id="particles-js"></div>
 
-    <!-- Top Navigation Bar (matches CodeCraft reference) -->
-    <header class="site-header">
+    <!-- Sticky Futuristic Navigation Bar -->
+    <header class="futuristic-header">
         <nav class="navbar">
             <a href="#home" class="logo">
-                <span class="logo-badge"><i class="fas fa-code"></i></span>
+                <img src="./assets/images/logo.png" alt="Mouad.Dev Logo" class="nav-logo-img">
                 <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
             </a>
 
@@ -78,7 +74,6 @@
                 <li><a href="#about" data-i18n="nav.about">About</a></li>
                 <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
                 <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
-                <li><a href="#services" data-i18n="nav.services">Services</a></li>
                 <li><a href="catalog.html" data-i18n="nav.catalog">Catalog</a></li>
                 <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
@@ -92,7 +87,7 @@
                 </button>
                 <a href="#contact" class="hire-btn">
                     <span data-i18n="nav.hire">Hire Me</span>
-                    <i class="fas fa-arrow-up-right-from-square"></i>
+                    <i class="fas fa-paper-plane"></i>
                 </a>
                 <div class="menu-btn" aria-label="Menu">
                     <i class="fa-solid fa-bars"></i>
@@ -101,766 +96,368 @@
         </nav>
     </header>
 
-    <!-- Main Container -->
-    <main class="page-container">
+    <main class="nx-shell">
 
-        <!-- 1. Split Hero Section (matches top of CodeCraft reference) -->
-        <section id="home" class="cc-hero" data-aos-disabled="true">
-            <div class="cc-hero-left">
-                <span class="cc-eyebrow-pill" data-i18n="hero.eyebrow">I'M A FULL STACK & MOBILE DEVELOPER</span>
+        <!-- 1. HERO SECTION (Glowing Frame + Workspace Image) -->
+        <section id="home" class="nx-frame nx-hero">
+            <div class="nx-hero-grid">
+                <div class="nx-hero-left">
+                    <div class="nx-pill-badge">
+                        <span class="nx-pulse-dot"></span>
+                        <span data-i18n="hero.badge">I'm a Web Developer</span>
+                    </div>
 
-                <h1 class="cc-hero-title">
-                    <span data-i18n="hero.greeting">Hi, I'm</span>
-                    <span class="cc-name-accent" data-i18n="hero.first_name">Mouad</span>
-                    <br>
-                    <span data-i18n="hero.headline">I build things for the web & mobile.</span>
-                </h1>
+                    <h1 class="nx-hero-title">
+                        <span data-i18n="hero.greeting">Hi, I'm</span> <span class="nx-cyan-text" data-i18n="hero.first_name">Mouad</span>
+                        <br>
+                        <span data-i18n="hero.subtitle_line">I build things for the</span> <span class="nx-blue-text" data-i18n="hero.subtitle_word">web.</span>
+                    </h1>
 
-                <p class="cc-typing-wrap">
-                    <span id="typing"></span>
-                </p>
+                    <p class="nx-hero-desc" data-i18n="hero.description">
+                        I'm a passionate web developer specializing in modern technologies, creating fast, beautiful and scalable web applications.
+                    </p>
 
-                <p class="cc-hero-desc" data-i18n="hero.description">
-                    I build premium websites, Android applications, AI solutions and modern digital experiences focused on performance, creativity and user experience.
-                </p>
+                    <div class="nx-hero-actions">
+                        <a href="#projects" class="nx-btn-glow">
+                            <span data-i18n="hero.view_work">View My Work</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="assets/Mouad-Dev-Catalog.pdf" download="Mouad-Dev-Catalog.pdf" class="nx-btn-glass">
+                            <span data-i18n="hero.download_cv">Download CV</span>
+                            <i class="fas fa-download"></i>
+                        </a>
+                    </div>
 
-                <div class="cc-hero-cta-row">
-                    <a href="#projects" class="cc-btn-primary">
-                        <span data-i18n="hero.view_work">View My Work</span>
-                        <i class="fas fa-arrow-up-right-from-square"></i>
-                    </a>
-                    <a href="assets/Mouad-Dev-Catalog.pdf" download="Mouad-Dev-Catalog.pdf" class="cc-btn-outline">
-                        <span data-i18n="hero.download_catalog">Download Catalog</span>
-                        <i class="fas fa-download"></i>
-                    </a>
-                </div>
-
-                <div class="cc-hero-tech-strip">
-                    <span class="cc-tech-strip-label" data-i18n="hero.tech_label">TECHNOLOGIES I WORK WITH</span>
-                    <div class="cc-tech-icons-row">
-                        <div class="cc-tech-badge" title="HTML5"><img src="assets/images/tech/html5.svg" alt="HTML5"></div>
-                        <div class="cc-tech-badge" title="CSS3"><img src="assets/images/tech/css3.svg" alt="CSS3"></div>
-                        <div class="cc-tech-badge" title="JavaScript"><img src="assets/images/tech/javascript.svg" alt="JavaScript"></div>
-                        <div class="cc-tech-badge" title="TypeScript"><img src="assets/images/tech/typescript.svg" alt="TypeScript"></div>
-                        <div class="cc-tech-badge" title="React"><img src="assets/images/tech/react.svg" alt="React"></div>
-                        <div class="cc-tech-badge" title="Node.js"><img src="assets/images/tech/nodejs.svg" alt="Node.js"></div>
-                        <div class="cc-tech-badge" title="Flutter"><img src="assets/images/tech/flutter.svg" alt="Flutter"></div>
-                        <div class="cc-tech-badge" title="Firebase"><img src="assets/images/tech/firebase.svg" alt="Firebase"></div>
-                        <div class="cc-tech-badge" title="Git"><img src="assets/images/tech/git.svg" alt="Git"></div>
+                    <div class="nx-hero-tech">
+                        <span class="nx-tech-label" data-i18n="hero.tech_label">Technologies I work with:</span>
+                        <div class="nx-tech-row">
+                            <span class="nx-tech-chip" title="React"><img src="assets/images/tech/react.svg" alt="React"></span>
+                            <span class="nx-tech-chip" title="Next.js"><img src="assets/images/tech/nextjs.svg" alt="Next.js" class="icon-invert"></span>
+                            <span class="nx-tech-chip" title="TypeScript"><img src="assets/images/tech/typescript.svg" alt="TypeScript"></span>
+                            <span class="nx-tech-chip" title="JavaScript"><img src="assets/images/tech/javascript.svg" alt="JavaScript"></span>
+                            <span class="nx-tech-chip" title="Tailwind CSS"><img src="assets/images/tech/tailwindcss.svg" alt="Tailwind CSS"></span>
+                            <span class="nx-tech-chip" title="Firebase"><img src="assets/images/tech/firebase.svg" alt="Firebase"></span>
+                            <span class="nx-tech-chip" title="Git"><img src="assets/images/tech/git.svg" alt="Git"></span>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="cc-hero-right">
-                <div class="cc-dot-pattern" aria-hidden="true"></div>
-                <div class="cc-purple-orb" aria-hidden="true"></div>
-                <div class="cc-portrait-wrap">
-                    <img src="./assets/images/photo_2026-07-19_17-45-34-removebg-preview.png" alt="Mouad.Dev Portrait" class="cc-portrait-img">
-                </div>
-
-                <!-- Floating Code Card (matches reference right side) -->
-                <div class="cc-code-card">
-                    <div class="cc-code-head">
-                        <span class="cc-code-title">&lt;/&gt; Code</span>
-                        <span class="cc-code-dots">
-                            <i class="dot-red"></i>
-                            <i class="dot-yellow"></i>
-                            <i class="dot-green"></i>
-                        </span>
+                <div class="nx-hero-right">
+                    <div class="nx-workspace-frame">
+                        <img src="assets/images/workspace-hero.jpg" alt="Mouad.Dev Developer Workspace" class="nx-workspace-img">
+                        <div class="nx-workspace-glow"></div>
                     </div>
-                    <pre class="cc-code-body"><code><span class="tk-purple">const</span> <span class="tk-white">developer</span> = {
-  <span class="tk-muted">name:</span> <span class="tk-green">"Mouad.Dev"</span>,
-  <span class="tk-muted">skills:</span> [<span class="tk-yellow">"Flutter"</span>, <span class="tk-yellow">"React"</span>, <span class="tk-yellow">"Next.js"</span>],
-  <span class="tk-muted">promo:</span> <span class="tk-green">"MOUAD50 (50% OFF)"</span>
-};</code></pre>
                 </div>
             </div>
         </section>
 
-        <!-- 2. About Me + 2x2 Stats Grid (matches About section of reference) -->
-        <section id="about" class="cc-about" data-aos-disabled="true">
-            <div class="cc-about-left">
-                <span class="cc-section-eyebrow" data-i18n="about.eyebrow">ABOUT ME</span>
-                <h2 class="cc-section-title" data-i18n="about.headline">
-                    I'm passionate about creating digital solutions
+        <!-- 2. ABOUT SECTION (2-Col Layout + 4 Configurable Stat Cards) -->
+        <section id="about" class="nx-frame nx-about">
+            <div class="nx-about-grid">
+                <div class="nx-about-left">
+                    <div class="nx-pill-badge nx-pill-blue">
+                        <i class="fas fa-user"></i>
+                        <span data-i18n="about.badge">About Me</span>
+                    </div>
+
+                    <h2 class="nx-section-title">
+                        <span data-i18n="about.title_pre">I'm passionate about creating</span>
+                        <span class="nx-cyan-text" data-i18n="about.title_accent">digital solutions</span>
+                    </h2>
+
+                    <p class="nx-about-desc" data-i18n="about.description">
+                        With 4+ years of experience in web development, I help businesses and individuals bring their ideas to life through clean, efficient, and user-friendly code.
+                    </p>
+
+                    <a href="catalog.html" class="nx-btn-glass">
+                        <span data-i18n="about.cta_btn">Learn More About Me</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="nx-stats-grid" id="aboutStatsGrid">
+                    <div class="nx-stat-card" data-stat-key="exp">
+                        <div class="nx-stat-icon nx-icon-purple"><i class="fas fa-calendar-check"></i></div>
+                        <div>
+                            <strong class="nx-stat-val">4+</strong>
+                            <span class="nx-stat-lbl" data-i18n="stats.exp">Years Experience</span>
+                        </div>
+                    </div>
+                    <div class="nx-stat-card" data-stat-key="projects">
+                        <div class="nx-stat-icon nx-icon-blue"><i class="fas fa-code"></i></div>
+                        <div>
+                            <strong class="nx-stat-val">50+</strong>
+                            <span class="nx-stat-lbl" data-i18n="stats.projects">Projects Completed</span>
+                        </div>
+                    </div>
+                    <div class="nx-stat-card" data-stat-key="clients">
+                        <div class="nx-stat-icon nx-icon-indigo"><i class="fas fa-face-smile"></i></div>
+                        <div>
+                            <strong class="nx-stat-val">30+</strong>
+                            <span class="nx-stat-lbl" data-i18n="stats.clients">Happy Clients</span>
+                        </div>
+                    </div>
+                    <div class="nx-stat-card" data-stat-key="satisfaction">
+                        <div class="nx-stat-icon nx-icon-cyan"><i class="fas fa-trophy"></i></div>
+                        <div>
+                            <strong class="nx-stat-val">100%</strong>
+                            <span class="nx-stat-lbl" data-i18n="stats.commitment">Client Satisfaction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SKILLS SECTION ("Technologies I Master" — 3 Columns, All 100%, Configurable) -->
+        <section id="skills" class="nx-frame nx-skills">
+            <div class="nx-center-head">
+                <div class="nx-pill-badge nx-pill-cyan">
+                    <i class="fas fa-code"></i>
+                    <span data-i18n="skills.badge">My Skills</span>
+                </div>
+                <h2 class="nx-section-title">
+                    <span data-i18n="skills.title_pre">Technologies I</span>
+                    <span class="nx-emerald-text" data-i18n="skills.title_accent">Master</span>
                 </h2>
-                <p class="cc-about-desc" data-i18n="about.description">
-                    Full Stack Web Developer, Mobile App Developer, AI Developer, Graphic Designer and Video Editor creating high-performance digital experiences.
-                </p>
-                <div class="cc-about-actions">
-                    <a href="catalog.html" class="cc-btn-outline">
-                        <span data-i18n="about.cta_btn">View Full Catalog</span>
-                        <i class="fas fa-book-open"></i>
-                    </a>
-                    <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="cc-btn-green">
-                        <i class="fab fa-whatsapp"></i>
-                        <span data-i18n="hero.whatsapp_btn">WhatsApp</span>
-                    </a>
-                </div>
             </div>
 
-            <div class="cc-stats-grid">
-                <div class="cc-stat-cell">
-                    <div class="cc-stat-icon"><i class="fas fa-calendar-check"></i></div>
-                    <div>
-                        <strong class="cc-stat-val">3+</strong>
-                        <span class="cc-stat-lbl" data-i18n="stats.exp">Years Exp</span>
+            <div class="nx-skills-cols" id="skillsGrid">
+                <!-- Column 1 -->
+                <div class="nx-skill-group">
+                    <div class="nx-skill-row" data-skill-id="html">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/html5.svg" alt="HTML"> HTML</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                </div>
-                <div class="cc-stat-cell">
-                    <div class="cc-stat-icon"><i class="fas fa-code"></i></div>
-                    <div>
-                        <strong class="cc-stat-val">25+</strong>
-                        <span class="cc-stat-lbl" data-i18n="stats.projects">Projects</span>
+                    <div class="nx-skill-row" data-skill-id="css">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/css3.svg" alt="CSS"> CSS</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                </div>
-                <div class="cc-stat-cell">
-                    <div class="cc-stat-icon"><i class="fas fa-face-smile"></i></div>
-                    <div>
-                        <strong class="cc-stat-val">15+</strong>
-                        <span class="cc-stat-lbl" data-i18n="stats.clients">Happy Clients</span>
+                    <div class="nx-skill-row" data-skill-id="js">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/javascript.svg" alt="JavaScript"> JavaScript</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                </div>
-                <div class="cc-stat-cell">
-                    <div class="cc-stat-icon"><i class="fas fa-trophy"></i></div>
-                    <div>
-                        <strong class="cc-stat-val">100%</strong>
-                        <span class="cc-stat-lbl" data-i18n="stats.commitment">Commitment</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 3. My Skills / Technologies I Master (3-col progress bars with official SVGs) -->
-        <section id="skills" class="cc-skills" data-aos-disabled="true">
-            <div class="cc-section-header-center">
-                <span class="cc-section-eyebrow" data-i18n="skills.eyebrow">MY SKILLS</span>
-                <h2 class="cc-section-title" data-i18n="skills.master_heading">Technologies I Master</h2>
-            </div>
-
-            <div class="cc-skills-grid">
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/html5.svg" alt="HTML5"><span>HTML5</span></div>
-                        <span class="cc-skill-pct">95%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:95%"></div></div>
                 </div>
 
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/css3.svg" alt="CSS3"><span>CSS3</span></div>
-                        <span class="cc-skill-pct">92%</span>
+                <!-- Column 2 -->
+                <div class="nx-skill-group">
+                    <div class="nx-skill-row" data-skill-id="react">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/react.svg" alt="React.js"> React.js</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:92%"></div></div>
+                    <div class="nx-skill-row" data-skill-id="nextjs">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/nextjs.svg" alt="Next.js" class="icon-invert"> Next.js</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                    </div>
+                    <div class="nx-skill-row" data-skill-id="typescript">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/typescript.svg" alt="TypeScript"> TypeScript</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                    </div>
                 </div>
 
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/javascript.svg" alt="JavaScript"><span>JavaScript</span></div>
-                        <span class="cc-skill-pct">90%</span>
+                <!-- Column 3 -->
+                <div class="nx-skill-group">
+                    <div class="nx-skill-row" data-skill-id="nodejs">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/nodejs.svg" alt="Node.js"> Node.js</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:90%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/react.svg" alt="React"><span>React.js</span></div>
-                        <span class="cc-skill-pct">85%</span>
+                    <div class="nx-skill-row" data-skill-id="tailwind">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/tailwindcss.svg" alt="Tailwind CSS"> Tailwind CSS</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:85%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/nextjs.svg" alt="Next.js" class="icon-invert"><span>Next.js</span></div>
-                        <span class="cc-skill-pct">84%</span>
+                    <div class="nx-skill-row" data-skill-id="firebase">
+                        <div class="nx-skill-meta">
+                            <span class="nx-skill-label"><img src="assets/images/tech/firebase.svg" alt="Firebase"> Firebase</span>
+                            <span class="nx-skill-pct">100%</span>
+                        </div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
                     </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:84%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/typescript.svg" alt="TypeScript"><span>TypeScript</span></div>
-                        <span class="cc-skill-pct">85%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:85%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/flutter.svg" alt="Flutter"><span>Flutter</span></div>
-                        <span class="cc-skill-pct">92%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:92%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/dart.svg" alt="Dart"><span>Dart</span></div>
-                        <span class="cc-skill-pct">90%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:90%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/firebase.svg" alt="Firebase"><span>Firebase</span></div>
-                        <span class="cc-skill-pct">88%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:88%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/nodejs.svg" alt="Node.js"><span>Node.js</span></div>
-                        <span class="cc-skill-pct">82%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:82%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/express.svg" alt="Express.js" class="icon-invert"><span>Express.js</span></div>
-                        <span class="cc-skill-pct">80%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:80%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/supabase.svg" alt="Supabase"><span>Supabase</span></div>
-                        <span class="cc-skill-pct">82%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:82%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/mysql.svg" alt="MySQL"><span>MySQL</span></div>
-                        <span class="cc-skill-pct">85%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:85%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/python.svg" alt="Python"><span>Python</span></div>
-                        <span class="cc-skill-pct">80%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:80%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/unity.svg" alt="Unity" class="icon-invert"><span>Unity 3D</span></div>
-                        <span class="cc-skill-pct">76%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:76%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/git.svg" alt="Git"><span>Git</span></div>
-                        <span class="cc-skill-pct">88%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:88%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/github.svg" alt="GitHub" class="icon-invert"><span>GitHub</span></div>
-                        <span class="cc-skill-pct">90%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:90%"></div></div>
-                </div>
-
-                <div class="cc-skill-item">
-                    <div class="cc-skill-top">
-                        <div class="cc-skill-name"><img src="assets/images/tech/google-ai.svg" alt="AI Tools"><span>AI Tools</span></div>
-                        <span class="cc-skill-pct">88%</span>
-                    </div>
-                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:88%"></div></div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. Featured Projects (3-Column Grid + Hover/Tap Bilingual Reveal) -->
-        <section id="projects" class="cc-projects" data-aos-disabled="true">
-            <div class="cc-section-header-center">
-                <span class="cc-section-eyebrow" data-i18n="projects.eyebrow">FEATURED PROJECTS</span>
-                <h2 class="cc-section-title" data-i18n="projects.recent_heading">Some of My Recent Work</h2>
-                <p class="cc-section-sub" data-i18n="projects.hover_hint">Hover or tap a card to reveal bilingual details</p>
+        <!-- 4. FEATURED PROJECTS ("Some of My Recent Work") -->
+        <section id="projects" class="nx-frame nx-projects">
+            <div class="nx-center-head">
+                <div class="nx-pill-badge nx-pill-blue">
+                    <i class="fas fa-layer-group"></i>
+                    <span data-i18n="projects.badge">Featured Projects</span>
+                </div>
+                <h2 class="nx-section-title">
+                    <span data-i18n="projects.title_pre">Some of My</span>
+                    <span class="nx-cyan-text" data-i18n="projects.title_accent">Recent Work</span>
+                </h2>
             </div>
 
-            <div class="cc-search-wrap">
-                <input type="text" id="homeProjectSearch" data-i18n-placeholder="search.placeholder" placeholder="Search projects, apps, or tech (e.g. Flutter, Next.js)...">
-                <i class="fas fa-search"></i>
-            </div>
-
-            <div class="cc-projects-grid" id="homeProjectsGrid">
-
-                <!-- 01. Idara Pro -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">01</span>
-                        <span class="cc-project-cat">Google Play</span>
+            <div class="nx-projects-grid">
+                <!-- Project 01 — Idara Pro -->
+                <article class="project-card nx-project-card" tabindex="0">
+                    <div class="nx-project-thumb">
+                        <span class="nx-proj-num">01</span>
+                        <span class="nx-proj-platform"><i class="fas fa-mobile-screen"></i> Mobile App</span>
                         <img src="./assets/images/idara-pro.jpg" alt="Idara Pro">
                     </div>
-                    <div class="cc-project-body">
-                        <h3>Idara Pro</h3>
-                        <p class="cc-project-tagline">Comprehensive administrative management Android app.</p>
-                        <div class="project-tech">
-                            <span>Android</span><span>Mobile</span><span>Google Play</span>
+                    <div class="nx-project-info">
+                        <div class="nx-proj-icon nx-icon-blue"><i class="fas fa-chart-column"></i></div>
+                        <div class="nx-proj-text">
+                            <h3>Idara Pro</h3>
+                            <p>Business &amp; Debt Management App for smarter organization.</p>
                         </div>
-                        <div class="cc-project-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                <i class="fab fa-google-play"></i> View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="nx-proj-arrow nx-arrow-blue" aria-label="View Idara Pro">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
                     </div>
                     <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>A comprehensive management application designed to streamline daily administrative tasks with a clean and intuitive interface.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>تطبيق إداري متكامل مصمم لتبسيط وتنظيم المهام الإدارية اليومية بواجهة نظيفة وسهلة الاستخدام.</p>
-                                </div>
+                        <div class="project-bilingual-desc">
+                            <div class="desc-box en">
+                                <span class="desc-lang-label">English</span>
+                                <p>Business &amp; Debt Management Android app designed to streamline daily administrative tasks.</p>
                             </div>
-                            <div class="project-links">
-                                <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="playstore-btn">
-                                    <i class="fab fa-google-play"></i> Google Play
-                                </a>
+                            <div class="desc-box ar">
+                                <span class="desc-lang-label">العربية</span>
+                                <p>تطبيق إداري متكامل لإدارة الأعمال والديون وتنظيم المهام اليومية بذكاء.</p>
                             </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="playstore-btn">
+                                <i class="fab fa-google-play"></i> View Project
+                            </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- 02. Muslim Note -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">02</span>
-                        <span class="cc-project-cat">Google Play</span>
-                        <img src="./assets/images/muslim-note.png" alt="Muslim Note">
-                    </div>
-                    <div class="cc-project-body">
-                        <h3>Muslim Note</h3>
-                        <p class="cc-project-tagline">Prayer times, Qibla, Quran Surahs & smart Tasbih app.</p>
-                        <div class="project-tech">
-                            <span>Android</span><span>Mobile</span><span>Google Play</span>
-                        </div>
-                        <div class="cc-project-footer">
-                            <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                <i class="fab fa-google-play"></i> View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>A spiritual companion app offering prayer times, Qibla direction, Quranic Surahs, and a smart Tasbih to support your daily worship.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>تطبيق رفيق المسلم اليومي يقدم مواقيت الصلاة، اتجاه القبلة، سور القرآن الكريم، ومسبحة ذكية لدعم عباداتك اليومية.</p>
-                                </div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app" target="_blank" rel="noopener noreferrer" class="playstore-btn">
-                                    <i class="fab fa-google-play"></i> Google Play
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 03. Coach DZK -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">03</span>
-                        <span class="cc-project-cat">Web App</span>
-                        <img src="./assets/images/coach-dzk.png" alt="Coach DZK">
-                    </div>
-                    <div class="cc-project-body">
-                        <h3>Coach DZK</h3>
-                        <p class="cc-project-tagline">Fitness & boxing coaching platform with custom programs.</p>
-                        <div class="project-tech">
-                            <span>React</span><span>Vite</span><span>Tailwind</span><span>Node.js</span>
-                        </div>
-                        <div class="cc-project-footer">
-                            <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                            <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>Professional fitness and boxing coaching platform featuring personalized workout programs, trainer credentials, and seamless client conversion.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>منصة احترافية للتدريب الرياضي والملاكمة تضم برامج تدريبية مخصصة، ملف المدرب، ونظام استقطاب وتحويل العملاء بسلاسة.</p>
-                                </div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
-                                <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 04. KAHDEMTI FIND -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">04</span>
-                        <span class="cc-project-cat">AI Platform</span>
+                <!-- Project 02 — KAHDEMTI FIND -->
+                <article class="project-card nx-project-card" tabindex="0">
+                    <div class="nx-project-thumb">
+                        <span class="nx-proj-num">02</span>
+                        <span class="nx-proj-platform"><i class="fas fa-globe"></i> Web App</span>
                         <img src="./assets/images/kahdemti-find.png" alt="KAHDEMTI FIND">
                     </div>
-                    <div class="cc-project-body">
-                        <h3>KAHDEMTI FIND</h3>
-                        <p class="cc-project-tagline">National AI-powered Algerian recruitment platform.</p>
-                        <div class="project-tech">
-                            <span>Next.js</span><span>React</span><span>Tailwind</span><span>AI</span>
+                    <div class="nx-project-info">
+                        <div class="nx-proj-icon nx-icon-purple"><i class="fas fa-briefcase"></i></div>
+                        <div class="nx-proj-text">
+                            <h3>KAHDEMTI FIND</h3>
+                            <p>Algerian Recruitment Platform with AI CV Builder.</p>
                         </div>
-                        <div class="cc-project-footer">
-                            <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
+                        <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="nx-proj-arrow nx-arrow-purple" aria-label="View KAHDEMTI FIND">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
                     </div>
                     <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>National AI-powered recruitment platform in Algeria connecting job seekers with verified employers and companies across all 69 wilayas.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>منصة توظيف جزائرية مدعومة بالذكاء الاصطناعي تربط الباحثين عن عمل بالشركات وأصحاب العمل المعتمدين عبر جميع الولايات.</p>
-                                </div>
+                        <div class="project-bilingual-desc">
+                            <div class="desc-box en">
+                                <span class="desc-lang-label">English</span>
+                                <p>National AI-powered Algerian recruitment platform with AI CV Builder across 69 wilayas.</p>
                             </div>
-                            <div class="project-links">
-                                <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
+                            <div class="desc-box ar">
+                                <span class="desc-lang-label">العربية</span>
+                                <p>منصة توظيف جزائرية مدعومة بالذكاء الاصطناعي ومنشئ السيرة الذاتية عبر جميع الولايات.</p>
                             </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
+                                <i class="fas fa-globe"></i> View Project
+                            </a>
                         </div>
                     </div>
                 </article>
 
-                <!-- 05. Macaron El Ikhoua -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">05</span>
-                        <span class="cc-project-cat">E-Commerce</span>
-                        <img src="./assets/images/macaron-el-ikhoua.png" alt="Macaron El Ikhoua">
+                <!-- Project 03 — CLIPSITY AI -->
+                <article class="project-card nx-project-card" tabindex="0">
+                    <div class="nx-project-thumb">
+                        <span class="nx-proj-num">03</span>
+                        <span class="nx-proj-platform"><i class="fas fa-desktop"></i> Desktop App</span>
+                        <img src="./assets/images/coach-dzk.png" alt="CLIPSITY AI">
                     </div>
-                    <div class="cc-project-body">
-                        <h3>Macaron El Ikhoua</h3>
-                        <p class="cc-project-tagline">E-commerce store for traditional Algerian pastries.</p>
-                        <div class="project-tech">
-                            <span>Next.js</span><span>React</span><span>Tailwind</span><span>E-Commerce</span>
+                    <div class="nx-project-info">
+                        <div class="nx-proj-icon nx-icon-emerald"><i class="fas fa-film"></i></div>
+                        <div class="nx-proj-text">
+                            <h3>CLIPSITY AI</h3>
+                            <p>AI Video Studio &amp; Editor for viral content.</p>
                         </div>
-                        <div class="cc-project-footer">
-                            <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                        </div>
+                        <a href="projects.html" class="nx-proj-arrow nx-arrow-emerald" aria-label="View CLIPSITY AI">
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
                     </div>
                     <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>Modern e-commerce platform for traditional Algerian pastries, featuring automated online ordering, product catalog, cart system, customer reviews, and nationwide delivery.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>متجر إلكتروني حديث للحلويات الجزائرية التقليدية يضم نظام طلب آلي، كتالوج منتجات، سلة مشتريات، تقييمات العملاء، وتوصيل لجميع الولايات.</p>
-                                </div>
+                        <div class="project-bilingual-desc">
+                            <div class="desc-box en">
+                                <span class="desc-lang-label">English</span>
+                                <p>AI Video Studio &amp; Editor crafted for automating and producing high-retention viral content.</p>
                             </div>
-                            <div class="project-links">
-                                <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
+                            <div class="desc-box ar">
+                                <span class="desc-lang-label">العربية</span>
+                                <p>استوديو ومحرر فيديو بالذكاء الاصطناعي لصناعة وإنتاج المحتوى القصير الاحترافي.</p>
                             </div>
+                        </div>
+                        <div class="project-links">
+                            <a href="projects.html" class="btn-live">
+                                <i class="fas fa-rocket"></i> View All Projects
+                            </a>
                         </div>
                     </div>
                 </article>
-
-                <!-- 06. Hotel Find -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">06</span>
-                        <span class="cc-project-cat">Web</span>
-                        <img src="./assets/images/page sing up (2).jpg" alt="Hotel Find">
-                    </div>
-                    <div class="cc-project-body">
-                        <h3>Hotel Find</h3>
-                        <p class="cc-project-tagline">Modern hotel booking website with responsive layout.</p>
-                        <div class="project-tech">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
-                        </div>
-                        <div class="cc-project-footer">
-                            <a href="https://mouadch097-cyber.github.io/hotel-find/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                            <a href="https://github.com/mouadch097-cyber/hotel-find" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>Modern hotel booking website with premium UI and responsive design.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>موقع حديث لحجز الفنادق يتميز بواجهة مستخدم راقية وتصميم متجاوب مع جميع الشاشات.</p>
-                                </div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://mouadch097-cyber.github.io/hotel-find/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
-                                <a href="https://github.com/mouadch097-cyber/hotel-find" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 07. Login & Sign Up -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">07</span>
-                        <span class="cc-project-cat">UI / UX</span>
-                        <img src="./assets/images/page sing up (1).jpg" alt="Login & Sign Up">
-                    </div>
-                    <div class="cc-project-body">
-                        <h3>Login & Sign Up</h3>
-                        <p class="cc-project-tagline">Responsive authentication interface with modern transitions.</p>
-                        <div class="project-tech">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
-                        </div>
-                        <div class="cc-project-footer">
-                            <a href="https://mouadch097-cyber.github.io/login-singup-page_test/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                            <a href="https://github.com/mouadch097-cyber/login-singup-page_test" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>Responsive authentication interface with smooth modern design.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>واجهة تسجيل دخول وإنشاء حساب متجاوبة بتصميم عصري وانتقالات سلسة.</p>
-                                </div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://mouadch097-cyber.github.io/login-singup-page_test/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
-                                <a href="https://github.com/mouadch097-cyber/login-singup-page_test" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 08. Future Chance Formation -->
-                <article class="project-card cc-project-card" tabindex="0">
-                    <div class="cc-project-media">
-                        <span class="cc-project-num">08</span>
-                        <span class="cc-project-cat">Education</span>
-                        <img src="./assets/images/photo_2026-07-20_22-39-02.jpg" alt="Future Chance Formation">
-                    </div>
-                    <div class="cc-project-body">
-                        <h3>Future Chance Formation</h3>
-                        <p class="cc-project-tagline">Professional training center website with responsive layout.</p>
-                        <div class="project-tech">
-                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
-                        </div>
-                        <div class="cc-project-footer">
-                            <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
-                                View Project <i class="fas fa-arrow-right"></i>
-                            </a>
-                            <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
-                                <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-reveal">
-                        <div class="project-reveal-inner">
-                            <div class="project-bilingual-desc">
-                                <div class="desc-box en">
-                                    <span class="desc-lang-label">English</span>
-                                    <p>Professional training center website with elegant responsive layout.</p>
-                                </div>
-                                <div class="desc-box ar">
-                                    <span class="desc-lang-label">العربية</span>
-                                    <p>موقع احترافي لمركز تكوين مهني بتصميم أنيق ومتجاوب لعرض الدورات والخدمات التعليمية.</p>
-                                </div>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
-                                <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
             </div>
 
-            <div class="hub-empty-state" id="homeEmptyState" data-i18n="search.empty">
-                No matching projects found. Try another keyword.
-            </div>
-
-            <div class="cc-center-action">
-                <a href="projects.html" class="cc-btn-outline">
+            <div class="nx-center-cta">
+                <a href="projects.html" class="nx-btn-glass">
                     <span data-i18n="projects.view_all">View All Projects</span>
                     <i class="fas fa-arrow-right"></i>
                 </a>
             </div>
         </section>
 
-        <!-- 5. Services & 50% OFF Pricing -->
-        <section id="services" class="cc-services" data-aos-disabled="true">
-            <div class="cc-section-header-center">
-                <span class="cc-section-eyebrow">CODE: MOUAD50</span>
-                <h2 class="cc-section-title" data-i18n="services.heading">Services & 50% OFF</h2>
+        <!-- 5. CONTACT CTA BANNER + INLINE CONTACT FORM -->
+        <section id="contact" class="nx-contact-wrap">
+            <div class="nx-cta-banner">
+                <div class="nx-cta-left">
+                    <div class="nx-cta-plane"><i class="fas fa-paper-plane"></i></div>
+                    <div>
+                        <h2 data-i18n="contact.cta_heading">Let's work together!</h2>
+                        <p data-i18n="contact.cta_desc">Have a project in mind? Let's turn your idea into reality.</p>
+                    </div>
+                </div>
+                <button type="button" id="toggleContactFormBtn" class="nx-btn-glow">
+                    <span data-i18n="contact.cta_btn">Contact Me</span>
+                    <i class="fas fa-arrow-right"></i>
+                </button>
             </div>
 
-            <div class="services-bento-grid">
-                <div class="service-card">
-                    <div>
-                        <div class="service-card-top">
-                            <div class="service-icon-box"><i class="fas fa-globe"></i></div>
-                            <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
-                        </div>
-                        <h3 class="service-title" data-i18n="services.s1_title">Normal Website</h3>
-                        <p class="service-desc" data-i18n="services.s1_desc">A simple, clean, responsive website for personal or business use.</p>
-                    </div>
-                    <div>
-                        <div class="service-price">
-                            <span class="price-original">10,000 DA</span>
-                            <span class="price-promo">5,000 DA</span>
-                        </div>
-                        <a href="#contact" class="btn-service" data-i18n="services.order_now">Order Now</a>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <div>
-                        <div class="service-card-top">
-                            <div class="service-icon-box"><i class="fas fa-palette"></i></div>
-                            <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
-                        </div>
-                        <h3 class="service-title" data-i18n="services.s2_title">Logo Design</h3>
-                        <p class="service-desc" data-i18n="services.s2_desc">Professional custom logo design tailored to your brand identity.</p>
-                    </div>
-                    <div>
-                        <div class="service-price">
-                            <span class="price-original">2,000 DA</span>
-                            <span class="price-promo">1,000 DA</span>
-                        </div>
-                        <a href="#contact" class="btn-service" data-i18n="services.order_now">Order Now</a>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <div>
-                        <div class="service-card-top">
-                            <div class="service-icon-box"><i class="fas fa-mobile-screen"></i></div>
-                            <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
-                        </div>
-                        <h3 class="service-title" data-i18n="services.s3_title">Mobile Application</h3>
-                        <p class="service-desc" data-i18n="services.s3_desc">Custom mobile app (Android/iOS) built with Flutter & Firebase.</p>
-                    </div>
-                    <div>
-                        <div class="service-price">
-                            <span class="price-original">50,000 DA</span>
-                            <span class="price-promo">25,000 DA</span>
-                        </div>
-                        <a href="#contact" class="btn-service" data-i18n="services.order_now">Order Now</a>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <div>
-                        <div class="service-card-top">
-                            <div class="service-icon-box"><i class="fas fa-laptop-code"></i></div>
-                            <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
-                        </div>
-                        <h3 class="service-title" data-i18n="services.s4_title">Complete Website 100%</h3>
-                        <p class="service-desc" data-i18n="services.s4_desc">Full-featured website with advanced features, admin panel, and SEO.</p>
-                    </div>
-                    <div>
-                        <div class="service-price">
-                            <span class="price-original">25,000 DA</span>
-                            <span class="price-promo">12,500 DA</span>
-                        </div>
-                        <a href="#contact" class="btn-service" data-i18n="services.order_now">Order Now</a>
-                    </div>
-                </div>
-
-                <div class="service-card">
-                    <div>
-                        <div class="service-card-top">
-                            <div class="service-icon-box"><i class="fas fa-rocket"></i></div>
-                            <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
-                        </div>
-                        <h3 class="service-title" data-i18n="services.s5_title">Complete Mobile App 100%</h3>
-                        <p class="service-desc" data-i18n="services.s5_desc">Full mobile app with backend, admin dashboard, and app store publishing.</p>
-                    </div>
-                    <div>
-                        <div class="service-price">
-                            <span class="price-original">100,000 DA</span>
-                            <span class="price-promo">50,000 DA</span>
-                        </div>
-                        <a href="#contact" class="btn-service" data-i18n="services.order_now">Order Now</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 6. Contact Form Section (preserves /api/send + Firestore) -->
-        <section id="contact" class="cc-contact" data-aos-disabled="true">
-            <div class="cc-section-header-center">
-                <span class="cc-section-eyebrow" data-i18n="contact.eyebrow">LET'S WORK TOGETHER</span>
-                <h2 class="cc-section-title" data-i18n="contact.heading">Have a project in mind?</h2>
-            </div>
-
-            <div class="contact-bento-card">
+            <div class="nx-contact-form-panel" id="contactFormPanel">
                 <form id="contact-form">
                     <div class="hp-field" aria-hidden="true">
                         <label for="hp_website">Website</label>
                         <input type="text" id="hp_website" name="website" tabindex="-1" autocomplete="off">
                     </div>
-
                     <div class="form-row-2">
                         <input type="text" id="name" name="name" placeholder="Your Name" minlength="2" maxlength="80" required>
                         <input type="email" id="email" name="email" placeholder="Your Email" minlength="5" maxlength="120" required>
                     </div>
-
                     <input type="text" id="subject" name="subject" placeholder="Subject" minlength="2" maxlength="120" required>
-
-                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." minlength="5" maxlength="2000" required></textarea>
-
+                    <textarea id="message" name="message" rows="4" placeholder="Write your message..." minlength="5" maxlength="2000" required></textarea>
                     <button type="submit">Send Message 🚀</button>
                     <p id="status"></p>
                 </form>
@@ -869,49 +466,25 @@
 
     </main>
 
-    <!-- 7. Reference 3-Column Bottom Footer (matches bottom of CodeCraft reference) -->
-    <footer class="cc-footer">
-        <div class="cc-footer-grid">
-            <div class="cc-footer-cta">
-                <span class="cc-section-eyebrow" data-i18n="contact.eyebrow">LET'S WORK TOGETHER</span>
-                <h3 data-i18n="contact.heading">Have a project in mind?</h3>
-                <p data-i18n="footer.cta_desc">I'm always open to discussing new projects, creative ideas, or opportunities to build your next app or website.</p>
-                <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="cc-btn-primary">
-                    <span data-i18n="footer.get_in_touch">Get In Touch</span>
-                    <i class="fas fa-arrow-up-right-from-square"></i>
-                </a>
+    <!-- 6. FOOTER -->
+    <footer class="nx-footer">
+        <div class="nx-footer-inner">
+            <a href="#home" class="logo">
+                <img src="./assets/images/logo.png" alt="Mouad.Dev Logo" class="nav-logo-img">
+                <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
+            </a>
+
+            <p class="nx-footer-copy">© 2026 Mouad.Dev. All rights reserved.</p>
+
+            <div class="nx-footer-socials">
+                <a href="https://github.com/mouadch097-cyber" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="mailto:mouadch097@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
             </div>
 
-            <div class="cc-footer-quote">
-                <div class="cc-quote-mark"><i class="fas fa-quote-left"></i></div>
-                <p class="cc-quote-text">"Mouad delivered an outstanding website. Professional, fast, creative, and clean code with modern animations."</p>
-                <div class="cc-quote-author">
-                    <div class="testimonial-avatar">AA</div>
-                    <div>
-                        <strong>Ahmed Ali</strong>
-                        <span>Verified Client • ★★★★★</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="cc-footer-social">
-                <span class="cc-section-eyebrow" data-i18n="footer.follow_me">FOLLOW ME</span>
-                <div class="cc-social-row">
-                    <a href="https://github.com/mouadch097-cyber" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                    <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://t.me/mouadch" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
-                    <a href="catalog.html" aria-label="Catalog"><i class="fas fa-book-open"></i></a>
-                </div>
-                <div class="cc-contact-lines">
-                    <a href="mailto:mouadch097@gmail.com"><i class="fas fa-envelope"></i> mouadch097@gmail.com</a>
-                    <a href="tel:+213540796620"><i class="fas fa-phone"></i> +213 540 79 66 20</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="cc-footer-bottom">
-            <span>© 2026 Mouad.Dev. All rights reserved.</span>
-            <span>Made with <span class="heart-red">♥</span> by <strong>Mouad.Dev</strong></span>
+            <span class="nx-footer-tagline">Code &bull; Build &bull; Innovate</span>
         </div>
     </footer>
 
@@ -919,10 +492,7 @@
     <a href="#contact" class="floating-promo-btn" data-i18n="promo.floating">🔥 Get 50% OFF</a>
 
     <!-- JS Libraries & App Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
-
     <script src="assets/js/app.js"></script>
     <script src="assets/js/email.js"></script>
     <script src="assets/js/particles.js"></script>

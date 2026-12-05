@@ -507,3 +507,54 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 });
+
+
+// ==========================================
+// Configurable Stats & 100% Skills Mastery
+// ==========================================
+window.PORTFOLIO_CONFIG = {
+    stats: {
+        exp: "4+",
+        projects: "50+",
+        clients: "30+",
+        satisfaction: "100%"
+    },
+    skillsPct: {
+        html: 100,
+        css: 100,
+        js: 100,
+        react: 100,
+        nextjs: 100,
+        typescript: 100,
+        nodejs: 100,
+        tailwind: 100,
+        firebase: 100
+    }
+};
+
+document.addEventListener("DOMContentLoaded", () => {
+    // Apply configurable stats
+    Object.entries(window.PORTFOLIO_CONFIG.stats).forEach(([key, val]) => {
+        const card = document.querySelector(`.nx-stat-card[data-stat-key="${key}"] .nx-stat-val`);
+        if (card) card.textContent = val;
+    });
+
+    // Apply configurable skill percentages (default 100%)
+    Object.entries(window.PORTFOLIO_CONFIG.skillsPct).forEach(([id, pct]) => {
+        const row = document.querySelector(`.nx-skill-row[data-skill-id="${id}"]`);
+        if (!row) return;
+        const pctEl = row.querySelector(".nx-skill-pct");
+        const barEl = row.querySelector(".nx-progress-fill");
+        if (pctEl) pctEl.textContent = `${pct}%`;
+        if (barEl) barEl.style.width = `${pct}%`;
+    });
+
+    // Focus contact form on CTA button click
+    const ctaBtn = document.getElementById("toggleContactFormBtn");
+    const nameInput = document.getElementById("name");
+    ctaBtn?.addEventListener("click", () => {
+        const panel = document.getElementById("contactFormPanel");
+        panel?.scrollIntoView({ behavior: "smooth", block: "center" });
+        setTimeout(() => nameInput?.focus(), 400);
+    });
+});

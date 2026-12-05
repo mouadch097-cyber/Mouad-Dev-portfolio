@@ -347,3 +347,69 @@
         text-align: center;
     }
 }
+
+
+/* ==========================================
+   Futuristic Edition — Responsive Rules
+   ========================================== */
+@media (max-width: 1024px) {
+    .nx-hero-grid,
+    .nx-about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nx-skills-cols,
+    .nx-projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    header.futuristic-header {
+        padding: 8px 12px 0;
+    }
+
+    header.futuristic-header .navbar {
+        height: 56px;
+        padding: 0 14px;
+    }
+
+    header.futuristic-header .hire-btn {
+        display: none;
+    }
+
+    header.futuristic-header .menu-btn {
+        display: inline-flex;
+    }
+
+    .nx-shell {
+        padding: 20px 14px 64px;
+        gap: 24px;
+    }
+
+    .nx-frame {
+        padding: 24px 18px;
+        border-radius: 22px;
+    }
+
+    .nx-workspace-img {
+        height: 240px;
+    }
+
+    .nx-stats-grid,
+    .nx-skills-cols,
+    .nx-projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nx-cta-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 22px 20px;
+    }
+
+    .nx-footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
