@@ -552,9 +552,61 @@ document.addEventListener("DOMContentLoaded", () => {
     // Focus contact form on CTA button click
     const ctaBtn = document.getElementById("toggleContactFormBtn");
     const nameInput = document.getElementById("name");
+    const subjectInput = document.getElementById("subject");
+    const messageInput = document.getElementById("message");
+    const contactPanel = document.getElementById("contactFormPanel");
+
     ctaBtn?.addEventListener("click", () => {
-        const panel = document.getElementById("contactFormPanel");
-        panel?.scrollIntoView({ behavior: "smooth", block: "center" });
+        contactPanel?.scrollIntoView({ behavior: "smooth", block: "center" });
         setTimeout(() => nameInput?.focus(), 400);
+    });
+
+    // Auto-fill subject & message when clicking an Offer package button
+    const OFFER_PRESETS = {
+        "telegram-bot": {
+            en: {
+                subject: "Offer Request: Custom Telegram Bot",
+                message: "Hello Mouad, I would like to order a Custom Telegram Bot (interactive menus, database & admin dashboard, AI/automation, and 24/7 cloud hosting). Please contact me to discuss details."
+            },
+            ar: {
+                subject: "طلب عرض: بوت تيليغرام احترافي",
+                message: "مرحباً معاذ، أرغب في طلب بوت تيليغرام احترافي (قوائم تفاعلية، لوحة تحكم وقاعدة بيانات، أتمتة/ذكاء اصطناعي، واستضافة 24/7). يرجى التواصل معي لمناقشة التفاصيل."
+            }
+        },
+        "mobile-app": {
+            en: {
+                subject: "Offer Request: Mobile App (Android / iOS)",
+                message: "Hello Mouad, I would like to start a Mobile App project with Flutter & Firebase (custom UI/UX, APK/AAB ready for Google Play, and 14-day closed testing support). Please contact me to get started."
+            },
+            ar: {
+                subject: "طلب عرض: تطبيق موبايل (Android / iOS)",
+                message: "مرحباً معاذ، أرغب في بدء مشروع تطبيق موبايل بـ Flutter وFirebase (تصميم UI/UX مخصص، نسخة APK/AAB جاهزة لـ Google Play، ودعم اختبار الـ 14 يوم). يرجى التواصل معي للبدء."
+            }
+        },
+        "website": {
+            en: {
+                subject: "Offer Request: Pro Website or Online Store",
+                message: "Hello Mouad, I would like to build a Pro Website or Online Store (responsive multi-language design, admin panel, SEO & Vercel deployment). Please contact me to discuss the project."
+            },
+            ar: {
+                subject: "طلب عرض: موقع إلكتروني أو متجر متكامل",
+                message: "مرحباً معاذ، أرغب في إنشاء موقع إلكتروني أو متجر متكامل (تصميم متجاوب متعدد اللغات، لوحة تحكم، تحسين SEO، ونشر على Vercel). يرجى التواصل معي لمناقشة المشروع."
+            }
+        }
+    };
+
+    document.querySelectorAll(".offer-btn[data-offer]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+            e.preventDefault();
+            const key = btn.getAttribute("data-offer");
+            const lang = currentLang === "ar" ? "ar" : "en";
+            const preset = OFFER_PRESETS[key]?.[lang];
+            if (preset) {
+                if (subjectInput) subjectInput.value = preset.subject;
+                if (messageInput) messageInput.value = preset.message;
+            }
+            contactPanel?.scrollIntoView({ behavior: "smooth", block: "center" });
+            setTimeout(() => nameInput?.focus(), 450);
+        });
     });
 });
