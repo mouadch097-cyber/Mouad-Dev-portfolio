@@ -5,10 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mouad.Dev | Full Stack Web & Mobile Developer</title>
+    <title>Mouad.Dev | Full Stack Web &amp; Mobile Developer</title>
 
     <meta name="description"
-        content="Mouad.Dev - Full Stack Web Developer specializing in modern technologies, creating fast, beautiful and scalable web applications.">
+        content="Mouad.Dev - Full Stack Web & Mobile Developer building scalable websites, Android apps, and AI-powered digital solutions.">
 
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="assets/images/logo.png">
@@ -18,8 +18,8 @@
     <meta name="google-site-verification" content="QBDHwx7F4SdoHmGIeIFsEAkm7eB5naK5SfHZCo_O-BI" />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/style.css?v=20261205k">
-    <link rel="stylesheet" href="assets/css/responsive.css?v=20261205k">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261205m">
+    <link rel="stylesheet" href="assets/css/responsive.css?v=20261205m">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,18 +54,22 @@
     <!-- Particles Background -->
     <div id="particles-js"></div>
 
-    <!-- Sticky Futuristic Navigation Bar -->
+    <!-- Pinned Frosted Glass Header -->
     <header class="futuristic-header">
         <nav class="navbar">
             <a href="#home" class="logo">
                 <img src="./assets/images/logo.png" alt="Mouad.Dev Logo" class="nav-logo-img">
-                <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
+                <div>
+                    <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
+                    <small class="logo-sub">FULL STACK DEVELOPER</small>
+                </div>
             </a>
 
             <ul class="nav-links">
                 <li><a href="#home" class="active" data-i18n="nav.home">Home</a></li>
                 <li><a href="#about" data-i18n="nav.about">About</a></li>
-                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#journey">Roadmap</a></li>
+                <li><a href="#services" data-i18n="nav.services">Services</a></li>
                 <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
                 <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
@@ -90,23 +94,23 @@
 
     <main class="nx-shell">
 
-        <!-- 1. HERO SECTION (Glowing Frame + Workspace Image) -->
+        <!-- 1. HERO SECTION (Framed Hero matching James Carter proportions + Mouad.Dev workspace) -->
         <section id="home" class="nx-frame nx-hero">
             <div class="nx-hero-grid">
                 <div class="nx-hero-left">
                     <div class="nx-pill-badge">
                         <span class="nx-pulse-dot"></span>
-                        <span data-i18n="hero.badge">I'm a Web Developer</span>
+                        <span data-i18n="hero.badge">Hello, I'm a Full Stack Developer</span>
                     </div>
 
                     <h1 class="nx-hero-title">
-                        <span data-i18n="hero.greeting">Hi, I'm</span> <span class="nx-cyan-text" data-i18n="hero.first_name">Mouad</span>
+                        <span data-i18n="hero.greeting">Hi, I'm</span> <span class="nx-cyan-text" data-i18n="hero.first_name">Mouad.Dev</span>
                         <br>
-                        <span data-i18n="hero.subtitle_line">I build things for the</span> <span class="nx-blue-text" data-i18n="hero.subtitle_word">web.</span>
+                        <span data-i18n="hero.subtitle_line">Full Stack &amp; Mobile</span> <span class="nx-blue-text" data-i18n="hero.subtitle_word">Developer</span>
                     </h1>
 
                     <p class="nx-hero-desc" data-i18n="hero.description">
-                        I'm a passionate web developer specializing in modern technologies, creating fast, beautiful and scalable web applications.
+                        I build high-performance websites, Android applications, and AI-powered digital solutions with clean code and modern UI/UX for businesses and creators.
                     </p>
 
                     <div class="nx-hero-actions">
@@ -114,9 +118,9 @@
                             <span data-i18n="hero.view_work">View My Work</span>
                             <i class="fas fa-arrow-right"></i>
                         </a>
-                        <a href="assets/Mouad-Dev-CV.pdf" download="Mouad-Dev-CV.pdf" class="nx-btn-glass">
-                            <span data-i18n="hero.download_cv">Download CV</span>
-                            <i class="fas fa-download"></i>
+                        <a href="#contact" class="nx-btn-glass">
+                            <i class="fas fa-envelope"></i>
+                            <span data-i18n="contact.cta_btn">Contact Me</span>
                         </a>
                     </div>
 
@@ -129,6 +133,7 @@
                             <span class="nx-tech-chip" title="JavaScript"><img src="assets/images/tech/javascript.svg" alt="JavaScript"></span>
                             <span class="nx-tech-chip" title="Tailwind CSS"><img src="assets/images/tech/tailwindcss.svg" alt="Tailwind CSS"></span>
                             <span class="nx-tech-chip" title="Firebase"><img src="assets/images/tech/firebase.svg" alt="Firebase"></span>
+                            <span class="nx-tech-chip" title="Flutter"><img src="assets/images/tech/flutter.svg" alt="Flutter"></span>
                             <span class="nx-tech-chip" title="Git"><img src="assets/images/tech/git.svg" alt="Git"></span>
                         </div>
                     </div>
@@ -137,76 +142,181 @@
                 <div class="nx-hero-right">
                     <div class="nx-workspace-frame">
                         <img src="assets/images/workspace-hero.jpg" alt="Mouad.Dev Developer Workspace" class="nx-workspace-img">
-                        <div class="nx-workspace-glow"></div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 2. ABOUT SECTION (2-Col Layout + 4 Configurable Stat Cards) -->
+        <!-- 2. ABOUT ME + QUICK INFO CARD (James Carter 2-column layout) -->
         <section id="about" class="nx-frame nx-about">
-            <div class="nx-about-grid">
-                <div class="nx-about-left">
-                    <div class="nx-pill-badge nx-pill-blue">
-                        <i class="fas fa-user"></i>
-                        <span data-i18n="about.badge">About Me</span>
-                    </div>
-
+            <div class="jc-about-grid">
+                <div class="jc-about-left">
+                    <span class="jc-eyebrow">ABOUT ME</span>
                     <h2 class="nx-section-title">
-                        <span data-i18n="about.title_pre">I'm passionate about creating</span>
-                        <span class="nx-cyan-text" data-i18n="about.title_accent">digital solutions</span>
+                        Building Solutions That <span class="nx-cyan-text">Make an Impact</span>
                     </h2>
-
                     <p class="nx-about-desc" data-i18n="about.description">
-                        With 4+ years of experience in web development, I help businesses and individuals bring their ideas to life through clean, efficient, and user-friendly code.
+                        I'm Mouad — a passionate Full Stack Web &amp; Mobile Developer based in Algeria. I specialize in building fast, scalable websites, Flutter mobile apps, and AI-powered platforms with clean architecture, responsive UI/UX, and reliable cloud backends.
                     </p>
 
-                    <a href="projects.html" class="nx-btn-glass">
-                        <span data-i18n="about.cta_btn">Learn More About Me</span>
-                        <i class="fas fa-arrow-right"></i>
+                    <div class="jc-check-grid">
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>3+ Years of Experience</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>Available for Freelance</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>25+ Projects Completed</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>Clients Worldwide</span></div>
+                    </div>
+
+                    <a href="assets/Mouad-Dev-CV.pdf" download="Mouad-Dev-CV.pdf" class="nx-btn-glow">
+                        <span data-i18n="hero.download_cv">Download CV</span>
+                        <i class="fas fa-download"></i>
                     </a>
                 </div>
 
-                <div class="nx-stats-grid" id="aboutStatsGrid">
-                    <div class="nx-stat-card" data-stat-key="exp">
-                        <div class="nx-stat-icon nx-icon-purple"><i class="fas fa-calendar-check"></i></div>
+                <div class="jc-info-card">
+                    <div class="jc-info-row">
+                        <div class="jc-info-icon"><i class="fas fa-location-dot"></i></div>
                         <div>
-                            <strong class="nx-stat-val">4+</strong>
-                            <span class="nx-stat-lbl" data-i18n="stats.exp">Years Experience</span>
+                            <small>Location</small>
+                            <strong>Algeria (Remote Worldwide)</strong>
                         </div>
                     </div>
-                    <div class="nx-stat-card" data-stat-key="projects">
-                        <div class="nx-stat-icon nx-icon-blue"><i class="fas fa-code"></i></div>
+                    <div class="jc-info-row">
+                        <div class="jc-info-icon"><i class="fas fa-envelope"></i></div>
                         <div>
-                            <strong class="nx-stat-val">50+</strong>
-                            <span class="nx-stat-lbl" data-i18n="stats.projects">Projects Completed</span>
+                            <small>Email</small>
+                            <strong>mouadch097@gmail.com</strong>
                         </div>
                     </div>
-                    <div class="nx-stat-card" data-stat-key="clients">
-                        <div class="nx-stat-icon nx-icon-indigo"><i class="fas fa-face-smile"></i></div>
+                    <div class="jc-info-row">
+                        <div class="jc-info-icon"><i class="fas fa-phone"></i></div>
                         <div>
-                            <strong class="nx-stat-val">30+</strong>
-                            <span class="nx-stat-lbl" data-i18n="stats.clients">Happy Clients</span>
+                            <small>Phone / WhatsApp</small>
+                            <strong>+213 540 79 66 20</strong>
                         </div>
                     </div>
-                    <div class="nx-stat-card" data-stat-key="satisfaction">
-                        <div class="nx-stat-icon nx-icon-cyan"><i class="fas fa-trophy"></i></div>
+                    <div class="jc-info-row">
+                        <div class="jc-info-icon"><i class="fas fa-globe"></i></div>
                         <div>
-                            <strong class="nx-stat-val">100%</strong>
-                            <span class="nx-stat-lbl" data-i18n="stats.commitment">Client Satisfaction</span>
+                            <small>Languages</small>
+                            <strong>Arabic, English, French</strong>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 3. SKILLS SECTION ("Technologies I Master" — 3 Columns, All 100%, Configurable) -->
+        <!-- 3. LEARNING ROADMAP ("Map taiii kifah talemt") -->
+        <section id="journey" class="nx-frame">
+            <div class="nx-center-head">
+                <span class="jc-eyebrow">LEARNING ROADMAP</span>
+                <h2 class="nx-section-title">How I <span class="nx-emerald-text">Learned &amp; Grew</span></h2>
+                <p class="jc-sub">My step-by-step path from first lines of HTML to building full-stack platforms, mobile apps, and AI tools.</p>
+            </div>
+
+            <div class="jc-roadmap-grid">
+                <div class="jc-road-card">
+                    <span class="jc-road-year">2023 • STEP 01</span>
+                    <h3>Web Foundations</h3>
+                    <p>Mastered HTML5, CSS3, responsive layouts, and core JavaScript fundamentals by building interactive UIs and landing pages.</p>
+                    <div class="jc-road-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+                </div>
+
+                <div class="jc-road-card">
+                    <span class="jc-road-year">2024 • STEP 02</span>
+                    <h3>Frontend &amp; Mobile Apps</h3>
+                    <p>Transitioned into React, TypeScript, and Flutter + Dart with Firebase to ship cross-platform Android apps to Google Play.</p>
+                    <div class="jc-road-tags"><span>React</span><span>Flutter</span><span>Firebase</span></div>
+                </div>
+
+                <div class="jc-road-card">
+                    <span class="jc-road-year">2025 • STEP 03</span>
+                    <h3>Full Stack &amp; AI Systems</h3>
+                    <p>Built complete production platforms with Next.js, Node.js, Supabase, MySQL, and integrated AI workflows for real businesses.</p>
+                    <div class="jc-road-tags"><span>Next.js</span><span>Node.js</span><span>AI Tools</span></div>
+                </div>
+
+                <div class="jc-road-card">
+                    <span class="jc-road-year">2026 • STEP 04</span>
+                    <h3>Mouad.Dev Studio</h3>
+                    <p>Delivering end-to-end websites, e-commerce stores, and mobile apps with security, SEO, and ongoing client support.</p>
+                    <div class="jc-road-tags"><span>Security</span><span>Vercel</span><span>Google Play</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. MY SERVICES ("What I Can Do For You" — 4 Columns matching James Carter) -->
+        <section id="services" class="nx-frame">
+            <div class="nx-center-head">
+                <span class="jc-eyebrow">MY SERVICES</span>
+                <h2 class="nx-section-title">What I Can Do <span class="nx-cyan-text">For You</span></h2>
+            </div>
+
+            <div class="jc-services-grid">
+                <div class="jc-service-card">
+                    <div class="jc-srv-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Custom websites, e-commerce stores, and full-stack web applications built with React, Next.js, and Node.js.</p>
+                </div>
+
+                <div class="jc-service-card">
+                    <div class="jc-srv-icon"><i class="fas fa-mobile-screen"></i></div>
+                    <h3>Mobile App Development</h3>
+                    <p>Cross-platform Android &amp; iOS apps built with Flutter &amp; Firebase, ready for Google Play publishing.</p>
+                </div>
+
+                <div class="jc-service-card">
+                    <div class="jc-srv-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>AI &amp; Performance</h3>
+                    <p>Smart AI integrations, automated workflows, SEO optimization, and fast loading speeds for better user experience.</p>
+                </div>
+
+                <div class="jc-service-card">
+                    <div class="jc-srv-icon"><i class="fas fa-shield-halved"></i></div>
+                    <h3>Security &amp; Maintenance</h3>
+                    <p>Clean security hardening, cloud deployment on Vercel, and ongoing technical support to keep your product running smoothly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. HOW I WORK WITH CLIENTS ("kifah nakhedem maa client") -->
+        <section id="workflow" class="nx-frame">
+            <div class="nx-center-head">
+                <span class="jc-eyebrow">CLIENT WORKFLOW</span>
+                <h2 class="nx-section-title">How I Work <span class="nx-emerald-text">With Clients</span></h2>
+                <p class="jc-sub">A transparent, step-by-step process from your initial idea to final launch.</p>
+            </div>
+
+            <div class="jc-workflow-grid">
+                <div class="jc-step-card">
+                    <span class="jc-step-num">01</span>
+                    <h3>Discovery &amp; Plan</h3>
+                    <p>We discuss your goals, target audience, features, and timeline to agree on a clear scope and fair price.</p>
+                </div>
+
+                <div class="jc-step-card">
+                    <span class="jc-step-num">02</span>
+                    <h3>UI/UX Prototype</h3>
+                    <p>I design a clean, responsive, modern interface tailored to your brand identity and mobile users.</p>
+                </div>
+
+                <div class="jc-step-card">
+                    <span class="jc-step-num">03</span>
+                    <h3>Development &amp; Previews</h3>
+                    <p>I build the app or website with clean code and share live preview links so you can review progress anytime.</p>
+                </div>
+
+                <div class="jc-step-card">
+                    <span class="jc-step-num">04</span>
+                    <h3>Testing, Launch &amp; Support</h3>
+                    <p>Full responsive &amp; security testing, deployment to Vercel or Google Play, plus post-launch support.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SKILLS SECTION ("Technologies I Master" — 100%) -->
         <section id="skills" class="nx-frame nx-skills">
             <div class="nx-center-head">
-                <div class="nx-pill-badge nx-pill-cyan">
-                    <i class="fas fa-code"></i>
-                    <span data-i18n="skills.badge">My Skills</span>
-                </div>
+                <span class="jc-eyebrow">MY SKILLS</span>
                 <h2 class="nx-section-title">
                     <span data-i18n="skills.title_pre">Technologies I</span>
                     <span class="nx-emerald-text" data-i18n="skills.title_accent">Master</span>
@@ -214,98 +324,95 @@
             </div>
 
             <div class="nx-skills-cols" id="skillsGrid">
-                <!-- Column 1 -->
                 <div class="nx-skill-group">
                     <div class="nx-skill-row" data-skill-id="html">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/html5.svg" alt="HTML"> HTML</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                     <div class="nx-skill-row" data-skill-id="css">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/css3.svg" alt="CSS"> CSS</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                     <div class="nx-skill-row" data-skill-id="js">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/javascript.svg" alt="JavaScript"> JavaScript</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                 </div>
 
-                <!-- Column 2 -->
                 <div class="nx-skill-group">
                     <div class="nx-skill-row" data-skill-id="react">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/react.svg" alt="React.js"> React.js</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                     <div class="nx-skill-row" data-skill-id="nextjs">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/nextjs-logo.png" alt="Next.js"> Next.js</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                     <div class="nx-skill-row" data-skill-id="typescript">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/typescript.svg" alt="TypeScript"> TypeScript</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                 </div>
 
-                <!-- Column 3 -->
                 <div class="nx-skill-group">
                     <div class="nx-skill-row" data-skill-id="nodejs">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/nodejs.svg" alt="Node.js"> Node.js</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                     <div class="nx-skill-row" data-skill-id="tailwind">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/tailwindcss.svg" alt="Tailwind CSS"> Tailwind CSS</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                     <div class="nx-skill-row" data-skill-id="firebase">
                         <div class="nx-skill-meta">
                             <span class="nx-skill-label"><img src="assets/images/tech/firebase.svg" alt="Firebase"> Firebase</span>
                             <span class="nx-skill-pct">100%</span>
                         </div>
-                        <div class="nx-progress-track"><div class="nx-progress-fill" data-pct="100" style="width:100%"></div></div>
+                        <div class="nx-progress-track"><div class="nx-progress-fill" style="width:100%"></div></div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. FEATURED PROJECTS ("Some of My Recent Work") -->
+        <!-- 7. FEATURED PROJECTS -->
         <section id="projects" class="nx-frame nx-projects">
-            <div class="nx-center-head">
-                <div class="nx-pill-badge nx-pill-blue">
-                    <i class="fas fa-layer-group"></i>
-                    <span data-i18n="projects.badge">Featured Projects</span>
+            <div class="jc-proj-top">
+                <div>
+                    <span class="jc-eyebrow">FEATURED PROJECTS</span>
+                    <h2 class="nx-section-title">Some of My <span class="nx-cyan-text">Recent Work</span></h2>
                 </div>
-                <h2 class="nx-section-title">
-                    <span data-i18n="projects.title_pre">Some of My</span>
-                    <span class="nx-cyan-text" data-i18n="projects.title_accent">Recent Work</span>
-                </h2>
+                <a href="projects.html" class="jc-view-all-link">
+                    <span data-i18n="projects.view_all">View All Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
             </div>
 
             <div class="nx-projects-grid">
-                <!-- Project 01 — Idara Pro -->
+                <!-- 01. Idara Pro -->
                 <article class="project-card nx-project-card" tabindex="0">
                     <div class="nx-project-thumb">
                         <span class="nx-proj-num">01</span>
@@ -341,7 +448,7 @@
                     </div>
                 </article>
 
-                <!-- Project 02 — KAHDEMTI FIND -->
+                <!-- 02. KAHDEMTI FIND -->
                 <article class="project-card nx-project-card" tabindex="0">
                     <div class="nx-project-thumb">
                         <span class="nx-proj-num">02</span>
@@ -377,7 +484,7 @@
                     </div>
                 </article>
 
-                <!-- Project 03 — Coach DZK -->
+                <!-- 03. Coach DZK -->
                 <article class="project-card nx-project-card" tabindex="0">
                     <div class="nx-project-thumb">
                         <span class="nx-proj-num">03</span>
@@ -416,16 +523,9 @@
                     </div>
                 </article>
             </div>
-
-            <div class="nx-center-cta">
-                <a href="projects.html" class="nx-btn-glass">
-                    <span data-i18n="projects.view_all">View All Projects</span>
-                    <i class="fas fa-arrow-right"></i>
-                </a>
-            </div>
         </section>
 
-        <!-- 5. CONTACT CTA BANNER + INLINE CONTACT FORM -->
+        <!-- 8. CONTACT CTA BANNER + DEVELOPERS GROUPE + EMAIL FORM -->
         <section id="contact" class="nx-contact-wrap">
             <div class="nx-cta-banner">
                 <div class="nx-cta-left">
@@ -436,7 +536,7 @@
                     </div>
                 </div>
                 <button type="button" id="toggleContactFormBtn" class="nx-btn-glow">
-                    <span data-i18n="contact.cta_btn">Contact Me</span>
+                    <span data-i18n="contact.cta_btn">Get In Touch</span>
                     <i class="fas fa-arrow-right"></i>
                 </button>
             </div>
@@ -505,12 +605,15 @@
 
     </main>
 
-    <!-- 6. FOOTER -->
+    <!-- 9. FOOTER -->
     <footer class="nx-footer">
         <div class="nx-footer-inner">
             <a href="#home" class="logo">
                 <img src="./assets/images/logo.png" alt="Mouad.Dev Logo" class="nav-logo-img">
-                <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
+                <div>
+                    <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
+                    <small class="logo-sub">FULL STACK DEVELOPER</small>
+                </div>
             </a>
 
             <p class="nx-footer-copy">© 2026 Mouad.Dev. All rights reserved.</p>
@@ -531,9 +634,9 @@
 
     <!-- JS Libraries & App Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
-    <script src="assets/js/app.js?v=20261205d"></script>
-    <script src="assets/js/email.js?v=20261205d"></script>
-    <script src="assets/js/particles.js?v=20261205d"></script>
+    <script src="assets/js/app.js?v=20261205m"></script>
+    <script src="assets/js/email.js?v=20261205m"></script>
+    <script src="assets/js/particles.js?v=20261205m"></script>
 
 </body>
 </html>

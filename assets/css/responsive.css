@@ -320,3 +320,28 @@
         font-size: 27px;
     }
 }
+
+@media (max-width: 1024px) {
+    .jc-about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .jc-roadmap-grid,
+    .jc-services-grid,
+    .jc-workflow-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .logo-sub {
+        display: none;
+    }
+
+    .jc-check-grid,
+    .jc-roadmap-grid,
+    .jc-services-grid,
+    .jc-workflow-grid {
+        grid-template-columns: 1fr;
+    }
+}
