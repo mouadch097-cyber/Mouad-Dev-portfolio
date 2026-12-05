@@ -287,12 +287,16 @@ header.futuristic-header {
 
 .nx-frame {
     position: relative;
+    padding: 20px 0;
+}
+
+.nx-hero.nx-frame {
     background: var(--bg-card);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
     border: 1px solid var(--border);
     border-radius: 30px;
-    padding: 40px;
+    padding: 44px 42px;
     box-shadow:
         0 20px 55px rgba(2, 8, 23, 0.78),
         inset 0 1px 0 rgba(255, 255, 255, 0.08),

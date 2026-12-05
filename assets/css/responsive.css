@@ -103,8 +103,11 @@
         gap: 18px;
     }
 
-    .nx-frame,
-    .nx-hero {
+    .nx-frame {
+        padding: 12px 0;
+    }
+
+    .nx-hero.nx-frame {
         padding: 22px 16px;
         border-radius: 22px;
     }
