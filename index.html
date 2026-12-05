@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mouad.Dev | Full Stack Developer</title>
+    <title>Mouad.Dev | Full Stack & Mobile Developer</title>
 
     <meta name="description"
         content="Mouad.Dev - Full Stack Developer, Mobile App Developer, AI Developer, Creative Designer">
@@ -24,7 +24,7 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
 
     <!-- Theme & Language Early Init -->
@@ -65,22 +65,22 @@
     <!-- Particles Background -->
     <div id="particles-js"></div>
 
-    <!-- Compact Floating Navbar -->
-    <header>
+    <!-- Top Navigation Bar (matches CodeCraft reference) -->
+    <header class="site-header">
         <nav class="navbar">
             <a href="#home" class="logo">
+                <span class="logo-badge"><i class="fas fa-code"></i></span>
                 <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
             </a>
 
             <ul class="nav-links">
                 <li><a href="#home" class="active" data-i18n="nav.home">Home</a></li>
                 <li><a href="#about" data-i18n="nav.about">About</a></li>
+                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
                 <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
                 <li><a href="#services" data-i18n="nav.services">Services</a></li>
-                <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
-                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-                <li><a href="projects.html" data-i18n="nav.all_projects">All Projects</a></li>
                 <li><a href="catalog.html" data-i18n="nav.catalog">Catalog</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
             </ul>
 
             <div class="nav-actions">
@@ -90,7 +90,10 @@
                 <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
                     <span id="lang-label">AR</span>
                 </button>
-                <a href="#contact" class="hire-btn" data-i18n="nav.hire">Hire Me</a>
+                <a href="#contact" class="hire-btn">
+                    <span data-i18n="nav.hire">Hire Me</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
                 <div class="menu-btn" aria-label="Menu">
                     <i class="fa-solid fa-bars"></i>
                 </div>
@@ -98,278 +101,326 @@
         </nav>
     </header>
 
-    <!-- Centered Single-Column Hub Shell -->
-    <main class="hub-shell">
+    <!-- Main Container -->
+    <main class="page-container">
 
-        <!-- 1. Profile Hero Section (matches top of ilyes.mp4) -->
-        <section id="home" class="hub-hero" data-aos="fade-up">
-            <div class="hero-avatar-wrap">
-                <div class="hero-avatar-ring">
-                    <div class="hero-avatar-inner">
-                        <img src="./assets/images/photo_2026-07-19_17-45-34-removebg-preview.png" alt="Mouad.Dev">
+        <!-- 1. Split Hero Section (matches top of CodeCraft reference) -->
+        <section id="home" class="cc-hero" data-aos-disabled="true">
+            <div class="cc-hero-left">
+                <span class="cc-eyebrow-pill" data-i18n="hero.eyebrow">I'M A FULL STACK & MOBILE DEVELOPER</span>
+
+                <h1 class="cc-hero-title">
+                    <span data-i18n="hero.greeting">Hi, I'm</span>
+                    <span class="cc-name-accent" data-i18n="hero.first_name">Mouad</span>
+                    <br>
+                    <span data-i18n="hero.headline">I build things for the web & mobile.</span>
+                </h1>
+
+                <p class="cc-typing-wrap">
+                    <span id="typing"></span>
+                </p>
+
+                <p class="cc-hero-desc" data-i18n="hero.description">
+                    I build premium websites, Android applications, AI solutions and modern digital experiences focused on performance, creativity and user experience.
+                </p>
+
+                <div class="cc-hero-cta-row">
+                    <a href="#projects" class="cc-btn-primary">
+                        <span data-i18n="hero.view_work">View My Work</span>
+                        <i class="fas fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="assets/Mouad-Dev-Catalog.pdf" download="Mouad-Dev-Catalog.pdf" class="cc-btn-outline">
+                        <span data-i18n="hero.download_catalog">Download Catalog</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+
+                <div class="cc-hero-tech-strip">
+                    <span class="cc-tech-strip-label" data-i18n="hero.tech_label">TECHNOLOGIES I WORK WITH</span>
+                    <div class="cc-tech-icons-row">
+                        <div class="cc-tech-badge" title="HTML5"><img src="assets/images/tech/html5.svg" alt="HTML5"></div>
+                        <div class="cc-tech-badge" title="CSS3"><img src="assets/images/tech/css3.svg" alt="CSS3"></div>
+                        <div class="cc-tech-badge" title="JavaScript"><img src="assets/images/tech/javascript.svg" alt="JavaScript"></div>
+                        <div class="cc-tech-badge" title="TypeScript"><img src="assets/images/tech/typescript.svg" alt="TypeScript"></div>
+                        <div class="cc-tech-badge" title="React"><img src="assets/images/tech/react.svg" alt="React"></div>
+                        <div class="cc-tech-badge" title="Node.js"><img src="assets/images/tech/nodejs.svg" alt="Node.js"></div>
+                        <div class="cc-tech-badge" title="Flutter"><img src="assets/images/tech/flutter.svg" alt="Flutter"></div>
+                        <div class="cc-tech-badge" title="Firebase"><img src="assets/images/tech/firebase.svg" alt="Firebase"></div>
+                        <div class="cc-tech-badge" title="Git"><img src="assets/images/tech/git.svg" alt="Git"></div>
                     </div>
                 </div>
-                <div class="hero-brand-badge" aria-hidden="true">
-                    <i class="fas fa-code"></i>
-                </div>
             </div>
 
-            <h1 class="hero-display-name" data-i18n="hero.name">Mouad<span>.Dev</span></h1>
-            <p class="hero-handle-sub" data-i18n="hero.subtitle">MOUAD.DEV • DIGITAL CREATOR</p>
-
-            <p class="hero-typing-line">
-                <span id="typing"></span>
-            </p>
-
-            <p class="hero-bio" data-i18n="hero.description">
-                I build premium websites, Android applications, AI solutions and modern digital experiences focused on performance, creativity and user experience.
-            </p>
-
-            <p class="hero-promo" data-i18n="hero.promo">
-                🎉 Limited Offer: Use code <strong>MOUAD50</strong> and save 50% on your first project!
-            </p>
-
-            <!-- Expandable Business Contact Pill (matches 0:00 -> 0:01 in ilyes.mp4) -->
-            <div class="contact-expand-wrap" id="heroContactExpand">
-                <button type="button" class="contact-trigger-pill" id="heroContactTrigger">
-                    <i class="fas fa-envelope"></i>
-                    <span data-i18n="hero.contact_cta">Contact Me for Work</span>
-                </button>
-                <div class="contact-expanded-actions">
-                    <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="pill-action-wa">
-                        <i class="fab fa-whatsapp"></i>
-                        <span data-i18n="hero.whatsapp_btn">WhatsApp</span>
-                    </a>
-                    <a href="#contact" class="pill-action-email">
-                        <i class="fas fa-envelope"></i>
-                        <span data-i18n="hero.email_btn">Send Email</span>
-                    </a>
-                    <button type="button" class="pill-action-close" id="heroContactClose" aria-label="Close">
-                        <i class="fas fa-xmark"></i>
-                    </button>
+            <div class="cc-hero-right">
+                <div class="cc-dot-pattern" aria-hidden="true"></div>
+                <div class="cc-purple-orb" aria-hidden="true"></div>
+                <div class="cc-portrait-wrap">
+                    <img src="./assets/images/photo_2026-07-19_17-45-34-removebg-preview.png" alt="Mouad.Dev Portrait" class="cc-portrait-img">
                 </div>
-            </div>
 
-            <!-- Big Spotlight Counter Metric (real projects count) -->
-            <div class="hero-metric-spotlight">
-                <div class="metric-number-wrap">
-                    <span class="metric-big-num">25+</span>
-                    <span class="metric-badge-pill">PRO</span>
+                <!-- Floating Code Card (matches reference right side) -->
+                <div class="cc-code-card">
+                    <div class="cc-code-head">
+                        <span class="cc-code-title">&lt;/&gt; Code</span>
+                        <span class="cc-code-dots">
+                            <i class="dot-red"></i>
+                            <i class="dot-yellow"></i>
+                            <i class="dot-green"></i>
+                        </span>
+                    </div>
+                    <pre class="cc-code-body"><code><span class="tk-purple">const</span> <span class="tk-white">developer</span> = {
+  <span class="tk-muted">name:</span> <span class="tk-green">"Mouad.Dev"</span>,
+  <span class="tk-muted">skills:</span> [<span class="tk-yellow">"Flutter"</span>, <span class="tk-yellow">"React"</span>, <span class="tk-yellow">"Next.js"</span>],
+  <span class="tk-muted">promo:</span> <span class="tk-green">"MOUAD50 (50% OFF)"</span>
+};</code></pre>
                 </div>
-                <span class="metric-label" data-i18n="hero.metric_label">Completed Projects</span>
             </div>
         </section>
 
-        <!-- 2. Featured Highlights & Live Search (matches 0:01 - 0:04 in ilyes.mp4) -->
-        <section id="highlights" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="highlights.heading">Featured Highlights</span>
-                </span>
+        <!-- 2. About Me + 2x2 Stats Grid (matches About section of reference) -->
+        <section id="about" class="cc-about" data-aos-disabled="true">
+            <div class="cc-about-left">
+                <span class="cc-section-eyebrow" data-i18n="about.eyebrow">ABOUT ME</span>
+                <h2 class="cc-section-title" data-i18n="about.headline">
+                    I'm passionate about creating digital solutions
+                </h2>
+                <p class="cc-about-desc" data-i18n="about.description">
+                    Full Stack Web Developer, Mobile App Developer, AI Developer, Graphic Designer and Video Editor creating high-performance digital experiences.
+                </p>
+                <div class="cc-about-actions">
+                    <a href="catalog.html" class="cc-btn-outline">
+                        <span data-i18n="about.cta_btn">View Full Catalog</span>
+                        <i class="fas fa-book-open"></i>
+                    </a>
+                    <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="cc-btn-green">
+                        <i class="fab fa-whatsapp"></i>
+                        <span data-i18n="hero.whatsapp_btn">WhatsApp</span>
+                    </a>
+                </div>
             </div>
 
-            <div class="hub-search-box">
+            <div class="cc-stats-grid">
+                <div class="cc-stat-cell">
+                    <div class="cc-stat-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div>
+                        <strong class="cc-stat-val">3+</strong>
+                        <span class="cc-stat-lbl" data-i18n="stats.exp">Years Exp</span>
+                    </div>
+                </div>
+                <div class="cc-stat-cell">
+                    <div class="cc-stat-icon"><i class="fas fa-code"></i></div>
+                    <div>
+                        <strong class="cc-stat-val">25+</strong>
+                        <span class="cc-stat-lbl" data-i18n="stats.projects">Projects</span>
+                    </div>
+                </div>
+                <div class="cc-stat-cell">
+                    <div class="cc-stat-icon"><i class="fas fa-face-smile"></i></div>
+                    <div>
+                        <strong class="cc-stat-val">15+</strong>
+                        <span class="cc-stat-lbl" data-i18n="stats.clients">Happy Clients</span>
+                    </div>
+                </div>
+                <div class="cc-stat-cell">
+                    <div class="cc-stat-icon"><i class="fas fa-trophy"></i></div>
+                    <div>
+                        <strong class="cc-stat-val">100%</strong>
+                        <span class="cc-stat-lbl" data-i18n="stats.commitment">Commitment</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. My Skills / Technologies I Master (3-col progress bars with official SVGs) -->
+        <section id="skills" class="cc-skills" data-aos-disabled="true">
+            <div class="cc-section-header-center">
+                <span class="cc-section-eyebrow" data-i18n="skills.eyebrow">MY SKILLS</span>
+                <h2 class="cc-section-title" data-i18n="skills.master_heading">Technologies I Master</h2>
+            </div>
+
+            <div class="cc-skills-grid">
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/html5.svg" alt="HTML5"><span>HTML5</span></div>
+                        <span class="cc-skill-pct">95%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:95%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/css3.svg" alt="CSS3"><span>CSS3</span></div>
+                        <span class="cc-skill-pct">92%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:92%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/javascript.svg" alt="JavaScript"><span>JavaScript</span></div>
+                        <span class="cc-skill-pct">90%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:90%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/react.svg" alt="React"><span>React.js</span></div>
+                        <span class="cc-skill-pct">85%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:85%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/nextjs.svg" alt="Next.js" class="icon-invert"><span>Next.js</span></div>
+                        <span class="cc-skill-pct">84%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:84%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/typescript.svg" alt="TypeScript"><span>TypeScript</span></div>
+                        <span class="cc-skill-pct">85%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:85%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/flutter.svg" alt="Flutter"><span>Flutter</span></div>
+                        <span class="cc-skill-pct">92%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:92%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/dart.svg" alt="Dart"><span>Dart</span></div>
+                        <span class="cc-skill-pct">90%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:90%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/firebase.svg" alt="Firebase"><span>Firebase</span></div>
+                        <span class="cc-skill-pct">88%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:88%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/nodejs.svg" alt="Node.js"><span>Node.js</span></div>
+                        <span class="cc-skill-pct">82%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:82%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/express.svg" alt="Express.js" class="icon-invert"><span>Express.js</span></div>
+                        <span class="cc-skill-pct">80%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:80%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/supabase.svg" alt="Supabase"><span>Supabase</span></div>
+                        <span class="cc-skill-pct">82%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:82%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/mysql.svg" alt="MySQL"><span>MySQL</span></div>
+                        <span class="cc-skill-pct">85%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:85%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/python.svg" alt="Python"><span>Python</span></div>
+                        <span class="cc-skill-pct">80%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:80%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/unity.svg" alt="Unity" class="icon-invert"><span>Unity 3D</span></div>
+                        <span class="cc-skill-pct">76%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:76%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/git.svg" alt="Git"><span>Git</span></div>
+                        <span class="cc-skill-pct">88%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:88%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/github.svg" alt="GitHub" class="icon-invert"><span>GitHub</span></div>
+                        <span class="cc-skill-pct">90%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:90%"></div></div>
+                </div>
+
+                <div class="cc-skill-item">
+                    <div class="cc-skill-top">
+                        <div class="cc-skill-name"><img src="assets/images/tech/google-ai.svg" alt="AI Tools"><span>AI Tools</span></div>
+                        <span class="cc-skill-pct">88%</span>
+                    </div>
+                    <div class="cc-skill-bar"><div class="cc-skill-fill" style="width:88%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Featured Projects (3-Column Grid + Hover/Tap Bilingual Reveal) -->
+        <section id="projects" class="cc-projects" data-aos-disabled="true">
+            <div class="cc-section-header-center">
+                <span class="cc-section-eyebrow" data-i18n="projects.eyebrow">FEATURED PROJECTS</span>
+                <h2 class="cc-section-title" data-i18n="projects.recent_heading">Some of My Recent Work</h2>
+                <p class="cc-section-sub" data-i18n="projects.hover_hint">Hover or tap a card to reveal bilingual details</p>
+            </div>
+
+            <div class="cc-search-wrap">
                 <input type="text" id="homeProjectSearch" data-i18n-placeholder="search.placeholder" placeholder="Search projects, apps, or tech (e.g. Flutter, Next.js)...">
                 <i class="fas fa-search"></i>
             </div>
 
-            <div class="hub-stack">
-                <a href="#projects" class="hub-row-card">
-                    <div class="hub-row-left">
-                        <div class="hub-row-thumb">
-                            <i class="fas fa-rocket"></i>
-                        </div>
-                        <div class="hub-row-info">
-                            <div class="hub-row-title-line">
-                                <h3 data-i18n="highlights.item1_title">Explore Featured Projects & Apps</h3>
-                                <span class="hub-tag" data-i18n="highlights.item1_tag">Portfolio</span>
-                            </div>
-                            <p data-i18n="highlights.item1_desc">Hover or tap any project below to preview screenshots, Arabic & English details, and live links.</p>
-                        </div>
-                    </div>
-                    <span class="hub-row-arrow"><i class="fas fa-arrow-right"></i></span>
-                </a>
+            <div class="cc-projects-grid" id="homeProjectsGrid">
 
-                <a href="#services" class="hub-row-card">
-                    <div class="hub-row-left">
-                        <div class="hub-row-thumb">
-                            <i class="fas fa-tags"></i>
+                <!-- 01. Idara Pro -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">01</span>
+                        <span class="cc-project-cat">Google Play</span>
+                        <img src="./assets/images/idara-pro.jpg" alt="Idara Pro">
+                    </div>
+                    <div class="cc-project-body">
+                        <h3>Idara Pro</h3>
+                        <p class="cc-project-tagline">Comprehensive administrative management Android app.</p>
+                        <div class="project-tech">
+                            <span>Android</span><span>Mobile</span><span>Google Play</span>
                         </div>
-                        <div class="hub-row-info">
-                            <div class="hub-row-title-line">
-                                <h3 data-i18n="highlights.item2_title">50% OFF Web & Mobile Development</h3>
-                                <span class="hub-tag promo" data-i18n="services.badge">50% OFF</span>
-                            </div>
-                            <p data-i18n="highlights.item2_desc">Use code MOUAD50 on websites, logos, and custom Flutter & Firebase mobile apps.</p>
+                        <div class="cc-project-footer">
+                            <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                <i class="fab fa-google-play"></i> View Project <i class="fas fa-arrow-right"></i>
+                            </a>
                         </div>
                     </div>
-                    <span class="hub-row-arrow"><i class="fas fa-arrow-right"></i></span>
-                </a>
-            </div>
-
-            <a href="projects.html" class="hub-full-pill-btn">
-                <span data-i18n="projects.view_all">View All Projects</span>
-                <i class="fas fa-arrow-right"></i>
-            </a>
-        </section>
-
-        <!-- 3. Social Cards & Quick Channels (matches 0:05 - 0:10 in ilyes.mp4) -->
-        <section id="socials" data-aos="fade-up">
-            <div class="social-grid-4">
-                <a href="https://github.com/mouadch097-cyber" target="_blank" rel="noopener noreferrer" class="social-bento-card">
-                    <i class="fab fa-github"></i>
-                    <strong>GitHub</strong>
-                    <span>@mouadch097-cyber</span>
-                </a>
-                <a href="https://www.youtube.com/@Mouad.dev07" target="_blank" rel="noopener noreferrer" class="social-bento-card">
-                    <i class="fab fa-youtube"></i>
-                    <strong>YouTube</strong>
-                    <span>@Mouad.dev07</span>
-                </a>
-                <a href="https://www.tiktok.com/@novix_tech9" target="_blank" rel="noopener noreferrer" class="social-bento-card">
-                    <i class="fab fa-tiktok"></i>
-                    <strong>TikTok</strong>
-                    <span>@novix_tech9</span>
-                </a>
-                <a href="https://www.instagram.com/mouad_cherrati" target="_blank" rel="noopener noreferrer" class="social-bento-card">
-                    <i class="fab fa-instagram"></i>
-                    <strong>Instagram</strong>
-                    <span>@mouad_cherrati</span>
-                </a>
-            </div>
-
-            <div class="social-mini-row">
-                <a href="https://t.me/mouadch" target="_blank" rel="noopener noreferrer" class="social-mini-btn" title="Telegram">
-                    <i class="fab fa-telegram"></i>
-                </a>
-                <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="social-mini-btn" title="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-                <a href="mailto:mouadch097@gmail.com" class="social-mini-btn" title="Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                <a href="projects.html" class="social-mini-btn" title="All Projects">
-                    <i class="fas fa-layer-group"></i>
-                </a>
-            </div>
-        </section>
-
-        <!-- Direct Channels Strip -->
-        <section data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="channels.heading">Direct Channels</span>
-                </span>
-            </div>
-            <div class="community-row">
-                <a href="https://t.me/mouadch" target="_blank" rel="noopener noreferrer" class="community-tile tg" title="Telegram">
-                    <i class="fab fa-telegram"></i>
-                </a>
-                <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="community-tile wa" title="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-                <a href="https://github.com/mouadch097-cyber" target="_blank" rel="noopener noreferrer" class="community-tile gh" title="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="mailto:mouadch097@gmail.com" class="community-tile em" title="Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-        </section>
-
-        <!-- 4. About Spotlight Card (matches Flagship Card at 0:11 in ilyes.mp4) -->
-        <section id="about" data-aos="fade-up">
-            <div class="spotlight-card">
-                <div class="spotlight-top">
-                    <div class="spotlight-logo-box">
-                        <img src="./assets/images/logo.png" alt="Mouad.Dev">
-                    </div>
-                    <div class="spotlight-text">
-                        <h3 data-i18n="about.title">Who is Mouad.Dev?</h3>
-                        <p data-i18n="about.description">
-                            Full Stack Web Developer, Mobile App Developer, AI Developer, Graphic Designer and Video Editor creating high-performance digital experiences.
-                        </p>
-                        <span class="spotlight-domain">mouad-dev-portfolio.vercel.app</span>
-                    </div>
-                </div>
-
-                <div class="spotlight-stats-strip">
-                    <div class="mini-stat-box">
-                        <strong>3+</strong>
-                        <span data-i18n="stats.exp">Years Exp</span>
-                    </div>
-                    <div class="mini-stat-box">
-                        <strong>25+</strong>
-                        <span data-i18n="stats.projects">Projects</span>
-                    </div>
-                    <div class="mini-stat-box">
-                        <strong>15+</strong>
-                        <span data-i18n="stats.clients">Happy Clients</span>
-                    </div>
-                    <div class="mini-stat-box">
-                        <strong>100%</strong>
-                        <span data-i18n="stats.commitment">Commitment</span>
-                    </div>
-                </div>
-
-                <div class="spotlight-actions">
-                    <a href="#projects" class="spotlight-btn primary">
-                        <i class="fas fa-rocket"></i>
-                        <span data-i18n="hero.btn1_plain">Explore My Work</span>
-                    </a>
-                    <a href="#contact" class="spotlight-btn">
-                        <i class="fas fa-paper-plane"></i>
-                        <span data-i18n="hero.btn2_plain">Hire Me</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- 5. My Projects Showcase (matches 0:12 - 0:15 in ilyes.mp4 + Bilingual Hover & Mobile Tap Reveal) -->
-        <section id="projects" class="projects" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="projects.section_heading">My Projects</span>
-                </span>
-                <span class="hub-section-sub" data-i18n="projects.hover_hint">Hover or tap a card to reveal preview</span>
-            </div>
-
-            <div class="projects-stack" id="homeProjectsGrid">
-
-                <!-- 1. Idara Pro -->
-                <article class="project-card app" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/idara-pro.jpg" alt="Idara Pro">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Idara Pro</h3>
-                                    <span class="hub-tag">Google Play</span>
-                                </div>
-                                <p class="project-short-tagline">Comprehensive administrative management Android app</p>
-                                <div class="project-tech">
-                                    <span>Android</span>
-                                    <span>Mobile</span>
-                                    <span>Google Play</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
-                    </div>
-
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/idara-pro.jpg" alt="Idara Pro Preview" class="app-icon">
-                            </div>
-                            <h4 class="project-reveal-title">Idara Pro</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -382,44 +433,34 @@
                             </div>
                             <div class="project-links">
                                 <a href="https://play.google.com/store/apps/details?id=com.idarapro.idara_pro" target="_blank" rel="noopener noreferrer" class="playstore-btn">
-                                    <i class="fab fa-google-play"></i> View on Google Play
+                                    <i class="fab fa-google-play"></i> Google Play
                                 </a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 2. Muslim Note -->
-                <article class="project-card app" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/muslim-note.png" alt="Muslim Note">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Muslim Note</h3>
-                                    <span class="hub-tag">Google Play</span>
-                                </div>
-                                <p class="project-short-tagline">Prayer times, Qibla, Quran Surahs & smart Tasbih app</p>
-                                <div class="project-tech">
-                                    <span>Android</span>
-                                    <span>Mobile</span>
-                                    <span>Google Play</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 02. Muslim Note -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">02</span>
+                        <span class="cc-project-cat">Google Play</span>
+                        <img src="./assets/images/muslim-note.png" alt="Muslim Note">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>Muslim Note</h3>
+                        <p class="cc-project-tagline">Prayer times, Qibla, Quran Surahs & smart Tasbih app.</p>
+                        <div class="project-tech">
+                            <span>Android</span><span>Mobile</span><span>Google Play</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                <i class="fab fa-google-play"></i> View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/muslim-note.png" alt="Muslim Note Preview" class="app-icon">
-                            </div>
-                            <h4 class="project-reveal-title">Muslim Note</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -432,45 +473,37 @@
                             </div>
                             <div class="project-links">
                                 <a href="https://play.google.com/store/apps/details?id=com.muslimnote.app" target="_blank" rel="noopener noreferrer" class="playstore-btn">
-                                    <i class="fab fa-google-play"></i> View on Google Play
+                                    <i class="fab fa-google-play"></i> Google Play
                                 </a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 3. Coach DZK -->
-                <article class="project-card web" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/coach-dzk.png" alt="Coach DZK">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Coach DZK</h3>
-                                    <span class="hub-tag">Web App</span>
-                                </div>
-                                <p class="project-short-tagline">Fitness & boxing coaching platform</p>
-                                <div class="project-tech">
-                                    <span>React</span>
-                                    <span>Vite</span>
-                                    <span>Tailwind CSS</span>
-                                    <span>Node.js</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 03. Coach DZK -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">03</span>
+                        <span class="cc-project-cat">Web App</span>
+                        <img src="./assets/images/coach-dzk.png" alt="Coach DZK">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>Coach DZK</h3>
+                        <p class="cc-project-tagline">Fitness & boxing coaching platform with custom programs.</p>
+                        <div class="project-tech">
+                            <span>React</span><span>Vite</span><span>Tailwind</span><span>Node.js</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/coach-dzk.png" alt="Coach DZK Preview">
-                            </div>
-                            <h4 class="project-reveal-title">Coach DZK</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -482,49 +515,34 @@
                                 </div>
                             </div>
                             <div class="project-links">
-                                <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
-                                    <i class="fas fa-globe"></i> Live Demo
-                                </a>
-                                <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" rel="noopener noreferrer" class="btn-github">
-                                    <i class="fab fa-github"></i> GitHub
-                                </a>
+                                <a href="https://coach-dzk-website-09.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
+                                <a href="https://github.com/mouadch097-cyber/coach_dzk-website" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 4. KAHDEMTI FIND -->
-                <article class="project-card web" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/kahdemti-find.png" alt="KAHDEMTI FIND">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>KAHDEMTI FIND</h3>
-                                    <span class="hub-tag">AI Platform</span>
-                                </div>
-                                <p class="project-short-tagline">AI-powered Algerian recruitment platform</p>
-                                <div class="project-tech">
-                                    <span>Next.js</span>
-                                    <span>React</span>
-                                    <span>Tailwind CSS</span>
-                                    <span>AI Platform</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 04. KAHDEMTI FIND -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">04</span>
+                        <span class="cc-project-cat">AI Platform</span>
+                        <img src="./assets/images/kahdemti-find.png" alt="KAHDEMTI FIND">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>KAHDEMTI FIND</h3>
+                        <p class="cc-project-tagline">National AI-powered Algerian recruitment platform.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span><span>React</span><span>Tailwind</span><span>AI</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/kahdemti-find.png" alt="KAHDEMTI FIND Preview">
-                            </div>
-                            <h4 class="project-reveal-title">KAHDEMTI FIND</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -536,46 +554,33 @@
                                 </div>
                             </div>
                             <div class="project-links">
-                                <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
-                                    <i class="fas fa-globe"></i> Live Demo
-                                </a>
+                                <a href="https://kahdemti-find.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 5. Macaron El Ikhoua -->
-                <article class="project-card web" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/macaron-el-ikhoua.png" alt="Macaron El Ikhoua">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Macaron El Ikhoua</h3>
-                                    <span class="hub-tag">E-Commerce</span>
-                                </div>
-                                <p class="project-short-tagline">E-commerce store for traditional Algerian pastries</p>
-                                <div class="project-tech">
-                                    <span>Next.js</span>
-                                    <span>React</span>
-                                    <span>Tailwind CSS</span>
-                                    <span>E-Commerce</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 05. Macaron El Ikhoua -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">05</span>
+                        <span class="cc-project-cat">E-Commerce</span>
+                        <img src="./assets/images/macaron-el-ikhoua.png" alt="Macaron El Ikhoua">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>Macaron El Ikhoua</h3>
+                        <p class="cc-project-tagline">E-commerce store for traditional Algerian pastries.</p>
+                        <div class="project-tech">
+                            <span>Next.js</span><span>React</span><span>Tailwind</span><span>E-Commerce</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/macaron-el-ikhoua.png" alt="Macaron El Ikhoua Preview">
-                            </div>
-                            <h4 class="project-reveal-title">Macaron El Ikhoua</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -587,45 +592,36 @@
                                 </div>
                             </div>
                             <div class="project-links">
-                                <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">
-                                    <i class="fas fa-globe"></i> Live Demo
-                                </a>
+                                <a href="https://macaron-el-ikhoua.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 6. Hotel Find -->
-                <article class="project-card web" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/page sing up (2).jpg" alt="Hotel Find">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Hotel Find</h3>
-                                    <span class="hub-tag">Web</span>
-                                </div>
-                                <p class="project-short-tagline">Modern hotel booking website</p>
-                                <div class="project-tech">
-                                    <span>HTML5</span>
-                                    <span>CSS3</span>
-                                    <span>JavaScript</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 06. Hotel Find -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">06</span>
+                        <span class="cc-project-cat">Web</span>
+                        <img src="./assets/images/page sing up (2).jpg" alt="Hotel Find">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>Hotel Find</h3>
+                        <p class="cc-project-tagline">Modern hotel booking website with responsive layout.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://mouadch097-cyber.github.io/hotel-find/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://github.com/mouadch097-cyber/hotel-find" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/page sing up (2).jpg" alt="Hotel Find Preview">
-                            </div>
-                            <h4 class="project-reveal-title">Hotel Find</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -637,48 +633,37 @@
                                 </div>
                             </div>
                             <div class="project-links">
-                                <a href="https://mouadch097-cyber.github.io/hotel-find/" target="_blank" rel="noopener noreferrer" class="btn-live">
-                                    <i class="fas fa-globe"></i> Live Demo
-                                </a>
-                                <a href="https://github.com/mouadch097-cyber/hotel-find" target="_blank" rel="noopener noreferrer" class="btn-github">
-                                    <i class="fab fa-github"></i> GitHub
-                                </a>
+                                <a href="https://mouadch097-cyber.github.io/hotel-find/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
+                                <a href="https://github.com/mouadch097-cyber/hotel-find" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 7. Login & Sign Up -->
-                <article class="project-card ui" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/page sing up (1).jpg" alt="Login & Sign Up">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Login & Sign Up</h3>
-                                    <span class="hub-tag">UI / UX</span>
-                                </div>
-                                <p class="project-short-tagline">Responsive authentication interface</p>
-                                <div class="project-tech">
-                                    <span>HTML5</span>
-                                    <span>CSS3</span>
-                                    <span>JavaScript</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 07. Login & Sign Up -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">07</span>
+                        <span class="cc-project-cat">UI / UX</span>
+                        <img src="./assets/images/page sing up (1).jpg" alt="Login & Sign Up">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>Login & Sign Up</h3>
+                        <p class="cc-project-tagline">Responsive authentication interface with modern transitions.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://mouadch097-cyber.github.io/login-singup-page_test/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://github.com/mouadch097-cyber/login-singup-page_test" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/page sing up (1).jpg" alt="Login & Sign Up Preview">
-                            </div>
-                            <h4 class="project-reveal-title">Login & Sign Up</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -690,48 +675,37 @@
                                 </div>
                             </div>
                             <div class="project-links">
-                                <a href="https://mouadch097-cyber.github.io/login-singup-page_test/" target="_blank" rel="noopener noreferrer" class="btn-live">
-                                    <i class="fas fa-globe"></i> Live Demo
-                                </a>
-                                <a href="https://github.com/mouadch097-cyber/login-singup-page_test" target="_blank" rel="noopener noreferrer" class="btn-github">
-                                    <i class="fab fa-github"></i> GitHub
-                                </a>
+                                <a href="https://mouadch097-cyber.github.io/login-singup-page_test/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
+                                <a href="https://github.com/mouadch097-cyber/login-singup-page_test" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
                             </div>
                         </div>
                     </div>
                 </article>
 
-                <!-- 8. Future Chance Formation -->
-                <article class="project-card education" tabindex="0">
-                    <div class="project-card-head">
-                        <div class="project-head-main">
-                            <div class="project-thumb-badge">
-                                <img src="./assets/images/photo_2026-07-20_22-39-02.jpg" alt="Future Chance Formation">
-                            </div>
-                            <div class="project-head-meta">
-                                <div class="project-title-row">
-                                    <h3>Future Chance Formation</h3>
-                                    <span class="hub-tag">Education</span>
-                                </div>
-                                <p class="project-short-tagline">Professional training center website</p>
-                                <div class="project-tech">
-                                    <span>HTML5</span>
-                                    <span>CSS3</span>
-                                    <span>JavaScript</span>
-                                </div>
-                            </div>
-                        </div>
-                        <span class="project-toggle-indicator" aria-hidden="true">
-                            <i class="fas fa-chevron-down"></i>
-                        </span>
+                <!-- 08. Future Chance Formation -->
+                <article class="project-card cc-project-card" tabindex="0">
+                    <div class="cc-project-media">
+                        <span class="cc-project-num">08</span>
+                        <span class="cc-project-cat">Education</span>
+                        <img src="./assets/images/photo_2026-07-20_22-39-02.jpg" alt="Future Chance Formation">
                     </div>
-
+                    <div class="cc-project-body">
+                        <h3>Future Chance Formation</h3>
+                        <p class="cc-project-tagline">Professional training center website with responsive layout.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <div class="cc-project-footer">
+                            <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/" target="_blank" rel="noopener noreferrer" class="cc-view-link">
+                                View Project <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web" target="_blank" rel="noopener noreferrer" class="cc-gh-link" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
                     <div class="project-reveal">
                         <div class="project-reveal-inner">
-                            <div class="project-reveal-image">
-                                <img src="./assets/images/photo_2026-07-20_22-39-02.jpg" alt="Future Chance Formation Preview">
-                            </div>
-                            <h4 class="project-reveal-title">Future Chance Formation</h4>
                             <div class="project-bilingual-desc">
                                 <div class="desc-box en">
                                     <span class="desc-lang-label">English</span>
@@ -743,12 +717,8 @@
                                 </div>
                             </div>
                             <div class="project-links">
-                                <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/" target="_blank" rel="noopener noreferrer" class="btn-live">
-                                    <i class="fas fa-globe"></i> Live Demo
-                                </a>
-                                <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web" target="_blank" rel="noopener noreferrer" class="btn-github">
-                                    <i class="fab fa-github"></i> GitHub
-                                </a>
+                                <a href="https://mouadch097-cyber.github.io/futur-chance_formation_web/" target="_blank" rel="noopener noreferrer" class="btn-live"><i class="fas fa-globe"></i> Live Demo</a>
+                                <a href="https://github.com/mouadch097-cyber/futur-chance_formation_web" target="_blank" rel="noopener noreferrer" class="btn-github"><i class="fab fa-github"></i> GitHub</a>
                             </div>
                         </div>
                     </div>
@@ -760,35 +730,33 @@
                 No matching projects found. Try another keyword.
             </div>
 
-            <a href="projects.html" class="hub-full-pill-btn">
-                <span data-i18n="projects.view_all">View All Projects</span>
-                <i class="fas fa-arrow-right"></i>
-            </a>
+            <div class="cc-center-action">
+                <a href="projects.html" class="cc-btn-outline">
+                    <span data-i18n="projects.view_all">View All Projects</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
         </section>
 
-        <!-- 6. Services & 50% OFF Offers (matches Offers & Course cards in 0:18 - 0:23 of ilyes.mp4) -->
-        <section id="services" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="services.heading">Services & 50% OFF</span>
-                </span>
-                <span class="hub-section-sub">Code: MOUAD50</span>
+        <!-- 5. Services & 50% OFF Pricing -->
+        <section id="services" class="cc-services" data-aos-disabled="true">
+            <div class="cc-section-header-center">
+                <span class="cc-section-eyebrow">CODE: MOUAD50</span>
+                <h2 class="cc-section-title" data-i18n="services.heading">Services & 50% OFF</h2>
             </div>
 
             <div class="services-bento-grid">
-                <!-- Service 1 -->
                 <div class="service-card">
                     <div>
                         <div class="service-card-top">
                             <div class="service-icon-box"><i class="fas fa-globe"></i></div>
                             <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
                         </div>
-                        <h3 class="service-title" style="margin-top:12px;" data-i18n="services.s1_title">Normal Website</h3>
-                        <p class="service-desc" style="margin-top:6px;" data-i18n="services.s1_desc">A simple, clean, responsive website for personal or business use.</p>
+                        <h3 class="service-title" data-i18n="services.s1_title">Normal Website</h3>
+                        <p class="service-desc" data-i18n="services.s1_desc">A simple, clean, responsive website for personal or business use.</p>
                     </div>
                     <div>
-                        <div class="service-price" style="margin-bottom:10px;">
+                        <div class="service-price">
                             <span class="price-original">10,000 DA</span>
                             <span class="price-promo">5,000 DA</span>
                         </div>
@@ -796,18 +764,17 @@
                     </div>
                 </div>
 
-                <!-- Service 2 -->
                 <div class="service-card">
                     <div>
                         <div class="service-card-top">
                             <div class="service-icon-box"><i class="fas fa-palette"></i></div>
                             <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
                         </div>
-                        <h3 class="service-title" style="margin-top:12px;" data-i18n="services.s2_title">Logo Design</h3>
-                        <p class="service-desc" style="margin-top:6px;" data-i18n="services.s2_desc">Professional custom logo design tailored to your brand identity.</p>
+                        <h3 class="service-title" data-i18n="services.s2_title">Logo Design</h3>
+                        <p class="service-desc" data-i18n="services.s2_desc">Professional custom logo design tailored to your brand identity.</p>
                     </div>
                     <div>
-                        <div class="service-price" style="margin-bottom:10px;">
+                        <div class="service-price">
                             <span class="price-original">2,000 DA</span>
                             <span class="price-promo">1,000 DA</span>
                         </div>
@@ -815,18 +782,17 @@
                     </div>
                 </div>
 
-                <!-- Service 3 -->
                 <div class="service-card">
                     <div>
                         <div class="service-card-top">
                             <div class="service-icon-box"><i class="fas fa-mobile-screen"></i></div>
                             <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
                         </div>
-                        <h3 class="service-title" style="margin-top:12px;" data-i18n="services.s3_title">Mobile Application</h3>
-                        <p class="service-desc" style="margin-top:6px;" data-i18n="services.s3_desc">Custom mobile app (Android/iOS) built with Flutter & Firebase.</p>
+                        <h3 class="service-title" data-i18n="services.s3_title">Mobile Application</h3>
+                        <p class="service-desc" data-i18n="services.s3_desc">Custom mobile app (Android/iOS) built with Flutter & Firebase.</p>
                     </div>
                     <div>
-                        <div class="service-price" style="margin-bottom:10px;">
+                        <div class="service-price">
                             <span class="price-original">50,000 DA</span>
                             <span class="price-promo">25,000 DA</span>
                         </div>
@@ -834,18 +800,17 @@
                     </div>
                 </div>
 
-                <!-- Service 4 -->
                 <div class="service-card">
                     <div>
                         <div class="service-card-top">
                             <div class="service-icon-box"><i class="fas fa-laptop-code"></i></div>
                             <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
                         </div>
-                        <h3 class="service-title" style="margin-top:12px;" data-i18n="services.s4_title">Complete Website 100%</h3>
-                        <p class="service-desc" style="margin-top:6px;" data-i18n="services.s4_desc">Full-featured website with advanced features, admin panel, and SEO.</p>
+                        <h3 class="service-title" data-i18n="services.s4_title">Complete Website 100%</h3>
+                        <p class="service-desc" data-i18n="services.s4_desc">Full-featured website with advanced features, admin panel, and SEO.</p>
                     </div>
                     <div>
-                        <div class="service-price" style="margin-bottom:10px;">
+                        <div class="service-price">
                             <span class="price-original">25,000 DA</span>
                             <span class="price-promo">12,500 DA</span>
                         </div>
@@ -853,18 +818,17 @@
                     </div>
                 </div>
 
-                <!-- Service 5 -->
-                <div class="service-card full-span">
+                <div class="service-card">
                     <div>
                         <div class="service-card-top">
                             <div class="service-icon-box"><i class="fas fa-rocket"></i></div>
                             <span class="promo-badge" data-i18n="services.badge">50% OFF</span>
                         </div>
-                        <h3 class="service-title" style="margin-top:12px;" data-i18n="services.s5_title">Complete Mobile App 100%</h3>
-                        <p class="service-desc" style="margin-top:6px;" data-i18n="services.s5_desc">Full mobile app with backend, admin dashboard, and app store publishing.</p>
+                        <h3 class="service-title" data-i18n="services.s5_title">Complete Mobile App 100%</h3>
+                        <p class="service-desc" data-i18n="services.s5_desc">Full mobile app with backend, admin dashboard, and app store publishing.</p>
                     </div>
                     <div>
-                        <div class="service-price" style="margin-bottom:10px;">
+                        <div class="service-price">
                             <span class="price-original">100,000 DA</span>
                             <span class="price-promo">50,000 DA</span>
                         </div>
@@ -874,424 +838,30 @@
             </div>
         </section>
 
-        <!-- 7. Interactive 3D Developer Toolbox -->
-        <section id="skills" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="skills.heading">Technologies I Use</span>
-                </span>
-                <button type="button" class="toolbox-toggle-btn" id="toolboxToggleBtn" aria-expanded="true">
-                    <i class="fas fa-toolbox"></i>
-                    <span id="toolboxToggleLabel" data-i18n="toolbox.close_btn">Close Toolbox</span>
-                </button>
-            </div>
-
-            <!-- Toolbox Readiness & Category Bar (inspired by reference suitcase progress) -->
-            <div class="toolbox-meta-bar">
-                <div class="toolbox-readiness">
-                    <span class="readiness-label" data-i18n="toolbox.readiness_label">Developer Stack</span>
-                    <strong class="readiness-value" id="toolboxReadinessPct">100%</strong>
-                </div>
-                <div class="toolbox-progress-track">
-                    <div class="toolbox-progress-fill" id="toolboxProgressFill"></div>
-                </div>
-                <div class="toolbox-cat-pills" role="tablist" aria-label="Technology Categories">
-                    <button type="button" class="toolbox-cat-pill active" data-cat="all" data-i18n="toolbox.cat_all">All (18)</button>
-                    <button type="button" class="toolbox-cat-pill" data-cat="mobile" data-i18n="toolbox.cat_mobile">Mobile & 3D</button>
-                    <button type="button" class="toolbox-cat-pill" data-cat="web" data-i18n="toolbox.cat_web">Web & UI</button>
-                    <button type="button" class="toolbox-cat-pill" data-cat="backend" data-i18n="toolbox.cat_backend">Backend & DB</button>
-                    <button type="button" class="toolbox-cat-pill" data-cat="tools" data-i18n="toolbox.cat_tools">Tools & AI</button>
-                </div>
-            </div>
-
-            <!-- Interactive 3D Developer Suitcase / Toolbox -->
-            <div class="toolbox-3d-stage is-open" id="toolboxStage">
-                <div class="toolbox-3d-case is-open" id="toolboxCase">
-                    <div class="toolbox-floor-shadow"></div>
-
-                    <!-- Hinged 3D Top Lid -->
-                    <div class="toolbox-lid" id="toolboxLid" role="button" tabindex="0" aria-label="Toggle 3D Developer Toolbox Lid">
-                        <!-- Outer Face (visible when closed) -->
-                        <div class="toolbox-lid-outer">
-                            <div class="toolbox-stitched-frame">
-                                <span class="lid-stamp stamp-tl">FLUTTER</span>
-                                <span class="lid-stamp stamp-tr">NEXT.JS</span>
-                                <div class="lid-center-emblem">
-                                    <img src="./assets/images/logo.png" alt="Mouad.Dev">
-                                    <span>MOUAD.DEV TOOLBOX</span>
-                                    <small data-i18n="toolbox.click_open">Click to open</small>
-                                </div>
-                                <span class="lid-stamp stamp-bl">BACKEND</span>
-                                <span class="lid-stamp stamp-br">AI TOOLS</span>
-                            </div>
-                        </div>
-                        <!-- Inner Padded Liner (visible when open) -->
-                        <div class="toolbox-lid-inner">
-                            <div class="toolbox-lid-liner">
-                                <span class="lid-inner-badge">MOUAD.DEV • FULL STACK KIT</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- 3D Recessed Base Tray & Tech Keys -->
-                    <div class="toolbox-base">
-                        <div class="toolbox-tray-liner">
-                            <div class="toolbox-tray-grid" id="toolboxGrid">
-
-                                <!-- 1. Flutter -->
-                                <button type="button" class="tech-key is-selected" data-tech="flutter" data-cat="mobile" data-color="yellow" style="--delay:0">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon">
-                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></svg>
-                                    </span>
-                                    <span class="key-name">Flutter</span>
-                                </button>
-
-                                <!-- 2. Dart -->
-                                <button type="button" class="tech-key" data-tech="dart" data-cat="mobile" data-color="green" style="--delay:1">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon">
-                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z"/></svg>
-                                    </span>
-                                    <span class="key-name">Dart</span>
-                                </button>
-
-                                <!-- 3. JavaScript -->
-                                <button type="button" class="tech-key" data-tech="javascript" data-cat="web" data-color="yellow" style="--delay:2">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-js"></i></span>
-                                    <span class="key-name">JavaScript</span>
-                                </button>
-
-                                <!-- 4. TypeScript -->
-                                <button type="button" class="tech-key" data-tech="typescript" data-cat="web" data-color="purple" style="--delay:3">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon">
-                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg>
-                                    </span>
-                                    <span class="key-name">TypeScript</span>
-                                </button>
-
-                                <!-- 5. HTML5 -->
-                                <button type="button" class="tech-key" data-tech="html5" data-cat="web" data-color="red" style="--delay:4">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-html5"></i></span>
-                                    <span class="key-name">HTML5</span>
-                                </button>
-
-                                <!-- 6. CSS3 -->
-                                <button type="button" class="tech-key" data-tech="css3" data-cat="web" data-color="purple" style="--delay:5">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-css3-alt"></i></span>
-                                    <span class="key-name">CSS3</span>
-                                </button>
-
-                                <!-- 7. React -->
-                                <button type="button" class="tech-key" data-tech="react" data-cat="web" data-color="green" style="--delay:6">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-react"></i></span>
-                                    <span class="key-name">React</span>
-                                </button>
-
-                                <!-- 8. Next.js -->
-                                <button type="button" class="tech-key" data-tech="nextjs" data-cat="web" data-color="white" style="--delay:7">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon">
-                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 6.627 5.373 12 12 12 2.275 0 4.401-.634 6.213-1.734L9.288 10.674v5.993H7.7V7.333h1.684l9.947 12.912A11.96 11.96 0 0 0 24 12c0-6.627-5.373-12-12-12zm4.488 14.37-1.613-2.094V7.333h1.613v7.037z"/></svg>
-                                    </span>
-                                    <span class="key-name">Next.js</span>
-                                </button>
-
-                                <!-- 9. Node.js -->
-                                <button type="button" class="tech-key" data-tech="nodejs" data-cat="backend" data-color="green" style="--delay:8">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-node-js"></i></span>
-                                    <span class="key-name">Node.js</span>
-                                </button>
-
-                                <!-- 10. Express.js -->
-                                <button type="button" class="tech-key" data-tech="express" data-cat="backend" data-color="yellow" style="--delay:9">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon">
-                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h7m-7 5h6m-6 5h7M14 9l6 8m0-8l-6 8"/></svg>
-                                    </span>
-                                    <span class="key-name">Express.js</span>
-                                </button>
-
-                                <!-- 11. MySQL -->
-                                <button type="button" class="tech-key" data-tech="mysql" data-cat="backend" data-color="purple" style="--delay:10">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-solid fa-database"></i></span>
-                                    <span class="key-name">MySQL</span>
-                                </button>
-
-                                <!-- 12. Firebase -->
-                                <button type="button" class="tech-key" data-tech="firebase" data-cat="backend" data-color="yellow" style="--delay:11">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-solid fa-fire"></i></span>
-                                    <span class="key-name">Firebase</span>
-                                </button>
-
-                                <!-- 13. Supabase -->
-                                <button type="button" class="tech-key" data-tech="supabase" data-cat="backend" data-color="green" style="--delay:12">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon">
-                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"/></svg>
-                                    </span>
-                                    <span class="key-name">Supabase</span>
-                                </button>
-
-                                <!-- 14. Git -->
-                                <button type="button" class="tech-key" data-tech="git" data-cat="tools" data-color="red" style="--delay:13">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-git-alt"></i></span>
-                                    <span class="key-name">Git</span>
-                                </button>
-
-                                <!-- 15. GitHub -->
-                                <button type="button" class="tech-key" data-tech="github" data-cat="tools" data-color="white" style="--delay:14">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-github"></i></span>
-                                    <span class="key-name">GitHub</span>
-                                </button>
-
-                                <!-- 16. Python -->
-                                <button type="button" class="tech-key" data-tech="python" data-cat="tools" data-color="yellow" style="--delay:15">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-python"></i></span>
-                                    <span class="key-name">Python</span>
-                                </button>
-
-                                <!-- 17. Unity -->
-                                <button type="button" class="tech-key" data-tech="unity" data-cat="mobile" data-color="purple" style="--delay:16">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-brands fa-unity"></i></span>
-                                    <span class="key-name">Unity</span>
-                                </button>
-
-                                <!-- 18. AI Tools -->
-                                <button type="button" class="tech-key" data-tech="ai" data-cat="tools" data-color="purple" style="--delay:17">
-                                    <span class="key-accent-dot"></span>
-                                    <span class="key-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
-                                    <span class="key-name">AI Tools</span>
-                                </button>
-
-                                <!-- 2 Decorative Recessed Slots completing 5x4 grid (matching reference tray) -->
-                                <div class="toolbox-recessed-slot" aria-hidden="true">
-                                    <span>2026</span>
-                                </div>
-                                <div class="toolbox-recessed-slot" aria-hidden="true">
-                                    <span>PRO</span>
-                                </div>
-
-                            </div>
-                        </div>
-
-                        <!-- 3D Metallic Front Wall with Clasps & Handle -->
-                        <div class="toolbox-front-wall">
-                            <span class="toolbox-clasp left"></span>
-                            <span class="toolbox-handle"></span>
-                            <span class="toolbox-clasp right"></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Interactive Clicked Technology Detail Panel -->
-            <div class="toolbox-inspector" id="toolboxInspector" aria-live="polite">
-                <div class="inspector-icon-box" id="inspectorIcon">
-                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z"/></svg>
-                </div>
-                <div class="inspector-content">
-                    <div class="inspector-title-row">
-                        <h3 id="inspectorName">Flutter</h3>
-                        <span class="inspector-cat-badge" id="inspectorCategory">Mobile Framework</span>
-                    </div>
-                    <p id="inspectorDesc">Cross-platform UI toolkit for building natively compiled Android, iOS, and web apps from a single codebase.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 8. Career Timeline -->
-        <section id="timeline" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="timeline.heading">Career Timeline</span>
-                </span>
-            </div>
-
-            <div class="timeline-stack">
-                <div class="timeline-bento-item">
-                    <span class="timeline-year-pill">2023</span>
-                    <div class="timeline-bento-body">
-                        <h3 data-i18n="timeline.y2023_title">Started Learning</h3>
-                        <p data-i18n="timeline.y2023_desc">Started learning HTML, CSS and JavaScript.</p>
-                    </div>
-                </div>
-                <div class="timeline-bento-item">
-                    <span class="timeline-year-pill">2024</span>
-                    <div class="timeline-bento-body">
-                        <h3 data-i18n="timeline.y2024_title">Freelance Developer</h3>
-                        <p data-i18n="timeline.y2024_desc">Built websites and mobile apps for clients.</p>
-                    </div>
-                </div>
-                <div class="timeline-bento-item">
-                    <span class="timeline-year-pill">2025</span>
-                    <div class="timeline-bento-body">
-                        <h3 data-i18n="timeline.y2025_title">AI Projects</h3>
-                        <p data-i18n="timeline.y2025_desc">Developed AI-powered applications and automation tools.</p>
-                    </div>
-                </div>
-                <div class="timeline-bento-item">
-                    <span class="timeline-year-pill">2026</span>
-                    <div class="timeline-bento-body">
-                        <h3 data-i18n="timeline.y2026_title">Mouad.Dev</h3>
-                        <p data-i18n="timeline.y2026_desc">Created a premium personal brand and portfolio.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 9. Testimonials -->
-        <section id="testimonials" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="testimonials.heading">What Clients Say</span>
-                </span>
-            </div>
-
-            <div class="testimonials-bento">
-                <div class="testimonial-card">
-                    <div class="testimonial-head">
-                        <div class="testimonial-avatar">AA</div>
-                        <div>
-                            <h3>Ahmed Ali</h3>
-                            <div class="stars">★★★★★</div>
-                        </div>
-                    </div>
-                    <p>Mouad delivered an outstanding website. Professional, fast and creative.</p>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-head">
-                        <div class="testimonial-avatar">SS</div>
-                        <div>
-                            <h3>Sarah Smith</h3>
-                            <div class="stars">★★★★★</div>
-                        </div>
-                    </div>
-                    <p>Excellent communication and amazing UI design. Highly recommended.</p>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-head">
-                        <div class="testimonial-avatar">KH</div>
-                        <div>
-                            <h3>Karim Hassan</h3>
-                            <div class="stars">★★★★★</div>
-                        </div>
-                    </div>
-                    <p>High-quality work with clean code and modern animations.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- 10. Contact Form (preserves Resend /api/send + Firestore backup) -->
-        <section id="contact" data-aos="fade-up">
-            <div class="hub-section-head">
-                <span class="hub-section-label">
-                    <span class="dot"></span>
-                    <span data-i18n="contact.heading">Let's Work Together</span>
-                </span>
+        <!-- 6. Contact Form Section (preserves /api/send + Firestore) -->
+        <section id="contact" class="cc-contact" data-aos-disabled="true">
+            <div class="cc-section-header-center">
+                <span class="cc-section-eyebrow" data-i18n="contact.eyebrow">LET'S WORK TOGETHER</span>
+                <h2 class="cc-section-title" data-i18n="contact.heading">Have a project in mind?</h2>
             </div>
 
             <div class="contact-bento-card">
-                <div class="contact-info-grid">
-                    <div class="contact-card">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h3>Email</h3>
-                            <p>mouadch097@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fab fa-whatsapp"></i>
-                        <div>
-                            <h3>WhatsApp</h3>
-                            <p>+213 540 79 66 20</p>
-                        </div>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fab fa-github"></i>
-                        <div>
-                            <h3>GitHub</h3>
-                            <p>github.com/mouadch097-cyber</p>
-                        </div>
-                    </div>
-                    <div class="contact-card">
-                        <i class="fab fa-telegram"></i>
-                        <div>
-                            <h3>Telegram</h3>
-                            <p>@mouadch</p>
-                        </div>
-                    </div>
-                </div>
-
                 <form id="contact-form">
                     <div class="hp-field" aria-hidden="true">
                         <label for="hp_website">Website</label>
-                        <input
-                            type="text"
-                            id="hp_website"
-                            name="website"
-                            tabindex="-1"
-                            autocomplete="off">
+                        <input type="text" id="hp_website" name="website" tabindex="-1" autocomplete="off">
                     </div>
 
                     <div class="form-row-2">
-                        <input
-                            type="text"
-                            id="name"
-                            name="name"
-                            placeholder="Your Name"
-                            minlength="2"
-                            maxlength="80"
-                            required>
-                        <input
-                            type="email"
-                            id="email"
-                            name="email"
-                            placeholder="Your Email"
-                            minlength="5"
-                            maxlength="120"
-                            required>
+                        <input type="text" id="name" name="name" placeholder="Your Name" minlength="2" maxlength="80" required>
+                        <input type="email" id="email" name="email" placeholder="Your Email" minlength="5" maxlength="120" required>
                     </div>
 
-                    <input
-                        type="text"
-                        id="subject"
-                        name="subject"
-                        placeholder="Subject"
-                        minlength="2"
-                        maxlength="120"
-                        required>
+                    <input type="text" id="subject" name="subject" placeholder="Subject" minlength="2" maxlength="120" required>
 
-                    <textarea
-                        id="message"
-                        name="message"
-                        rows="5"
-                        placeholder="Write your message..."
-                        minlength="5"
-                        maxlength="2000"
-                        required></textarea>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message..." minlength="5" maxlength="2000" required></textarea>
 
-                    <button type="submit">
-                        Send Message 🚀
-                    </button>
-
+                    <button type="submit">Send Message 🚀</button>
                     <p id="status"></p>
                 </form>
             </div>
@@ -1299,13 +869,49 @@
 
     </main>
 
-    <!-- Minimal Centered Footer (matches 0:24 in ilyes.mp4) -->
-    <footer class="hub-footer">
-        <img src="./assets/images/logo.png" alt="Mouad.Dev" class="footer-monogram">
-        <p class="footer-copy">© 2026 Mouad.Dev — All Rights Reserved.</p>
-        <div class="footer-dev-pill">
-            <span data-i18n="footer.credit_label">Developed by</span>
-            <strong>Mouad.Dev</strong>
+    <!-- 7. Reference 3-Column Bottom Footer (matches bottom of CodeCraft reference) -->
+    <footer class="cc-footer">
+        <div class="cc-footer-grid">
+            <div class="cc-footer-cta">
+                <span class="cc-section-eyebrow" data-i18n="contact.eyebrow">LET'S WORK TOGETHER</span>
+                <h3 data-i18n="contact.heading">Have a project in mind?</h3>
+                <p data-i18n="footer.cta_desc">I'm always open to discussing new projects, creative ideas, or opportunities to build your next app or website.</p>
+                <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" class="cc-btn-primary">
+                    <span data-i18n="footer.get_in_touch">Get In Touch</span>
+                    <i class="fas fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <div class="cc-footer-quote">
+                <div class="cc-quote-mark"><i class="fas fa-quote-left"></i></div>
+                <p class="cc-quote-text">"Mouad delivered an outstanding website. Professional, fast, creative, and clean code with modern animations."</p>
+                <div class="cc-quote-author">
+                    <div class="testimonial-avatar">AA</div>
+                    <div>
+                        <strong>Ahmed Ali</strong>
+                        <span>Verified Client • ★★★★★</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cc-footer-social">
+                <span class="cc-section-eyebrow" data-i18n="footer.follow_me">FOLLOW ME</span>
+                <div class="cc-social-row">
+                    <a href="https://github.com/mouadch097-cyber" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://t.me/mouadch" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                    <a href="catalog.html" aria-label="Catalog"><i class="fas fa-book-open"></i></a>
+                </div>
+                <div class="cc-contact-lines">
+                    <a href="mailto:mouadch097@gmail.com"><i class="fas fa-envelope"></i> mouadch097@gmail.com</a>
+                    <a href="tel:+213540796620"><i class="fas fa-phone"></i> +213 540 79 66 20</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="cc-footer-bottom">
+            <span>© 2026 Mouad.Dev. All rights reserved.</span>
+            <span>Made with <span class="heart-red">♥</span> by <strong>Mouad.Dev</strong></span>
         </div>
     </footer>
 
