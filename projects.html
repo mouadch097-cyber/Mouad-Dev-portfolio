@@ -13,9 +13,9 @@
     <link rel="manifest" href="manifest.json">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
-    <link rel="stylesheet" href="assets/css/projects.css">
-    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261205e">
+    <link rel="stylesheet" href="assets/css/projects.css?v=20261205e">
+    <link rel="stylesheet" href="assets/css/responsive.css?v=20261205e">
 
     <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -49,26 +49,19 @@
         <div class="loader-bar"><div class="loader-bar-fill"></div></div>
     </div>
 
-    <!-- Top Promo Banner -->
-    <div class="promo-banner">
-        <div class="promo-text" data-i18n="promo.banner">
-            🔥 LIMITED TIME OFFER: Get 50% OFF on all Web & Mobile App services! 🔥 Use code MOUAD50 🔥
-        </div>
-    </div>
-
     <div id="particles-js"></div>
 
-    <!-- Compact Floating Navbar -->
-    <header>
+    <!-- Sticky Futuristic Navbar -->
+    <header class="futuristic-header">
         <nav class="navbar">
             <a href="index.html" class="logo">
+                <img src="./assets/images/logo.png" alt="Mouad.Dev Logo" class="nav-logo-img">
                 <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
             </a>
 
             <ul class="nav-links">
                 <li><a href="index.html" data-i18n="nav.home">Home</a></li>
                 <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
-                <li><a href="index.html#services" data-i18n="nav.services">Services</a></li>
                 <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
                 <li><a class="active" href="projects.html" data-i18n="nav.projects">Projects</a></li>
                 <li><a href="catalog.html" data-i18n="nav.catalog">Catalog</a></li>
@@ -82,7 +75,10 @@
                 <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
                     <span id="lang-label">AR</span>
                 </button>
-                <a href="index.html#contact" class="hire-btn" data-i18n="nav.hire">Hire Me</a>
+                <a href="index.html#contact" class="hire-btn">
+                    <span data-i18n="nav.hire">Hire Me</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
                 <div class="menu-btn" aria-label="Menu">
                     <i class="fa-solid fa-bars"></i>
                 </div>
@@ -571,32 +567,48 @@
         <!-- Call To Action Spotlight -->
         <section data-aos="fade-up">
             <div class="spotlight-card" style="text-align:center;">
-                <h3 style="font-size:22px; font-weight:800; color:var(--text-primary);">Have a Project in Mind?</h3>
-                <p style="font-size:13.5px; color:var(--text-secondary); margin-top:6px;">
-                    I'm always excited to work on new ideas, websites, mobile applications and creative digital products.
-                </p>
-                <div class="spotlight-actions">
-                    <a href="index.html#contact" class="spotlight-btn primary">
-                        <i class="fas fa-paper-plane"></i>
-                        <span>Contact Me</span>
-                    </a>
-                    <a href="mailto:mouadch097@gmail.com" class="spotlight-btn">
-                        <i class="fas fa-envelope"></i>
-                        <span>Email Me</span>
-                    </a>
+        <!-- Bottom CTA -->
+        <section class="nx-cta-banner">
+            <div class="nx-cta-left">
+                <div class="nx-cta-plane"><i class="fas fa-paper-plane"></i></div>
+                <div>
+                    <h2>Have a Project in Mind?</h2>
+                    <p>I'm always excited to work on new ideas, websites, mobile applications and creative digital products.</p>
                 </div>
+            </div>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+                <a href="index.html#contact" class="nx-btn-glow">
+                    <span>Contact Me</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="mailto:mouadch097@gmail.com" class="nx-btn-glass">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email Me</span>
+                </a>
             </div>
         </section>
 
     </main>
 
-    <!-- Minimal Centered Footer -->
-    <footer class="hub-footer">
-        <img src="assets/images/logo.png" alt="Mouad.Dev" class="footer-monogram">
-        <p class="footer-copy">© 2026 Mouad.Dev — All Rights Reserved.</p>
-        <div class="footer-dev-pill">
-            <span data-i18n="footer.credit_label">Developed by</span>
-            <strong>Mouad.Dev</strong>
+    <!-- Footer -->
+    <footer class="nx-footer">
+        <div class="nx-footer-inner">
+            <a href="index.html" class="logo">
+                <img src="./assets/images/logo.png" alt="Mouad.Dev Logo" class="nav-logo-img">
+                <span class="logo-text">Mouad</span><span class="logo-dot">.</span><span class="logo-dev">Dev</span>
+            </a>
+
+            <p class="nx-footer-copy">© 2026 Mouad.Dev. All rights reserved.</p>
+
+            <div class="nx-footer-socials">
+                <a href="https://github.com/mouadch097-cyber" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+                <a href="mailto:mouadch097@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <span class="nx-footer-tagline">Code &bull; Build &bull; Innovate</span>
         </div>
     </footer>
 
@@ -604,13 +616,10 @@
         <i class="fas fa-arrow-up"></i>
     </button>
 
-    <a href="index.html#contact" class="floating-promo-btn" data-i18n="promo.floating">🔥 Get 50% OFF</a>
-
-    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/tsparticles@3/tsparticles.bundle.min.js"></script>
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/particles.js"></script>
-    <script src="assets/js/projects.js"></script>
+    <script src="assets/js/app.js?v=20261205e"></script>
+    <script src="assets/js/particles.js?v=20261205e"></script>
+    <script src="assets/js/projects.js?v=20261205e"></script>
 </body>
 
 </html>
