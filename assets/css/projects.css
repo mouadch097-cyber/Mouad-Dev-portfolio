@@ -336,3 +336,14 @@
         grid-template-columns: 1fr;
     }
 }
+
+.hub-empty-state {
+    display: none;
+    text-align: center;
+    padding: 24px 16px;
+    background: var(--bg-card);
+    border: 1px dashed rgba(0, 217, 255, 0.35);
+    border-radius: 16px;
+    color: var(--text-secondary);
+    font-size: 13.5px;
+}
