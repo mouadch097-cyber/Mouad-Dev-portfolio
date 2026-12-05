@@ -18,8 +18,8 @@
     <meta name="google-site-verification" content="QBDHwx7F4SdoHmGIeIFsEAkm7eB5naK5SfHZCo_O-BI" />
 
     <!-- CSS -->
-    <link rel="stylesheet" href="assets/css/style.css?v=20261205m">
-    <link rel="stylesheet" href="assets/css/responsive.css?v=20261205m">
+    <link rel="stylesheet" href="assets/css/style.css?v=20261205n">
+    <link rel="stylesheet" href="assets/css/responsive.css?v=20261205n">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -68,7 +68,7 @@
             <ul class="nav-links">
                 <li><a href="#home" class="active" data-i18n="nav.home">Home</a></li>
                 <li><a href="#about" data-i18n="nav.about">About</a></li>
-                <li><a href="#journey">Roadmap</a></li>
+                <li><a href="#journey" data-i18n="nav.roadmap">Roadmap</a></li>
                 <li><a href="#services" data-i18n="nav.services">Services</a></li>
                 <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
                 <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
@@ -147,12 +147,12 @@
             </div>
         </section>
 
-        <!-- 2. ABOUT ME + QUICK INFO CARD (James Carter 2-column layout) -->
+        <!-- 2. ABOUT ME + QUICK INFO CARD -->
         <section id="about" class="nx-frame nx-about">
             <div class="jc-about-grid">
                 <div class="jc-about-left">
-                    <span class="jc-eyebrow">ABOUT ME</span>
-                    <h2 class="nx-section-title">
+                    <span class="jc-eyebrow" data-i18n="about.eyebrow">ABOUT ME</span>
+                    <h2 class="nx-section-title" data-i18n="about.headline_rich">
                         Building Solutions That <span class="nx-cyan-text">Make an Impact</span>
                     </h2>
                     <p class="nx-about-desc" data-i18n="about.description">
@@ -160,10 +160,10 @@
                     </p>
 
                     <div class="jc-check-grid">
-                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>3+ Years of Experience</span></div>
-                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>Available for Freelance</span></div>
-                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>25+ Projects Completed</span></div>
-                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span>Clients Worldwide</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span data-i18n="about.chk1">3+ Years of Experience</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span data-i18n="about.chk2">Available for Freelance</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span data-i18n="about.chk3">25+ Projects Completed</span></div>
+                        <div class="jc-check-item"><i class="fas fa-circle-check"></i><span data-i18n="about.chk4">Clients Worldwide</span></div>
                     </div>
 
                     <a href="assets/Mouad-Dev-CV.pdf" download="Mouad-Dev-CV.pdf" class="nx-btn-glow">
@@ -176,139 +176,143 @@
                     <div class="jc-info-row">
                         <div class="jc-info-icon"><i class="fas fa-location-dot"></i></div>
                         <div>
-                            <small>Location</small>
-                            <strong>Algeria (Remote Worldwide)</strong>
+                            <small data-i18n="info.loc_lbl">Location</small>
+                            <strong data-i18n="info.loc_val">Algeria (Remote Worldwide)</strong>
                         </div>
                     </div>
                     <div class="jc-info-row">
                         <div class="jc-info-icon"><i class="fas fa-envelope"></i></div>
                         <div>
-                            <small>Email</small>
+                            <small data-i18n="info.email_lbl">Email</small>
                             <strong>mouadch097@gmail.com</strong>
                         </div>
                     </div>
                     <div class="jc-info-row">
                         <div class="jc-info-icon"><i class="fas fa-phone"></i></div>
                         <div>
-                            <small>Phone / WhatsApp</small>
+                            <small data-i18n="info.phone_lbl">Phone / WhatsApp</small>
                             <strong>+213 540 79 66 20</strong>
                         </div>
                     </div>
                     <div class="jc-info-row">
                         <div class="jc-info-icon"><i class="fas fa-globe"></i></div>
                         <div>
-                            <small>Languages</small>
-                            <strong>Arabic, English, French</strong>
+                            <small data-i18n="info.lang_lbl">Languages</small>
+                            <strong data-i18n="info.lang_val">Arabic, English, French</strong>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- 3. LEARNING ROADMAP ("Map taiii kifah talemt") -->
+        <!-- 3. LEARNING ROADMAP -->
         <section id="journey" class="nx-frame">
             <div class="nx-center-head">
-                <span class="jc-eyebrow">LEARNING ROADMAP</span>
-                <h2 class="nx-section-title">How I <span class="nx-emerald-text">Learned &amp; Grew</span></h2>
-                <p class="jc-sub">My step-by-step path from first lines of HTML to building full-stack platforms, mobile apps, and AI tools.</p>
+                <span class="jc-eyebrow" data-i18n="journey.eyebrow">LEARNING ROADMAP</span>
+                <h2 class="nx-section-title" data-i18n="journey.heading">How I <span class="nx-emerald-text">Learned &amp; Grew</span></h2>
+                <p class="jc-sub" data-i18n="journey.sub">My step-by-step path from first lines of HTML to building full-stack platforms, mobile apps, and AI tools.</p>
             </div>
 
             <div class="jc-roadmap-grid">
                 <div class="jc-road-card">
-                    <span class="jc-road-year">2023 • STEP 01</span>
-                    <h3>Web Foundations</h3>
-                    <p>Mastered HTML5, CSS3, responsive layouts, and core JavaScript fundamentals by building interactive UIs and landing pages.</p>
+                    <span class="jc-road-year" data-i18n="journey.s1_year">2023 • STEP 01</span>
+                    <h3 data-i18n="journey.s1_title">Web Foundations</h3>
+                    <p data-i18n="journey.s1_desc">Mastered HTML5, CSS3, responsive layouts, and core JavaScript fundamentals by building interactive UIs and landing pages.</p>
                     <div class="jc-road-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
                 </div>
 
                 <div class="jc-road-card">
-                    <span class="jc-road-year">2024 • STEP 02</span>
-                    <h3>Frontend &amp; Mobile Apps</h3>
-                    <p>Transitioned into React, TypeScript, and Flutter + Dart with Firebase to ship cross-platform Android apps to Google Play.</p>
+                    <span class="jc-road-year" data-i18n="journey.s2_year">2024 • STEP 02</span>
+                    <h3 data-i18n="journey.s2_title">Frontend &amp; Mobile Apps</h3>
+                    <p data-i18n="journey.s2_desc">Transitioned into React, TypeScript, and Flutter + Dart with Firebase to ship cross-platform Android apps to Google Play.</p>
                     <div class="jc-road-tags"><span>React</span><span>Flutter</span><span>Firebase</span></div>
                 </div>
 
                 <div class="jc-road-card">
-                    <span class="jc-road-year">2025 • STEP 03</span>
-                    <h3>Full Stack &amp; AI Systems</h3>
-                    <p>Built complete production platforms with Next.js, Node.js, Supabase, MySQL, and integrated AI workflows for real businesses.</p>
+                    <span class="jc-road-year" data-i18n="journey.s3_year">2025 • STEP 03</span>
+                    <h3 data-i18n="journey.s3_title">Full Stack &amp; AI Systems</h3>
+                    <p data-i18n="journey.s3_desc">Built complete production platforms with Next.js, Node.js, Supabase, MySQL, and integrated AI workflows for real businesses.</p>
                     <div class="jc-road-tags"><span>Next.js</span><span>Node.js</span><span>AI Tools</span></div>
                 </div>
 
                 <div class="jc-road-card">
-                    <span class="jc-road-year">2026 • STEP 04</span>
-                    <h3>Mouad.Dev Studio</h3>
-                    <p>Delivering end-to-end websites, e-commerce stores, and mobile apps with security, SEO, and ongoing client support.</p>
+                    <span class="jc-road-year" data-i18n="journey.s4_year">2026 • STEP 04</span>
+                    <h3 data-i18n="journey.s4_title">Mouad.Dev Studio</h3>
+                    <p data-i18n="journey.s4_desc">Delivering end-to-end websites, e-commerce stores, and mobile apps with security, SEO, and ongoing client support.</p>
                     <div class="jc-road-tags"><span>Security</span><span>Vercel</span><span>Google Play</span></div>
                 </div>
             </div>
         </section>
 
-        <!-- 4. MY SERVICES ("What I Can Do For You" — 4 Columns matching James Carter) -->
+        <!-- 4. MY SERVICES -->
         <section id="services" class="nx-frame">
             <div class="nx-center-head">
-                <span class="jc-eyebrow">MY SERVICES</span>
-                <h2 class="nx-section-title">What I Can Do <span class="nx-cyan-text">For You</span></h2>
+                <span class="jc-eyebrow" data-i18n="srv.eyebrow">MY SERVICES</span>
+                <h2 class="nx-section-title" data-i18n="srv.heading">What I Can Do <span class="nx-cyan-text">For You</span></h2>
             </div>
 
             <div class="jc-services-grid">
                 <div class="jc-service-card">
                     <div class="jc-srv-icon"><i class="fas fa-code"></i></div>
-                    <h3>Web Development</h3>
-                    <p>Custom websites, e-commerce stores, and full-stack web applications built with React, Next.js, and Node.js.</p>
+                    <h3 data-i18n="srv.c1_title">Web Development</h3>
+                    <p data-i18n="srv.c1_desc">Custom websites, e-commerce stores, and full-stack web applications built with React, Next.js, and Node.js.</p>
                 </div>
 
                 <div class="jc-service-card">
                     <div class="jc-srv-icon"><i class="fas fa-mobile-screen"></i></div>
-                    <h3>Mobile App Development</h3>
-                    <p>Cross-platform Android &amp; iOS apps built with Flutter &amp; Firebase, ready for Google Play publishing.</p>
+                    <h3 data-i18n="srv.c2_title">Mobile App Development</h3>
+                    <p data-i18n="srv.c2_desc">Cross-platform Android &amp; iOS apps built with Flutter &amp; Firebase, ready for Google Play publishing.</p>
                 </div>
 
                 <div class="jc-service-card">
                     <div class="jc-srv-icon"><i class="fas fa-rocket"></i></div>
-                    <h3>AI &amp; Performance</h3>
-                    <p>Smart AI integrations, automated workflows, SEO optimization, and fast loading speeds for better user experience.</p>
+                    <h3 data-i18n="srv.c3_title">AI &amp; Performance</h3>
+                    <p data-i18n="srv.c3_desc">Smart AI integrations, automated workflows, SEO optimization, and fast loading speeds for better user experience.</p>
                 </div>
 
                 <div class="jc-service-card">
                     <div class="jc-srv-icon"><i class="fas fa-shield-halved"></i></div>
-                    <h3>Security &amp; Maintenance</h3>
-                    <p>Clean security hardening, cloud deployment on Vercel, and ongoing technical support to keep your product running smoothly.</p>
+                    <h3 data-i18n="srv.c4_title">Security &amp; Maintenance</h3>
+                    <p data-i18n="srv.c4_desc">Clean security hardening, cloud deployment on Vercel, and ongoing technical support to keep your product running smoothly.</p>
                 </div>
             </div>
         </section>
 
-        <!-- 5. HOW I WORK WITH CLIENTS ("kifah nakhedem maa client") -->
+        <!-- 5. HOW I WORK WITH CLIENTS (Connected Process Nodes Mix) -->
         <section id="workflow" class="nx-frame">
             <div class="nx-center-head">
-                <span class="jc-eyebrow">CLIENT WORKFLOW</span>
-                <h2 class="nx-section-title">How I Work <span class="nx-emerald-text">With Clients</span></h2>
-                <p class="jc-sub">A transparent, step-by-step process from your initial idea to final launch.</p>
+                <span class="jc-eyebrow" data-i18n="wf.eyebrow">CLIENT WORKFLOW</span>
+                <h2 class="nx-section-title" data-i18n="wf.heading">How I Work <span class="nx-emerald-text">With Clients</span></h2>
+                <p class="jc-sub" data-i18n="wf.sub">A transparent, step-by-step process from your initial idea to final launch.</p>
             </div>
 
-            <div class="jc-workflow-grid">
-                <div class="jc-step-card">
+            <div class="mix-process-track">
+                <div class="jc-step-card mix-node-card">
+                    <div class="mix-node-dot"><i class="fas fa-comments"></i></div>
                     <span class="jc-step-num">01</span>
-                    <h3>Discovery &amp; Plan</h3>
-                    <p>We discuss your goals, target audience, features, and timeline to agree on a clear scope and fair price.</p>
+                    <h3 data-i18n="wf.s1_title">Discovery &amp; Plan</h3>
+                    <p data-i18n="wf.s1_desc">We discuss your goals, target audience, features, and timeline to agree on a clear scope and fair price.</p>
                 </div>
 
-                <div class="jc-step-card">
+                <div class="jc-step-card mix-node-card">
+                    <div class="mix-node-dot"><i class="fas fa-pen-ruler"></i></div>
                     <span class="jc-step-num">02</span>
-                    <h3>UI/UX Prototype</h3>
-                    <p>I design a clean, responsive, modern interface tailored to your brand identity and mobile users.</p>
+                    <h3 data-i18n="wf.s2_title">UI/UX Prototype</h3>
+                    <p data-i18n="wf.s2_desc">I design a clean, responsive, modern interface tailored to your brand identity and mobile users.</p>
                 </div>
 
-                <div class="jc-step-card">
+                <div class="jc-step-card mix-node-card">
+                    <div class="mix-node-dot"><i class="fas fa-laptop-code"></i></div>
                     <span class="jc-step-num">03</span>
-                    <h3>Development &amp; Previews</h3>
-                    <p>I build the app or website with clean code and share live preview links so you can review progress anytime.</p>
+                    <h3 data-i18n="wf.s3_title">Development &amp; Previews</h3>
+                    <p data-i18n="wf.s3_desc">I build the app or website with clean code and share live preview links so you can review progress anytime.</p>
                 </div>
 
-                <div class="jc-step-card">
+                <div class="jc-step-card mix-node-card">
+                    <div class="mix-node-dot"><i class="fas fa-rocket"></i></div>
                     <span class="jc-step-num">04</span>
-                    <h3>Testing, Launch &amp; Support</h3>
-                    <p>Full responsive &amp; security testing, deployment to Vercel or Google Play, plus post-launch support.</p>
+                    <h3 data-i18n="wf.s4_title">Testing, Launch &amp; Support</h3>
+                    <p data-i18n="wf.s4_desc">Full responsive &amp; security testing, deployment to Vercel or Google Play, plus post-launch support.</p>
                 </div>
             </div>
         </section>
@@ -402,8 +406,8 @@
         <section id="projects" class="nx-frame nx-projects">
             <div class="jc-proj-top">
                 <div>
-                    <span class="jc-eyebrow">FEATURED PROJECTS</span>
-                    <h2 class="nx-section-title">Some of My <span class="nx-cyan-text">Recent Work</span></h2>
+                    <span class="jc-eyebrow" data-i18n="projects.badge">FEATURED PROJECTS</span>
+                    <h2 class="nx-section-title" data-i18n="projects.recent_rich">Some of My <span class="nx-cyan-text">Recent Work</span></h2>
                 </div>
                 <a href="projects.html" class="jc-view-all-link">
                     <span data-i18n="projects.view_all">View All Projects</span>
@@ -525,6 +529,21 @@
             </div>
         </section>
 
+        <!-- Developer Quote & Guarantees Strip (Mix Design) -->
+        <section class="mix-quote-strip">
+            <div class="mix-quote-box">
+                <i class="fas fa-quote-left"></i>
+                <p data-i18n="quote.text">"Code is not just what I do — it's how I bring ideas to life with speed, clarity, and lasting quality."</p>
+                <strong>— Mouad.Dev</strong>
+            </div>
+            <div class="mix-trust-bar">
+                <span><i class="fas fa-bolt"></i> <em data-i18n="trust.t1">Fast Delivery</em></span>
+                <span><i class="fas fa-shield-halved"></i> <em data-i18n="trust.t2">Clean &amp; Secure Code</em></span>
+                <span><i class="fas fa-mobile-screen"></i> <em data-i18n="trust.t3">Mobile Friendly</em></span>
+                <span><i class="fas fa-headset"></i> <em data-i18n="trust.t4">Support &amp; Maintenance</em></span>
+            </div>
+        </section>
+
         <!-- 8. CONTACT CTA BANNER + DEVELOPERS GROUPE + EMAIL FORM -->
         <section id="contact" class="nx-contact-wrap">
             <div class="nx-cta-banner">
@@ -546,12 +565,12 @@
                     <div class="nx-testers-left">
                         <div class="nx-testers-icon"><i class="fab fa-google-play"></i></div>
                         <div>
-                            <strong>Developers Groupe — Google Play Testers</strong>
-                            <span>Join our Telegram group for Google Play 14-day closed testing &amp; app feedback</span>
+                            <strong data-i18n="testers.title">Developers Groupe — Google Play Testers</strong>
+                            <span data-i18n="testers.desc">Join our Telegram group for Google Play 14-day closed testing &amp; app feedback</span>
                         </div>
                     </div>
                     <span class="nx-testers-cta">
-                        <i class="fab fa-telegram"></i> Join Group
+                        <i class="fab fa-telegram"></i> <em data-i18n="testers.btn">Join Group</em>
                     </span>
                 </a>
 
@@ -562,13 +581,13 @@
                     </a>
                     <a href="https://t.me/mouad_dev099" target="_blank" rel="noopener noreferrer" class="nx-channel-pill">
                         <img src="assets/images/social/telegram.png" alt="Channel" class="nx-social-img">
-                        <span>Channel</span>
+                        <span data-i18n="contact.channel">Channel</span>
                     </a>
-                    <a href="https://www.instagram.com/mouad_cherrati" target="_blank" rel="noopener noreferrer" class="nx-channel-pill">
+                    <a href="https://www.instagram.com/mouad.dev09/" target="_blank" rel="noopener noreferrer" class="nx-channel-pill">
                         <img src="assets/images/social/instagram.jpg" alt="Instagram" class="nx-social-img">
                         <span>Instagram</span>
                     </a>
-                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" class="nx-channel-pill">
+                    <a href="https://www.tiktok.com/@mouad_dev09" target="_blank" rel="noopener noreferrer" class="nx-channel-pill">
                         <img src="assets/images/social/tiktok.avif" alt="TikTok" class="nx-social-img">
                         <span>TikTok</span>
                     </a>
@@ -620,8 +639,8 @@
 
             <div class="nx-footer-socials">
                 <a href="https://t.me/Mouad_dev" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="assets/images/social/telegram.png" alt="Telegram"></a>
-                <a href="https://www.instagram.com/mouad_cherrati" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/images/social/instagram.jpg" alt="Instagram"></a>
-                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="assets/images/social/tiktok.avif" alt="TikTok"></a>
+                <a href="https://www.instagram.com/mouad.dev09/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/images/social/instagram.jpg" alt="Instagram"></a>
+                <a href="https://www.tiktok.com/@mouad_dev09" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><img src="assets/images/social/tiktok.avif" alt="TikTok"></a>
                 <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="assets/images/social/facebook.png" alt="Facebook"></a>
                 <a href="https://wa.me/213540796620" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><img src="assets/images/social/whatsapp.png" alt="WhatsApp"></a>
                 <a href="mailto:mouadch097@gmail.com" aria-label="Email"><img src="assets/images/social/gmail.png" alt="Email"></a>

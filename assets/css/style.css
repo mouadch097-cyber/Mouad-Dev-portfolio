@@ -1393,3 +1393,114 @@ header.futuristic-header {
     color: #00E6A0;
     transform: translateX(3px);
 }
+
+/* =========================================================
+   Mix Design Enhancements (Connected Workflow Nodes + Quote & Trust Strip)
+   ========================================================= */
+.mix-process-track {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding-top: 28px;
+}
+
+.mix-process-track::before {
+    content: '';
+    position: absolute;
+    top: 48px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(90deg, #0066FF, #00D9FF, #00E6A0, #7047FF);
+    opacity: 0.45;
+    z-index: 0;
+}
+
+.mix-node-card {
+    position: relative;
+    z-index: 1;
+    padding-top: 32px;
+}
+
+.mix-node-dot {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #020817;
+    border: 2px solid #00D9FF;
+    color: #00E6A0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 18px rgba(0, 217, 255, 0.38);
+}
+
+.mix-quote-strip {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 12px 0;
+}
+
+.mix-quote-box {
+    background: var(--bg-glass);
+    border: 1px solid rgba(0, 217, 255, 0.28);
+    border-radius: 22px;
+    padding: 28px 34px;
+    text-align: center;
+    box-shadow: 0 18px 42px rgba(2, 8, 23, 0.72);
+}
+
+.mix-quote-box i {
+    font-size: 24px;
+    color: #00D9FF;
+    margin-bottom: 10px;
+}
+
+.mix-quote-box p {
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--text-primary);
+    max-width: 780px;
+    margin: 0 auto 10px;
+    line-height: 1.6;
+}
+
+.mix-quote-box strong {
+    color: #00E6A0;
+    font-size: 14px;
+    letter-spacing: 0.8px;
+}
+
+.mix-trust-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.mix-trust-bar span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(0, 102, 255, 0.12);
+    border: 1px solid rgba(0, 217, 255, 0.25);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.mix-trust-bar i {
+    color: #00D9FF;
+    font-size: 15px;
+}
+
+.mix-trust-bar em,
+.nx-testers-cta em {
+    font-style: normal;
+}

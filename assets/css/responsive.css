@@ -345,3 +345,30 @@
         grid-template-columns: 1fr;
     }
 }
+
+@media (max-width: 1024px) {
+    .mix-process-track,
+    .mix-trust-bar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mix-process-track::before {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .mix-process-track,
+    .mix-trust-bar {
+        grid-template-columns: 1fr;
+        padding-top: 0;
+    }
+
+    .mix-quote-box {
+        padding: 22px 18px;
+    }
+
+    .mix-quote-box p {
+        font-size: 14.5px;
+    }
+}
