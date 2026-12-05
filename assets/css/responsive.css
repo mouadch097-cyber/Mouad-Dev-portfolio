@@ -277,8 +277,14 @@
         font-size: 12.5px;
     }
 
-    .nx-channel-pill:last-child {
-        grid-column: 1 / -1;
+    .nx-testers-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nx-testers-cta {
+        width: 100%;
+        justify-content: center;
     }
 
     .form-row-2 {
