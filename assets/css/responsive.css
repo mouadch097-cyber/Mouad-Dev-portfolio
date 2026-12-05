@@ -432,3 +432,18 @@
         padding: 20px 18px;
     }
 }
+
+
+@media (max-width: 1024px) {
+    .jc-services-grid--6,
+    .offers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .jc-services-grid--6,
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+}
