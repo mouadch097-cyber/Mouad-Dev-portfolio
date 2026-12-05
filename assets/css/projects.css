@@ -329,11 +329,30 @@
 
 @media (max-width: 768px) {
     .hub-shell {
-        padding: 14px 14px 56px;
+        padding: 82px 12px 52px;
+        gap: 20px;
     }
-    .projects-stack,
+    .projects-hub-hero {
+        padding: 24px 16px;
+        border-radius: 22px;
+    }
     .projects-stats-row {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+    }
+    .stat-card {
+        padding: 12px 6px;
+        border-radius: 12px;
+    }
+    .stat-card h2 {
+        font-size: 20px;
+    }
+    .stat-card p {
+        font-size: 10.5px;
+    }
+    .projects-stack {
         grid-template-columns: 1fr;
+        gap: 16px;
     }
 }
 

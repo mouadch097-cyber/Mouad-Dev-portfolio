@@ -1,11 +1,13 @@
 /* =========================================================
-   Mouad.Dev — Clean Responsive Stylesheet
+   Mouad.Dev — Professional Responsive Stylesheet
+   Tablet (<= 1024px) & Mobile (<= 768px / <= 380px)
    ========================================================= */
 
 @media (max-width: 1024px) {
     .nx-hero-grid,
     .nx-about-grid {
         grid-template-columns: 1fr;
+        gap: 28px;
     }
 
     .nx-skills-cols,
@@ -15,14 +17,25 @@
 }
 
 @media (max-width: 768px) {
+    /* Pinned Frosted Glass Mobile Header */
     header.futuristic-header {
-        padding: 10px 12px 4px;
+        padding: 10px 12px 0;
     }
 
     .navbar {
         height: 58px;
         padding: 0 14px;
+        border-radius: 18px;
         position: relative;
+    }
+
+    .logo {
+        font-size: 18px;
+        gap: 8px;
+    }
+    .nav-logo-img {
+        width: 28px;
+        height: 28px;
     }
 
     .hire-btn {
@@ -31,6 +44,14 @@
 
     .menu-btn {
         display: inline-flex;
+        width: 40px;
+        height: 40px;
+    }
+
+    .theme-toggle,
+    .lang-toggle {
+        width: 38px;
+        height: 38px;
     }
 
     .nav-links {
@@ -38,26 +59,26 @@
         top: calc(100% + 10px);
         left: 0;
         right: 0;
-        background: rgba(2, 8, 23, 0.98);
-        backdrop-filter: blur(22px);
-        -webkit-backdrop-filter: blur(22px);
+        background: rgba(2, 8, 23, 0.92);
+        backdrop-filter: blur(28px) saturate(180%);
+        -webkit-backdrop-filter: blur(28px) saturate(180%);
         border: 1px solid rgba(0, 217, 255, 0.35);
         border-radius: 20px;
         flex-direction: column;
         align-items: stretch;
-        padding: 14px;
+        padding: 12px;
         gap: 6px;
-        box-shadow: 0 20px 44px rgba(2, 8, 23, 0.85);
+        box-shadow: 0 22px 48px rgba(2, 8, 23, 0.9);
         opacity: 0;
         visibility: hidden;
         transform: translateY(-10px);
-        transition: all 0.25s ease;
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
         pointer-events: none;
         z-index: 1000;
     }
 
     [data-theme="light"] .nav-links {
-        background: rgba(255, 255, 255, 0.98);
+        background: rgba(255, 255, 255, 0.96);
     }
 
     .nav-links.active {
@@ -68,41 +89,225 @@
     }
 
     .nav-links a {
-        display: block;
-        text-align: center;
-        padding: 10px 14px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 16px;
+        font-size: 14.5px;
     }
 
+    /* Main Container & Frames */
     .nx-shell {
-        padding: 82px 14px 56px;
-        gap: 20px;
+        padding: 82px 12px 52px;
+        gap: 18px;
     }
 
     .nx-frame,
     .nx-hero {
-        padding: 24px 18px;
+        padding: 22px 16px;
         border-radius: 22px;
     }
 
+    /* Hero Mobile Polish */
+    .nx-pill-badge {
+        font-size: 11.5px;
+        padding: 5px 12px;
+        margin-bottom: 12px;
+    }
+
+    .nx-hero-title {
+        font-size: 30px;
+        line-height: 1.16;
+        margin-bottom: 12px;
+    }
+
+    .nx-hero-desc {
+        font-size: 13.5px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+    }
+
+    .nx-hero-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .nx-hero-actions .nx-btn-glow,
+    .nx-hero-actions .nx-btn-glass {
+        justify-content: center;
+        padding: 11px 12px;
+        font-size: 13px;
+        min-height: 44px;
+        white-space: nowrap;
+    }
+
+    .nx-tech-row {
+        gap: 7px;
+        justify-content: space-between;
+    }
+
+    .nx-tech-chip {
+        width: 38px;
+        height: 38px;
+        padding: 7px;
+    }
+
+    .nx-workspace-frame {
+        border-radius: 18px;
+    }
+
     .nx-workspace-img {
-        height: 240px;
+        height: 215px;
     }
 
-    .nx-stats-grid,
-    .nx-skills-cols,
-    .nx-projects-grid,
-    .form-row-2 {
-        grid-template-columns: 1fr;
+    /* About 2x2 Compact Stats Grid */
+    .nx-section-title {
+        font-size: 24px;
     }
 
-    .nx-cta-banner {
+    .nx-about-desc {
+        font-size: 13.5px;
+        margin: 10px 0 18px;
+    }
+
+    .nx-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .nx-stat-card {
         flex-direction: column;
         align-items: flex-start;
-        padding: 22px 20px;
+        gap: 10px;
+        padding: 14px;
+        border-radius: 14px;
+    }
+
+    .nx-stat-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+        border-radius: 10px;
+    }
+
+    .nx-stat-val {
+        font-size: 22px;
+    }
+
+    .nx-stat-lbl {
+        font-size: 11.5px;
+    }
+
+    /* Skills 1-Column Clean Cards */
+    .nx-center-head {
+        margin-bottom: 18px;
+    }
+
+    .nx-skills-cols {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .nx-skill-group {
+        padding: 16px;
+        gap: 14px;
+        border-radius: 16px;
+    }
+
+    /* Projects 1-Column Cards */
+    .nx-projects-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .nx-project-thumb {
+        height: 170px;
+    }
+
+    .nx-project-info {
+        padding: 14px 16px;
+    }
+
+    /* Contact CTA + 2-Col Symmetrical Channel Grid */
+    .nx-cta-banner {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        padding: 20px 18px;
+        gap: 16px;
+        border-radius: 22px;
+    }
+
+    .nx-cta-left {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nx-cta-left h2 {
+        font-size: 20px;
+    }
+
+    .nx-cta-left p {
+        font-size: 13px;
+    }
+
+    .nx-cta-banner .nx-btn-glow {
+        justify-content: center;
+        min-height: 44px;
+    }
+
+    .nx-contact-form-panel {
+        padding: 18px 16px;
+        border-radius: 20px;
+    }
+
+    .nx-contact-channels {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .nx-channel-pill {
+        justify-content: center;
+        min-height: 42px;
+        padding: 8px 12px;
+        font-size: 12.5px;
+    }
+
+    .nx-channel-pill:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .form-row-2 {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    #contact-form button[type="submit"] {
+        min-height: 46px;
+    }
+
+    /* Footer */
+    .nx-footer {
+        padding: 24px 16px;
     }
 
     .nx-footer-inner {
         flex-direction: column;
         text-align: center;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 380px) {
+    .nx-hero-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .nx-hero-title {
+        font-size: 27px;
     }
 }
