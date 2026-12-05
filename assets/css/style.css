@@ -1,8 +1,8 @@
 /* ==========================================
    Mouad.Dev Portfolio
    Main Stylesheet — Bento Hub Edition
-   Palette: Blue #071B3A | Red #EF4444 | Yellow #FACC15
-            Purple #A855F7 | White #FFFFFF | Green #22C55E
+   Palette: Blue #020817 | Red #0066FF | Yellow #00D9FF
+            Purple #7047FF | White #FFFFFF | Green #00E6A0
    ========================================== */
 
 *, *::before, *::after {
@@ -60,13 +60,13 @@
     --bg-card: #FFFFFF;
     --bg-card-hover: #F8FAFF;
 
-    --primary: #22C55E;
-    --secondary: #A855F7;
-    --accent: #EF4444;
+    --primary: #00E6A0;
+    --secondary: #7047FF;
+    --accent: #0066FF;
     --accent-hover: #DC2626;
     --highlight: #CA8A04;
 
-    --text-primary: #071B3A;
+    --text-primary: #020817;
     --text-secondary: #334155;
     --text-muted: #64748B;
 
@@ -177,7 +177,7 @@ body::after {
 #loader {
     position: fixed;
     inset: 0;
-    background: #071B3A;
+    background: #020817;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -197,7 +197,7 @@ body::after {
     letter-spacing: 0.5px;
 }
 .loader-logo span {
-    color: #22C55E;
+    color: #00E6A0;
 }
 .loader-bar {
     width: 190px;
@@ -209,7 +209,7 @@ body::after {
 .loader-bar-fill {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, #A855F7, #22C55E);
+    background: linear-gradient(90deg, #7047FF, #00E6A0);
     animation: loadFill 1s ease forwards;
 }
 @keyframes loadFill {
@@ -219,7 +219,7 @@ body::after {
     background: #F3F6FC;
 }
 [data-theme="light"] .loader-logo {
-    color: #071B3A;
+    color: #020817;
 }
 
 /* ==========================================
@@ -231,7 +231,7 @@ body::after {
     left: 0;
     width: 100%;
     height: 36px;
-    background: linear-gradient(90deg, #071B3A, #0D2954, #071B3A);
+    background: linear-gradient(90deg, #020817, #0D2954, #020817);
     border-bottom: 1px solid rgba(239, 68, 68, 0.38);
     color: #FFFFFF;
     z-index: 10000;
@@ -240,7 +240,7 @@ body::after {
     align-items: center;
 }
 [data-theme="light"] .promo-banner {
-    background: linear-gradient(90deg, #071B3A, #0D2954, #071B3A);
+    background: linear-gradient(90deg, #020817, #0D2954, #020817);
 }
 .promo-text {
     white-space: nowrap;
@@ -248,7 +248,7 @@ body::after {
     font-size: 12.5px;
     font-weight: 600;
     letter-spacing: 0.2px;
-    color: #FACC15;
+    color: #00D9FF;
     display: inline-block;
 }
 @keyframes marquee {
@@ -358,7 +358,7 @@ header {
 [data-theme="light"] .theme-toggle,
 [data-theme="light"] .lang-toggle {
     background: var(--bg-secondary);
-    color: #071B3A;
+    color: #020817;
 }
 .theme-toggle:hover,
 .lang-toggle:hover {
@@ -370,7 +370,7 @@ header {
     padding: 7px 15px;
     border-radius: 999px;
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 12.5px;
     font-weight: 700;
     transition: transform 0.25s, box-shadow 0.25s, background-color 0.25s;
@@ -484,7 +484,7 @@ section {
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background: radial-gradient(circle at 50% 35%, #113264 0%, #071B3A 85%);
+    background: radial-gradient(circle at 50% 35%, #113264 0%, #020817 85%);
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -505,7 +505,7 @@ section {
     width: 36px;
     height: 36px;
     border-radius: 11px;
-    background: #071B3A;
+    background: #020817;
     border: 1.5px solid var(--purple);
     display: flex;
     align-items: center;
@@ -653,7 +653,7 @@ section {
 .pill-action-wa {
     background: var(--green);
     border: 1px solid var(--green);
-    color: #071B3A;
+    color: #020817;
 }
 .pill-action-wa:hover {
     background: var(--green-hover);
@@ -709,7 +709,7 @@ section {
     text-shadow: 0 0 24px rgba(250, 204, 21, 0.28);
 }
 [data-theme="light"] .metric-big-num {
-    color: #071B3A;
+    color: #020817;
     text-shadow: none;
 }
 
@@ -718,7 +718,7 @@ section {
     top: -8px;
     right: -28px;
     background: var(--yellow);
-    color: #071B3A;
+    color: #020817;
     font-size: 10px;
     font-weight: 800;
     padding: 2px 7px;
@@ -886,7 +886,7 @@ section {
 
 .hub-tag.promo {
     background: rgba(239, 68, 68, 0.16);
-    color: #EF4444;
+    color: #0066FF;
     border-color: rgba(239, 68, 68, 0.45);
 }
 
@@ -909,7 +909,7 @@ section {
 }
 .hub-row-card:hover .hub-row-arrow {
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     transform: translateX(2px);
 }
 [dir="rtl"] .hub-row-card:hover .hub-row-arrow {
@@ -923,7 +923,7 @@ section {
     border-radius: 999px;
     background: var(--green);
     border: 1px solid var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 13.5px;
     font-weight: 700;
     display: flex;
@@ -1036,11 +1036,11 @@ section {
     background: var(--bg-card);
     transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
 }
-.community-tile.tg { color: #A855F7; border-color: rgba(168, 85, 247, 0.35); background: rgba(168, 85, 247, 0.12); }
-.community-tile.wa { color: #22C55E; border-color: rgba(34, 197, 94, 0.4); background: rgba(34, 197, 94, 0.12); }
+.community-tile.tg { color: #7047FF; border-color: rgba(168, 85, 247, 0.35); background: rgba(168, 85, 247, 0.12); }
+.community-tile.wa { color: #00E6A0; border-color: rgba(34, 197, 94, 0.4); background: rgba(34, 197, 94, 0.12); }
 .community-tile.gh { color: #FFFFFF; border-color: rgba(255, 255, 255, 0.25); background: rgba(255, 255, 255, 0.06); }
-[data-theme="light"] .community-tile.gh { color: #071B3A; border-color: rgba(7, 27, 58, 0.2); }
-.community-tile.em { color: #FACC15; border-color: rgba(250, 204, 21, 0.38); background: rgba(250, 204, 21, 0.1); }
+[data-theme="light"] .community-tile.gh { color: #020817; border-color: rgba(7, 27, 58, 0.2); }
+.community-tile.em { color: #00D9FF; border-color: rgba(250, 204, 21, 0.38); background: rgba(250, 204, 21, 0.1); }
 .community-tile:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
@@ -1132,7 +1132,7 @@ section {
     color: var(--yellow);
 }
 [data-theme="light"] .mini-stat-box strong {
-    color: #071B3A;
+    color: #020817;
 }
 .mini-stat-box span {
     font-size: 10.5px;
@@ -1165,7 +1165,7 @@ section {
 }
 .spotlight-btn.primary {
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     border: none;
     font-weight: 700;
 }
@@ -1315,7 +1315,7 @@ section {
 .project-card:hover .project-toggle-indicator,
 .project-card.is-expanded .project-toggle-indicator {
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     transform: rotate(180deg);
 }
 
@@ -1357,7 +1357,7 @@ section {
     height: 220px;
     border-radius: 14px;
     overflow: hidden;
-    background: radial-gradient(circle at center, rgba(168, 85, 247, 0.16), #071B3A 85%);
+    background: radial-gradient(circle at center, rgba(168, 85, 247, 0.16), #020817 85%);
     border: 1px solid var(--border-strong);
     display: flex;
     align-items: center;
@@ -1390,7 +1390,7 @@ section {
     color: var(--yellow);
 }
 [data-theme="light"] .project-reveal-title {
-    color: #071B3A;
+    color: #020817;
 }
 
 .project-bilingual-desc {
@@ -1461,7 +1461,7 @@ section {
 .project-links a.playstore-btn,
 .project-links a:first-child {
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     border: none;
 }
 
@@ -1479,7 +1479,7 @@ section {
 }
 [data-theme="light"] .project-links a.btn-github {
     background: var(--bg-secondary);
-    color: #071B3A;
+    color: #020817;
 }
 
 .project-links a:hover {
@@ -1581,7 +1581,7 @@ section {
     color: var(--yellow);
 }
 [data-theme="light"] .price-promo {
-    color: #071B3A;
+    color: #020817;
 }
 
 .btn-service {
@@ -1589,7 +1589,7 @@ section {
     height: 40px;
     border-radius: 12px;
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 13.5px;
     font-weight: 700;
     display: flex;
@@ -1615,7 +1615,7 @@ section {
     border-radius: 999px;
     background: var(--green);
     border: 1px solid var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 12px;
     font-weight: 700;
     cursor: pointer;
@@ -1661,7 +1661,7 @@ section {
     color: var(--yellow);
 }
 [data-theme="light"] .readiness-value {
-    color: #071B3A;
+    color: #020817;
 }
 
 .toolbox-progress-track {
@@ -1785,7 +1785,7 @@ section {
 }
 
 .toolbox-lid-outer {
-    background: linear-gradient(145deg, #0E2A58 0%, #071B3A 62%, #051329 100%);
+    background: linear-gradient(145deg, #0E2A58 0%, #020817 62%, #051329 100%);
     border: 2px solid rgba(168, 85, 247, 0.65);
     box-shadow:
         inset 0 2px 16px rgba(255, 255, 255, 0.08),
@@ -1831,7 +1831,7 @@ section {
     padding: 5px 14px;
     border-radius: 999px;
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 11px;
     font-weight: 800;
     box-shadow: 0 4px 16px rgba(34, 197, 94, 0.45);
@@ -1861,7 +1861,7 @@ section {
 /* Lid Interior (luminous purple liner matching reference interior) */
 .toolbox-lid-inner {
     transform: rotateX(180deg);
-    background: linear-gradient(160deg, #0D2954 0%, #071B3A 100%);
+    background: linear-gradient(160deg, #0D2954 0%, #020817 100%);
     border: 2px solid rgba(168, 85, 247, 0.65);
     box-shadow:
         inset 0 0 24px rgba(168, 85, 247, 0.25),
@@ -1872,7 +1872,7 @@ section {
     width: 100%;
     height: 100%;
     border-radius: 14px;
-    background: linear-gradient(145deg, #9333EA 0%, #A855F7 55%, #7E22CE 100%);
+    background: linear-gradient(145deg, #9333EA 0%, #7047FF 55%, #7E22CE 100%);
     border: 1.5px dashed rgba(255, 255, 255, 0.42);
     box-shadow: inset 0 8px 24px rgba(15, 5, 36, 0.45);
     display: flex;
@@ -1895,7 +1895,7 @@ section {
 /* Base Tray Housing (thick dark-navy leather shell + vivid purple interior) */
 .toolbox-base {
     position: relative;
-    background: linear-gradient(180deg, #0E2B57 0%, #071B3A 100%);
+    background: linear-gradient(180deg, #0E2B57 0%, #020817 100%);
     border: 2px solid rgba(168, 85, 247, 0.65);
     border-radius: 22px;
     padding: 14px 14px 28px;
@@ -1907,7 +1907,7 @@ section {
 }
 
 .toolbox-tray-liner {
-    background: linear-gradient(160deg, #9333EA 0%, #A855F7 50%, #7E22CE 100%);
+    background: linear-gradient(160deg, #9333EA 0%, #7047FF 50%, #7E22CE 100%);
     border: 1.5px dashed rgba(255, 255, 255, 0.45);
     border-radius: 15px;
     padding: 14px;
@@ -1930,7 +1930,7 @@ section {
 
 /* Interactive Tech Keycards inside Recessed Slots */
 .tech-key {
-    --key-accent: #22C55E;
+    --key-accent: #00E6A0;
     --key-glow: rgba(34, 197, 94, 0.45);
 
     position: relative;
@@ -1942,7 +1942,7 @@ section {
     min-height: 68px;
     padding: 10px 6px;
     border-radius: 11px;
-    background: linear-gradient(155deg, #0D2954 0%, #071B3A 100%);
+    background: linear-gradient(155deg, #0D2954 0%, #020817 100%);
     border: 1.5px solid rgba(255, 255, 255, 0.22);
     color: #FFFFFF;
     cursor: pointer;
@@ -1965,10 +1965,10 @@ section {
     transform: translateZ(6px) scale(1);
 }
 
-.tech-key[data-color="yellow"] { --key-accent: #FACC15; --key-glow: rgba(250, 204, 21, 0.55); }
-.tech-key[data-color="green"]  { --key-accent: #22C55E; --key-glow: rgba(34, 197, 94, 0.55); }
-.tech-key[data-color="red"]    { --key-accent: #EF4444; --key-glow: rgba(239, 68, 68, 0.55); }
-.tech-key[data-color="purple"] { --key-accent: #A855F7; --key-glow: rgba(168, 85, 247, 0.6); }
+.tech-key[data-color="yellow"] { --key-accent: #00D9FF; --key-glow: rgba(250, 204, 21, 0.55); }
+.tech-key[data-color="green"]  { --key-accent: #00E6A0; --key-glow: rgba(34, 197, 94, 0.55); }
+.tech-key[data-color="red"]    { --key-accent: #0066FF; --key-glow: rgba(239, 68, 68, 0.55); }
+.tech-key[data-color="purple"] { --key-accent: #7047FF; --key-glow: rgba(168, 85, 247, 0.6); }
 .tech-key[data-color="white"]  { --key-accent: #FFFFFF; --key-glow: rgba(255, 255, 255, 0.45); }
 
 .key-accent-dot {
@@ -2023,7 +2023,7 @@ section {
     box-shadow:
         0 0 0 2px rgba(255, 255, 255, 0.16),
         0 8px 22px var(--key-glow);
-    background: linear-gradient(155deg, #133A73 0%, #071B3A 100%);
+    background: linear-gradient(155deg, #133A73 0%, #020817 100%);
 }
 
 .tech-key.is-dimmed {
@@ -2079,7 +2079,7 @@ section {
 .toolbox-handle {
     width: 146px;
     height: 26px;
-    border: 6px solid #071B3A;
+    border: 6px solid #020817;
     border-top: none;
     border-radius: 0 0 30px 30px;
     box-shadow:
@@ -2258,7 +2258,7 @@ section {
     flex-shrink: 0;
 }
 [data-theme="light"] .testimonial-avatar {
-    color: #071B3A;
+    color: #020817;
 }
 .testimonial-card h3 {
     font-size: 13.5px;
@@ -2382,7 +2382,7 @@ section {
     border-radius: 13px;
     border: none;
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 14.5px;
     font-weight: 700;
     cursor: pointer;
@@ -2522,7 +2522,7 @@ header.site-header .navbar {
     width: 34px;
     height: 34px;
     border-radius: 10px;
-    background: linear-gradient(135deg, #A855F7, #6366F1);
+    background: linear-gradient(135deg, #7047FF, #6366F1);
     color: #FFFFFF;
     display: inline-flex;
     align-items: center;
@@ -2532,7 +2532,7 @@ header.site-header .navbar {
 }
 
 header.site-header .hire-btn {
-    background: linear-gradient(135deg, #A855F7, #6366F1);
+    background: linear-gradient(135deg, #7047FF, #6366F1);
     color: #FFFFFF;
     padding: 9px 18px;
     border-radius: 10px;
@@ -2597,7 +2597,7 @@ header.site-header .hire-btn:hover {
     gap: 9px;
     padding: 12px 22px;
     border-radius: 10px;
-    background: linear-gradient(135deg, #A855F7, #6366F1);
+    background: linear-gradient(135deg, #7047FF, #6366F1);
     color: #FFFFFF;
     font-size: 14px;
     font-weight: 600;
@@ -2635,7 +2635,7 @@ header.site-header .hire-btn:hover {
     padding: 12px 20px;
     border-radius: 10px;
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 14px;
     font-weight: 700;
     transition: transform 0.22s ease, box-shadow 0.22s ease;
@@ -2690,7 +2690,7 @@ header.site-header .hire-btn:hover {
 }
 
 .cc-name-accent {
-    background: linear-gradient(135deg, #C084FC, #A855F7 55%, #22C55E);
+    background: linear-gradient(135deg, #C084FC, #7047FF 55%, #00E6A0);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -2789,7 +2789,7 @@ header.site-header .hire-btn:hover {
     width: 340px;
     height: 340px;
     border-radius: 50%;
-    background: radial-gradient(circle at 35% 35%, #A855F7, #6366F1 55%, rgba(7, 27, 58, 0.2) 100%);
+    background: radial-gradient(circle at 35% 35%, #7047FF, #6366F1 55%, rgba(7, 27, 58, 0.2) 100%);
     box-shadow: 0 0 80px rgba(168, 85, 247, 0.45);
     z-index: 1;
 }
@@ -2853,9 +2853,9 @@ header.site-header .hire-btn:hover {
     border-radius: 50%;
     display: inline-block;
 }
-.cc-code-dots .dot-red { background: #EF4444; }
-.cc-code-dots .dot-yellow { background: #FACC15; }
-.cc-code-dots .dot-green { background: #22C55E; }
+.cc-code-dots .dot-red { background: #0066FF; }
+.cc-code-dots .dot-yellow { background: #00D9FF; }
+.cc-code-dots .dot-green { background: #00E6A0; }
 
 .cc-code-body {
     padding: 12px 14px;
@@ -2871,7 +2871,7 @@ header.site-header .hire-btn:hover {
 .tk-white { color: #FFFFFF; }
 .tk-muted { color: #94A3B8; }
 .tk-green { color: #4ADE80; }
-.tk-yellow { color: #FACC15; }
+.tk-yellow { color: #00D9FF; }
 
 /* ==========================================
    About Split + 2x2 Stats Grid
@@ -3034,7 +3034,7 @@ header.site-header .hire-btn:hover {
 .cc-skill-fill {
     height: 100%;
     border-radius: 999px;
-    background: linear-gradient(90deg, #A855F7, #6366F1 65%, #22C55E);
+    background: linear-gradient(90deg, #7047FF, #6366F1 65%, #00E6A0);
 }
 
 /* ==========================================
@@ -3435,7 +3435,7 @@ body.futuristic-theme {
 
 [data-theme="light"] body.futuristic-theme {
     background: #F1F5F9;
-    color: #071B3A;
+    color: #020817;
 }
 
 header.futuristic-header {
