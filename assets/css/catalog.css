@@ -1,7 +1,7 @@
 /* ==========================================
    Mouad.Dev — Interactive & Printable Catalog Stylesheet
-   Palette: Blue #071B3A | Red #EF4444 | Yellow #FACC15
-            Purple #A855F7 | White #FFFFFF | Green #22C55E
+   Palette: Blue #020817 | Red #0066FF | Yellow #00D9FF
+            Purple #7047FF | White #FFFFFF | Green #00E6A0
    ========================================== */
 
 .catalog-shell {
@@ -61,7 +61,7 @@
     color: var(--yellow);
 }
 [data-theme="light"] .catalog-brand-pill span {
-    color: #071B3A;
+    color: #020817;
 }
 
 .catalog-promo-pill {
@@ -116,7 +116,7 @@
 
 .catalog-btn-primary {
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     border: none;
 }
 .catalog-btn-primary:hover {
@@ -284,7 +284,7 @@
     height: 40px;
     border-radius: 12px;
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
     font-size: 13px;
     font-weight: 700;
     display: inline-flex;
@@ -324,7 +324,7 @@
 .catalog-proj-img {
     width: 100%;
     height: 175px;
-    background: #071B3A;
+    background: #020817;
     overflow: hidden;
     display: flex;
     align-items: center;
@@ -336,7 +336,7 @@
     object-fit: cover;
 }
 .catalog-proj-img.app-bg {
-    background: radial-gradient(circle at center, rgba(168, 85, 247, 0.18), #071B3A 85%);
+    background: radial-gradient(circle at center, rgba(168, 85, 247, 0.18), #020817 85%);
 }
 .catalog-proj-img img.app-icon {
     width: 96px;
@@ -391,7 +391,7 @@
 }
 .catalog-proj-links a.btn-live {
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
 }
 .catalog-proj-links a.btn-live:hover {
     background: var(--green-hover);
@@ -404,7 +404,7 @@
 }
 [data-theme="light"] .catalog-proj-links a.btn-github {
     background: var(--bg-secondary);
-    color: #071B3A;
+    color: #020817;
 }
 
 /* Bottom Tech & Contact Strip */
@@ -454,7 +454,7 @@
     color: var(--yellow);
 }
 [data-theme="light"] .catalog-contact-strip strong {
-    color: #071B3A;
+    color: #020817;
 }
 .catalog-contact-strip p {
     font-size: 12.5px;
@@ -475,7 +475,7 @@
 @media print {
     body {
         background: #FFFFFF !important;
-        color: #071B3A !important;
+        color: #020817 !important;
         padding-top: 0 !important;
     }
     body::before, body::after, .no-print {
@@ -491,7 +491,7 @@
     .catalog-proj-card,
     .catalog-footer-card {
         background: #FFFFFF !important;
-        color: #071B3A !important;
+        color: #020817 !important;
         border: 1px solid #CBD5E1 !important;
         box-shadow: none !important;
         break-inside: avoid;
@@ -500,7 +500,7 @@
     .catalog-icon-row h3,
     .catalog-proj-top h3,
     .catalog-contact-strip strong {
-        color: #071B3A !important;
+        color: #020817 !important;
     }
     .catalog-lead,
     .catalog-desc,

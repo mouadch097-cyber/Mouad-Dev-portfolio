@@ -72,7 +72,7 @@
     color: var(--yellow);
 }
 [data-theme="light"] .stat-card h2 {
-    color: #071B3A;
+    color: #020817;
 }
 .stat-card p {
     font-size: 11.5px;
@@ -141,5 +141,5 @@
 #backTop:hover {
     transform: translateY(-3px);
     background: var(--green);
-    color: #071B3A;
+    color: #020817;
 }
