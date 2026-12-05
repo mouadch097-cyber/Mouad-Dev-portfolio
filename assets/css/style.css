@@ -13,35 +13,42 @@
 }
 
 :root {
-    --blue: #071B3A;
-    --red: #EF4444;
-    --yellow: #FACC15;
-    --purple: #A855F7;
+    --midnight-navy: #020817;
+    --electric-blue: #0066FF;
+    --neon-cyan: #00D9FF;
+    --emerald-green: #00E6A0;
+    --neon-purple: #7047FF;
+    --pure-white: #FFFFFF;
+
+    --blue: #020817;
+    --red: #7047FF;
+    --yellow: #00D9FF;
+    --purple: #7047FF;
     --white: #FFFFFF;
-    --green: #22C55E;
-    --green-hover: #16A34A;
+    --green: #00E6A0;
+    --green-hover: #00C488;
 
-    --bg-primary: #071B3A;
-    --bg-secondary: #0A234A;
-    --bg-card: #0D2954;
-    --bg-card-hover: #123366;
+    --bg-primary: #020817;
+    --bg-secondary: #050E24;
+    --bg-card: #08142E;
+    --bg-card-hover: #0C1B3D;
 
-    --primary: #22C55E;
-    --secondary: #A855F7;
-    --accent: #EF4444;
-    --accent-hover: #DC2626;
-    --highlight: #FACC15;
+    --primary: #0066FF;
+    --secondary: #7047FF;
+    --accent: #00D9FF;
+    --accent-hover: #00B8DB;
+    --highlight: #00E6A0;
 
     --text-primary: #FFFFFF;
     --text-secondary: #CBD5E1;
     --text-muted: #94A3B8;
 
-    --border: rgba(255, 255, 255, 0.11);
-    --border-strong: rgba(168, 85, 247, 0.45);
-    --glow: rgba(168, 85, 247, 0.22);
-    --shadow: rgba(3, 10, 24, 0.62);
-    --promo-accent: #EF4444;
-    --grid-line: rgba(168, 85, 247, 0.055);
+    --border: rgba(0, 217, 255, 0.2);
+    --border-strong: rgba(0, 217, 255, 0.45);
+    --glow: rgba(0, 102, 255, 0.28);
+    --shadow: rgba(2, 8, 23, 0.72);
+    --promo-accent: #0066FF;
+    --grid-line: rgba(0, 217, 255, 0.05);
     --bg: var(--bg-primary);
     --card: var(--bg-card);
     --text: var(--text-primary);
@@ -4118,4 +4125,207 @@ header.futuristic-header .hire-btn:hover {
     font-weight: 600;
     color: var(--text-secondary);
     letter-spacing: 0.6px;
+}
+
+
+/* ==========================================
+   13. Exact Mouad.Dev Logo Color Palette Lock
+   Midnight Navy #020817 | Electric Blue #0066FF
+   Neon Cyan #00D9FF     | Emerald Green #00E6A0
+   Neon Purple #7047FF   | Pure White #FFFFFF
+   ========================================== */
+body.futuristic-theme {
+    background:
+        radial-gradient(circle at 18% 12%, rgba(0, 102, 255, 0.18), transparent 40%),
+        radial-gradient(circle at 82% 20%, rgba(112, 71, 255, 0.16), transparent 42%),
+        radial-gradient(circle at 50% 62%, rgba(0, 230, 160, 0.10), transparent 46%),
+        #020817;
+    color: #FFFFFF;
+}
+
+.promo-banner {
+    background: linear-gradient(90deg, #020817, #0066FF 50%, #7047FF);
+    color: #FFFFFF;
+    border-bottom: 1px solid rgba(0, 217, 255, 0.35);
+}
+
+.logo-dot { color: #00D9FF; }
+.logo-dev { color: #00E6A0; }
+
+header.futuristic-header .navbar {
+    background: rgba(2, 8, 23, 0.88);
+    border-color: rgba(0, 217, 255, 0.28);
+    box-shadow: 0 10px 34px rgba(2, 8, 23, 0.78), 0 0 22px rgba(0, 102, 255, 0.16);
+}
+
+header.futuristic-header .nav-links a.active {
+    background: linear-gradient(135deg, #0066FF, #00D9FF);
+    box-shadow: 0 0 18px rgba(0, 217, 255, 0.45);
+}
+
+header.futuristic-header .hire-btn {
+    background: linear-gradient(135deg, #7047FF, #0066FF);
+    box-shadow: 0 0 20px rgba(112, 71, 255, 0.45);
+}
+header.futuristic-header .hire-btn:hover {
+    box-shadow: 0 0 30px rgba(0, 217, 255, 0.55);
+}
+
+.nx-frame {
+    background: rgba(2, 8, 23, 0.78);
+    border: 1px solid rgba(0, 217, 255, 0.26);
+    box-shadow:
+        0 20px 55px rgba(2, 8, 23, 0.8),
+        inset 0 1px 0 rgba(255, 255, 255, 0.07),
+        0 0 34px rgba(0, 102, 255, 0.12);
+}
+
+.nx-cyan-text {
+    background: linear-gradient(135deg, #00D9FF, #00E6A0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nx-blue-text { color: #00D9FF; }
+
+.nx-emerald-text {
+    background: linear-gradient(135deg, #00E6A0, #00D9FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nx-pill-badge {
+    background: rgba(0, 230, 160, 0.12);
+    border-color: rgba(0, 230, 160, 0.4);
+    color: #00E6A0;
+}
+
+.nx-pill-blue {
+    background: rgba(0, 102, 255, 0.16);
+    border-color: rgba(0, 217, 255, 0.42);
+    color: #00D9FF;
+}
+
+.nx-pill-cyan {
+    background: rgba(0, 217, 255, 0.14);
+    border-color: rgba(0, 217, 255, 0.45);
+    color: #00D9FF;
+}
+
+.nx-pulse-dot {
+    background: #00E6A0;
+    box-shadow: 0 0 10px #00E6A0;
+}
+
+.nx-hero-desc {
+    border-left-color: #00D9FF;
+}
+[dir="rtl"] .nx-hero-desc {
+    border-right-color: #00D9FF;
+}
+
+.nx-btn-glow {
+    background: linear-gradient(135deg, #0066FF, #00D9FF);
+    color: #FFFFFF;
+    box-shadow: 0 0 24px rgba(0, 102, 255, 0.48);
+}
+.nx-btn-glow:hover {
+    box-shadow: 0 0 34px rgba(0, 217, 255, 0.65);
+}
+
+.nx-btn-glass {
+    border-color: rgba(0, 217, 255, 0.32);
+    color: #FFFFFF;
+}
+.nx-btn-glass:hover {
+    border-color: #00E6A0;
+    background: rgba(0, 230, 160, 0.1);
+}
+
+.nx-tech-chip {
+    background: rgba(2, 8, 23, 0.9);
+    border-color: rgba(0, 217, 255, 0.25);
+}
+.nx-tech-chip:hover {
+    border-color: #00E6A0;
+    box-shadow: 0 0 16px rgba(0, 230, 160, 0.35);
+}
+
+.nx-workspace-frame {
+    border-color: rgba(0, 217, 255, 0.5);
+    box-shadow: 0 0 42px rgba(0, 102, 255, 0.35), 0 18px 42px rgba(2, 8, 23, 0.85);
+}
+
+.nx-stat-card,
+.nx-skill-group,
+.nx-project-card {
+    background: rgba(2, 8, 23, 0.72);
+    border-color: rgba(0, 217, 255, 0.22);
+}
+
+.nx-stat-card:hover,
+.nx-project-card:hover {
+    border-color: #00D9FF;
+    box-shadow: 0 16px 36px rgba(2, 8, 23, 0.78), 0 0 24px rgba(0, 217, 255, 0.22);
+}
+
+.nx-icon-purple { background: linear-gradient(135deg, #7047FF, #0066FF); box-shadow: 0 0 16px rgba(112, 71, 255, 0.45); }
+.nx-icon-blue { background: linear-gradient(135deg, #0066FF, #00D9FF); box-shadow: 0 0 16px rgba(0, 102, 255, 0.45); }
+.nx-icon-indigo { background: linear-gradient(135deg, #7047FF, #00D9FF); box-shadow: 0 0 16px rgba(112, 71, 255, 0.45); }
+.nx-icon-cyan { background: linear-gradient(135deg, #00D9FF, #00E6A0); box-shadow: 0 0 16px rgba(0, 217, 255, 0.45); }
+.nx-icon-emerald { background: linear-gradient(135deg, #00E6A0, #0066FF); box-shadow: 0 0 16px rgba(0, 230, 160, 0.45); }
+
+.nx-skill-pct { color: #00D9FF; }
+.nx-progress-fill {
+    background: linear-gradient(90deg, #0066FF, #00D9FF 55%, #00E6A0);
+    box-shadow: 0 0 12px rgba(0, 217, 255, 0.55);
+}
+
+.nx-arrow-blue { background: #0066FF; box-shadow: 0 0 14px rgba(0, 102, 255, 0.55); }
+.nx-arrow-purple { background: #7047FF; box-shadow: 0 0 14px rgba(112, 71, 255, 0.55); }
+.nx-arrow-emerald { background: #00E6A0; color: #020817; box-shadow: 0 0 14px rgba(0, 230, 160, 0.55); }
+
+.nx-cta-banner {
+    background: linear-gradient(135deg, rgba(0, 102, 255, 0.18), rgba(112, 71, 255, 0.16));
+    border-color: rgba(0, 217, 255, 0.38);
+    box-shadow: 0 0 36px rgba(0, 102, 255, 0.18);
+}
+
+.nx-cta-plane {
+    background: rgba(0, 102, 255, 0.18);
+    border-color: rgba(0, 217, 255, 0.45);
+    color: #00D9FF;
+}
+
+.nx-contact-form-panel {
+    background: rgba(2, 8, 23, 0.85);
+    border-color: rgba(0, 217, 255, 0.26);
+}
+
+#contact-form button[type="submit"] {
+    background: linear-gradient(135deg, #0066FF, #00E6A0);
+    color: #FFFFFF;
+}
+#contact-form button[type="submit"]:hover {
+    background: linear-gradient(135deg, #00D9FF, #00E6A0);
+    box-shadow: 0 8px 26px rgba(0, 217, 255, 0.42);
+}
+
+.floating-promo-btn {
+    background: linear-gradient(135deg, #0066FF, #7047FF);
+    color: #FFFFFF;
+    border: 1px solid rgba(0, 217, 255, 0.45);
+    box-shadow: 0 6px 24px rgba(0, 102, 255, 0.45);
+}
+.floating-promo-btn:hover {
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.6);
+}
+
+.nx-footer {
+    background: #020817;
+    border-top-color: rgba(0, 217, 255, 0.22);
+}
+.nx-footer-socials a:hover {
+    border-color: #00D9FF;
+    color: #00E6A0;
 }
