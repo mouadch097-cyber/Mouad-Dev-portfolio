@@ -277,17 +277,17 @@ header.futuristic-header {
 .nx-shell {
     max-width: 1360px;
     margin: 0 auto;
-    padding: 96px 28px 80px;
+    padding: 100px 28px 110px;
     display: flex;
     flex-direction: column;
-    gap: 64px;
+    gap: 96px;
     position: relative;
     z-index: 1;
 }
 
 .nx-frame {
     position: relative;
-    padding: 44px 0;
+    padding: 72px 0;
 }
 
 .nx-hero.nx-frame {
@@ -537,7 +537,7 @@ header.futuristic-header {
     display: flex;
     align-items: center;
     gap: 16px;
-    padding: 26px 22px;
+    padding: 34px 26px;
     border-radius: 18px;
     background: var(--bg-glass);
     border: 1px solid rgba(0, 217, 255, 0.22);
@@ -590,10 +590,10 @@ header.futuristic-header {
     background: var(--bg-glass);
     border: 1px solid rgba(0, 217, 255, 0.22);
     border-radius: 20px;
-    padding: 26px 24px;
+    padding: 32px 26px;
     display: flex;
     flex-direction: column;
-    gap: 22px;
+    gap: 28px;
 }
 
 .nx-skill-meta {
@@ -668,7 +668,7 @@ header.futuristic-header {
 
 .nx-project-thumb {
     position: relative;
-    height: 215px;
+    height: 255px;
     background: #020817;
     overflow: hidden;
 }
@@ -718,7 +718,7 @@ header.futuristic-header {
 }
 
 .nx-project-info {
-    padding: 16px 18px;
+    padding: 22px 20px;
     display: flex;
     align-items: center;
     gap: 12px;
@@ -904,17 +904,17 @@ header.futuristic-header {
 }
 
 .nx-contact-form-panel {
-    margin-top: 18px;
+    margin-top: 22px;
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: 22px;
-    padding: 26px;
+    padding: 36px;
 }
 
 #contact-form {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+    gap: 18px;
 }
 
 .hp-field {
