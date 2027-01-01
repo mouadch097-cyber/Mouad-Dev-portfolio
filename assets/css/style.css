@@ -1889,3 +1889,89 @@ header.futuristic-header {
     justify-content: center;
     width: 100%;
 }
+
+
+/* =========================================================
+   Upgraded Projects Section (4 Featured Cards + Visible Live Demo)
+   ========================================================= */
+.nx-projects-grid--4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.nx-icon-cyan {
+    background: linear-gradient(135deg, #0066FF, #00D9FF);
+    box-shadow: 0 0 16px rgba(0, 217, 255, 0.4);
+}
+
+.nx-project-card .nx-project-info {
+    flex: 1;
+    align-items: flex-start;
+}
+
+.nx-project-card .nx-proj-text p {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.nx-proj-actions {
+    padding: 0 20px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 5;
+}
+
+.btn-live,
+.btn-github,
+.playstore-btn,
+.btn-coming-soon {
+    transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.22s ease, border-color 0.22s ease;
+}
+
+.btn-live {
+    box-shadow: 0 6px 18px rgba(0, 102, 255, 0.35);
+}
+
+.btn-live:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0, 217, 255, 0.48);
+}
+
+.btn-live i {
+    transition: transform 0.22s ease;
+}
+
+.btn-live:hover i {
+    transform: translate(2px, -2px);
+}
+
+.playstore-btn:hover,
+.btn-github:hover {
+    transform: translateY(-2px);
+}
+
+.btn-coming-soon {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(112, 71, 255, 0.16);
+    border: 1px solid rgba(112, 71, 255, 0.42);
+    color: #00D9FF;
+    cursor: default;
+}
+
+.project-head-actions {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}

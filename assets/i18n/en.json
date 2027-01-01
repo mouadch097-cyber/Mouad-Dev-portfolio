@@ -267,6 +267,8 @@
   "wf.cta_sub": "Direct communication via Telegram, WhatsApp, or Email — fast response within 24 hours.",
   "wf.cta_btn": "Start Your Project",
   "projects.recent_rich": "Some of My <span class=\"nx-cyan-text\">Recent Work</span>",
+  "projects.live_demo": "Live Demo",
+  "projects.coming_soon": "Coming Soon",
   "quote.text": "\"Code is not just what I do — it's how I bring ideas to life with speed, clarity, and lasting quality.\"",
   "trust.t1": "Fast Delivery",
   "trust.t2": "Clean & Secure Code",

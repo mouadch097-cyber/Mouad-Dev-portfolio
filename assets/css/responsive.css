@@ -447,3 +447,16 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+@media (max-width: 768px) {
+    .nx-projects-grid--4 {
+        grid-template-columns: 1fr;
+    }
+
+    .project-head-actions {
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 8px;
+    }
+}
